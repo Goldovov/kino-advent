@@ -1613,6 +1613,140 @@ section[id] { scroll-margin-top: 68px; }
 .footer-attrib small { font-size: 0.72rem; color: var(--ink-faint); }
 .footer-attrib a { color: var(--ink-muted); text-decoration: underline; text-underline-offset: 3px; }
 
+/* ==================== UX-UPGRADE: STREAK, TOMORROW TEASER, LETTER, LIGHT THEME ==================== */
+
+.hero-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.hero-streak b { font-variant-numeric: tabular-nums; }
+
+/* Tomorrow teaser: blurred silhouette of the next poster */
+.advent-door.is-tomorrow { position: relative; overflow: hidden; }
+.advent-door.is-tomorrow .door-teaser-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: blur(9px) brightness(0.62) saturate(1.1);
+  transform: scale(1.08);
+  z-index: 0;
+  pointer-events: none;
+}
+.advent-door.is-tomorrow::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 13, 12, 0.55) 0%, rgba(14, 13, 12, 0.25) 45%, rgba(14, 13, 12, 0.88) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+.door-tomorrow-label {
+  position: relative;
+  z-index: 2;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+/* Fireplace active (sound on) highlight */
+.btn-solid.is-on {
+  background: #235943;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px rgba(243, 239, 231, 0.35), 0 0 18px rgba(35, 89, 67, 0.45);
+}
+
+/* Letter to 2027 capsule */
+.letter-capsule {
+  margin-top: 36px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  max-width: 640px;
+}
+.letter-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.letter-text {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 84px;
+}
+.letter-text:disabled { opacity: 0.75; }
+.letter-text:focus { outline: 2px solid var(--ink); outline-offset: 2px; }
+.letter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+.letter-state { font-size: 0.84rem; color: var(--ink-muted); }
+
+/* ---- Day (light) theme: warm cream & gold, dark is default ---- */
+[data-theme="light"] {
+  --bg: #FAF4E8;
+  --bg-alt: #F2EAD8;
+  --bg-tree: #ECEFDF;
+  --surface: #FFFDF6;
+  --ink: #2B2117;
+  --ink-muted: rgba(43, 33, 23, 0.7);
+  --ink-faint: rgba(43, 33, 23, 0.5);
+  --line: rgba(43, 33, 23, 0.14);
+  --line-strong: rgba(43, 33, 23, 0.32);
+}
+[data-theme="light"] .site-header { background: rgba(250, 244, 232, 0.9); }
+[data-theme="light"] .hero-backdrop img { filter: blur(56px) saturate(1.05) brightness(0.62); }
+[data-theme="light"] .hero-backdrop::after {
+  background: linear-gradient(90deg, rgba(250, 244, 232, 0.94) 0%, rgba(250, 244, 232, 0.6) 55%, rgba(250, 244, 232, 0.88) 100%),
+              linear-gradient(180deg, rgba(250, 244, 232, 0.25) 0%, rgba(250, 244, 232, 0.96) 100%);
+}
+[data-theme="light"] .hero-title em { color: rgba(43, 33, 23, 0.72); }
+[data-theme="light"] .advent-door.is-locked { background: var(--bg-alt); }
+[data-theme="light"] .advent-door.is-locked:hover { background: #E9DFC9; }
+[data-theme="light"] .advent-door.is-available { background: #2B2117; color: #FAF4E8; }
+[data-theme="light"] .advent-door.is-available:hover { background: #3D2E1F; }
+[data-theme="light"] .advent-door.is-opened { background: #E9DFC9; }
+[data-theme="light"] .advent-door.is-opened::after {
+  background: linear-gradient(180deg, rgba(250, 244, 232, 0.5) 0%, rgba(250, 244, 232, 0.08) 46%, rgba(43, 33, 23, 0.88) 100%);
+}
+[data-theme="light"] .advent-door.is-opened .door-opened-top,
+[data-theme="light"] .advent-door.is-opened .door-opened-title { color: #FAF4E8; }
+[data-theme="light"] .advent-door.is-tomorrow::after {
+  background: linear-gradient(180deg, rgba(250, 244, 232, 0.6) 0%, rgba(250, 244, 232, 0.3) 45%, rgba(43, 33, 23, 0.85) 100%);
+}
+[data-theme="light"] .fan-card { box-shadow: 0 24px 60px rgba(43, 33, 23, 0.3); }
+[data-theme="light"] .modal-dialog,
+[data-theme="light"] .cmd-dialog { background: #FFFDF6; }
+[data-theme="light"] .modal-backdrop,
+[data-theme="light"] .cmd-backdrop { background: rgba(43, 33, 23, 0.55); }
+[data-theme="light"] .mc-poster-top .mc-rating { background: #2B2117; color: #FAF4E8; }
+[data-theme="light"] .toast { background: #2B2117; color: #FAF4E8; }
+[data-theme="light"] .btn-solid { background: #2B2117; color: #FAF4E8; }
+[data-theme="light"] .btn-solid:hover { background: #3D2E1F; }
+[data-theme="light"] .btn-solid.is-done,
+[data-theme="light"] .btn-solid.is-on { background: #235943; color: #FAF4E8; }
+[data-theme="light"] .letter-text { background: #FFFDF6; }
+
 /* ==================== MODALS ==================== */
 
 .modal-backdrop {

@@ -14,18 +14,34 @@
       brand: 'Кино-Адвент',
       nav_calendar: 'Календарь',
       nav_tree: 'Ёлка',
-      nav_kitchen: 'Кухня',
-      nav_hearth: 'Камин',
-      nav_wheel: 'Снежинка',
-      nav_globe: 'Шар',
-      nav_cut: 'Рисовать',
+      nav_wheel: 'Колесо удачи',
+      nav_cozy: 'Уют и кухня',
       nav_wrapped: 'Итоги',
+      snow_btn: 'Снег',
+      theme_btn_day: 'День',
+      theme_btn_night: 'Ночь',
+      streak_suffix: 'дн. подряд',
+      tomorrow_badge: 'Завтра…',
+      letter_eyebrow: 'КАПСУЛА ВРЕМЕНИ',
+      letter_title: 'Письмо себе в 2027',
+      letter_sub: 'Напиши пару строк себе будущему — о чём мечтаешь. Запечатаем и откроем 31 декабря.',
+      letter_ph: 'Дорогой я в 2027-м…',
+      letter_seal: 'Запечатать ✦',
+      letter_edit: 'Открыть и изменить',
+      letter_save: 'Сохранить',
+      letter_sealed_msg: 'Запечатано ✦ откроется 31 декабря',
+      letter_opened_msg: 'С Новым годом! Вот твоё письмо из декабря ✦',
+      letter_empty: 'Пока пусто — напиши пару строк и запечатай.',
+      btn_tg_backup: 'Сохранить прогресс в Избранное Telegram',
+      toast_streak: 'Серия: {n} дн. подряд! Так держать 🔥',
+      toast_letter_sealed: 'Письмо запечатано — откроем 31 декабря ✦',
+      toast_tg_backup: 'Открыли Telegram — отправь ссылку себе в Избранное',
       sparkler_label: 'Огни',
       music_off: 'Музыка',
       sfx_label: 'Звук',
       hero_dates: '5 — 31 декабря 2026',
       hero_h1: 'Что посмотреть до Нового года',
-      hero_sub: '27 фильмов — по одному на каждый вечер декабря. Внутри ещё простое дело на 15 минут, чтобы появилось настроение, ёлка, которая наряжается сама, и колесо на случай, если хочется сюрприз.',
+      hero_sub: '27 фильмов — по одному на каждый вечер декабря. Внутри ещё простое дело на 15 минут, чтобы появилось настроение, ёлка, которая наряжается сама, и колесо на случай, если хочется сюрприз. Стартуем 5 декабря — так получается ровно 27 вечеров до Нового года.',
       countdown_title: 'До 2027 года:',
       cd_days: 'дн',
       cd_hours: 'ч',
@@ -103,7 +119,7 @@
       watch_where: 'Где смотреть',
       link_kinopoisk: 'Кинопоиск',
       link_vk: 'VK Видео',
-      link_online: 'Смотреть онлайн',
+      link_online: 'Найти в Яндекс Видео',
       link_tg_channel: 'Telegram-канал',
       tab_daily: '3 фильма дня',
       tab_matcher: 'Подборщик настроения',
@@ -200,18 +216,34 @@
       brand: 'Cinema Advent',
       nav_calendar: 'Calendar',
       nav_tree: 'Tree',
-      nav_kitchen: 'Kitchen',
-      nav_hearth: 'Fireplace',
-      nav_wheel: 'Snowflake',
-      nav_globe: 'Globe',
-      nav_cut: 'Draw Flake',
+      nav_wheel: 'Wheel of Fortune',
+      nav_cozy: 'Cozy & Kitchen',
       nav_wrapped: 'Wrapped',
+      snow_btn: 'Snow',
+      theme_btn_day: 'Day',
+      theme_btn_night: 'Night',
+      streak_suffix: 'day streak',
+      tomorrow_badge: 'Tomorrow…',
+      letter_eyebrow: 'TIME CAPSULE',
+      letter_title: 'Letter to yourself in 2027',
+      letter_sub: 'Write a few lines to your future self — what are you dreaming of. Sealed until December 31.',
+      letter_ph: 'Dear me in 2027…',
+      letter_seal: 'Seal ✦',
+      letter_edit: 'Open & edit',
+      letter_save: 'Save',
+      letter_sealed_msg: 'Sealed ✦ opens December 31',
+      letter_opened_msg: 'Happy New Year! Here is your December letter ✦',
+      letter_empty: 'Still empty — write a few lines and seal it.',
+      btn_tg_backup: 'Save progress to Telegram Saved Messages',
+      toast_streak: 'Streak: {n} days in a row! Keep going 🔥',
+      toast_letter_sealed: 'Letter sealed — see you on December 31 ✦',
+      toast_tg_backup: 'Telegram opened — send the link to your Saved Messages',
       sparkler_label: 'Sparklers',
       music_off: 'Music',
       sfx_label: 'Sound',
       hero_dates: 'Dec 5 — 31, 2026',
       hero_h1: 'What to watch before New Year',
-      hero_sub: '27 films — one for each December evening. Plus a simple 15-minute winter task, a tree that fills with ornaments as you go, and a daily wheel.',
+      hero_sub: '27 films — one for each December evening. Plus a simple 15-minute winter task, a tree that decorates itself, and a daily wheel. We start December 5 — exactly 27 evenings before New Year.',
       countdown_title: 'Until 2027:',
       cd_days: 'd',
       cd_hours: 'h',
@@ -289,7 +321,7 @@
       watch_where: 'Where to watch',
       link_kinopoisk: 'Kinopoisk',
       link_vk: 'VK Video',
-      link_online: 'Watch online',
+      link_online: 'Find on Yandex Video',
       link_tg_channel: 'Telegram channel',
       tab_daily: '3 Daily Picks',
       tab_matcher: 'Mood Matcher',
@@ -1196,7 +1228,12 @@
       fireplaceNights: {},
       postcardTheme: 'tree',
       customFlakes: [],
-      unlockedAch: {}
+      unlockedAch: {},
+      snowEnabled: true,
+      theme: 'dark',
+      visitLog: {},
+      letterText: '',
+      letterSealed: false
     }
   };
 
@@ -1210,12 +1247,86 @@
     return str;
   }
 
+  // Whitelist-sanitizer shared by loadProgress() and file import.
+  // Prevents localStorage/file poisoning: drops unknown keys, huge blobs and bad dates.
+  function sanitizeProgress(parsed) {
+    const clean = {};
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return clean;
+    const isDateKey = (k) => /^\d{4}-\d{2}-\d{2}$/.test(k);
+    const capKeys = (obj, max = 500) => Object.keys(obj).length <= max;
+    try {
+      if (parsed.opened && typeof parsed.opened === 'object' && !Array.isArray(parsed.opened) && capKeys(parsed.opened)) {
+        clean.opened = {};
+        for (const [d, v] of Object.entries(parsed.opened)) if (isDateKey(d) && v) clean.opened[d] = 1;
+      }
+      if (parsed.pickedMovie && typeof parsed.pickedMovie === 'object' && !Array.isArray(parsed.pickedMovie) && capKeys(parsed.pickedMovie)) {
+        clean.pickedMovie = {};
+        for (const [d, id] of Object.entries(parsed.pickedMovie)) {
+          if (isDateKey(d) && Number.isFinite(Number(id))) clean.pickedMovie[d] = Number(id);
+        }
+      }
+      if (parsed.doneTask && typeof parsed.doneTask === 'object' && !Array.isArray(parsed.doneTask) && capKeys(parsed.doneTask)) {
+        clean.doneTask = {};
+        for (const [d, v] of Object.entries(parsed.doneTask)) if (isDateKey(d) && v) clean.doneTask[d] = 1;
+      }
+      if (parsed.wheelSpins && typeof parsed.wheelSpins === 'object' && capKeys(parsed.wheelSpins, 100)) {
+        clean.wheelSpins = {};
+        for (const [d, v] of Object.entries(parsed.wheelSpins)) {
+          if (!isDateKey(d)) continue;
+          const arr = Array.isArray(v) ? v : [v];
+          const ids = arr.filter(x => typeof x === 'string' && /^[a-z0-9_]{1,40}$/.test(x)).slice(0, 2);
+          if (ids.length) clean.wheelSpins[d] = ids;
+        }
+      }
+      if (typeof parsed.extraSpinDate === 'string' && (parsed.extraSpinDate === '' || isDateKey(parsed.extraSpinDate))) clean.extraSpinDate = parsed.extraSpinDate;
+      if (typeof parsed.garlandMode === 'string' && /^(gold|cola|frost|party|aurora)$/.test(parsed.garlandMode)) clean.garlandMode = parsed.garlandMode;
+      if (parsed.cookedRecipes && typeof parsed.cookedRecipes === 'object' && !Array.isArray(parsed.cookedRecipes) && capKeys(parsed.cookedRecipes, 50)) {
+        clean.cookedRecipes = {};
+        for (const [k, v] of Object.entries(parsed.cookedRecipes)) if (/^[a-z0-9_]{1,40}$/.test(k) && v) clean.cookedRecipes[k] = 1;
+      }
+      if (typeof parsed.globeShakes === 'number' && parsed.globeShakes >= 0 && parsed.globeShakes < 100000) clean.globeShakes = Math.floor(parsed.globeShakes);
+      if (typeof parsed.globeScene === 'string' && /^(snowman|gingerbread|reindeer|cabin)$/.test(parsed.globeScene)) clean.globeScene = parsed.globeScene;
+      if (Array.isArray(parsed.customFlakes)) {
+        clean.customFlakes = parsed.customFlakes
+          .filter(x => typeof x === 'string' && x.startsWith('data:image/') && x.length < 200000)
+          .slice(-4);
+      }
+      if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object' && !Array.isArray(parsed.unlockedAch) && capKeys(parsed.unlockedAch, 50)) {
+        clean.unlockedAch = {};
+        for (const [k, v] of Object.entries(parsed.unlockedAch)) if (/^[a-z0-9_]{1,40}$/.test(k) && v) clean.unlockedAch[k] = true;
+      }
+      if (typeof parsed.bonusGifts === 'number') clean.bonusGifts = Math.min(99, Math.max(0, Math.floor(parsed.bonusGifts)));
+      if (Array.isArray(parsed.oracleLog)) {
+        clean.oracleLog = parsed.oracleLog
+          .filter(x => x && typeof x === 'object' && typeof x.text === 'string' && typeof x.scene === 'string')
+          .map(x => ({ date: typeof x.date === 'string' ? x.date.slice(0, 10) : '', scene: /^(snowman|gingerbread|reindeer|cabin)$/.test(x.scene) ? x.scene : 'snowman', text: String(x.text).slice(0, 500) }))
+          .slice(-12);
+      }
+      if (parsed.fireplaceNights && typeof parsed.fireplaceNights === 'object' && !Array.isArray(parsed.fireplaceNights) && capKeys(parsed.fireplaceNights, 100)) {
+        clean.fireplaceNights = {};
+        for (const [d, v] of Object.entries(parsed.fireplaceNights)) if (isDateKey(d) && v) clean.fireplaceNights[d] = 1;
+      }
+      if (typeof parsed.postcardTheme === 'string' && /^(tree|fireplace|globe|posters)$/.test(parsed.postcardTheme)) clean.postcardTheme = parsed.postcardTheme;
+      if (typeof parsed.letterText === 'string') clean.letterText = parsed.letterText.slice(0, 1000);
+      if (typeof parsed.letterSealed === 'boolean') clean.letterSealed = parsed.letterSealed;
+      if (parsed.visitLog && typeof parsed.visitLog === 'object' && !Array.isArray(parsed.visitLog) && capKeys(parsed.visitLog, 100)) {
+        clean.visitLog = {};
+        for (const [d, v] of Object.entries(parsed.visitLog)) if (isDateKey(d)) clean.visitLog[d] = 1;
+      }
+      if (typeof parsed.snowEnabled === 'boolean') clean.snowEnabled = parsed.snowEnabled;
+      if (parsed.theme === 'light' || parsed.theme === 'dark') clean.theme = parsed.theme;
+    } catch (_) {}
+    return clean;
+  }
+
   function loadProgress() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
+        if (raw.length > 1000000) return; // corrupted / farmed blob — ignore, keep defaults
         const parsed = JSON.parse(raw);
-        state.progress = { ...state.progress, ...parsed };
+        const clean = sanitizeProgress(parsed);
+        state.progress = { ...state.progress, ...clean };
         normalizeWheelSpins();
         if (!state.progress.cookedRecipes) state.progress.cookedRecipes = {};
         if (!Array.isArray(state.progress.customFlakes)) state.progress.customFlakes = [];
@@ -1225,6 +1336,11 @@
         if (!Array.isArray(state.progress.oracleLog)) state.progress.oracleLog = [];
         if (!state.progress.fireplaceNights || typeof state.progress.fireplaceNights !== 'object') state.progress.fireplaceNights = {};
         if (!['tree', 'fireplace', 'globe', 'posters'].includes(state.progress.postcardTheme)) state.progress.postcardTheme = 'tree';
+        if (typeof state.progress.snowEnabled !== 'boolean') state.progress.snowEnabled = true;
+        if (state.progress.theme !== 'light' && state.progress.theme !== 'dark') state.progress.theme = 'dark';
+        if (!state.progress.visitLog || typeof state.progress.visitLog !== 'object') state.progress.visitLog = {};
+        if (typeof state.progress.letterText !== 'string') state.progress.letterText = '';
+        if (typeof state.progress.letterSealed !== 'boolean') state.progress.letterSealed = false;
         if (parsed.lang === 'ru' || parsed.lang === 'en') state.lang = parsed.lang;
         // Migrate stale Mickey TMDB ID (13377 -> 13187)
         if (state.progress.pickedMovie) {
@@ -1344,6 +1460,19 @@
 
   function escapeAttr(s) { return escapeHTML(s).replace(/`/g, '&#96;'); }
 
+  // Allowlist for all external/asset URLs. Blocks javascript:/data:text/html:/vbscript:
+  // even if movies.json / recipes.json / config.json is compromised on host/CDN.
+  function safeHttpUrl(u, fallback = '#') {
+    try {
+      const s = String(u == null ? '' : u).trim();
+      if (!s) return fallback;
+      if (/^assets\//.test(s) && !/["'<>\s]/.test(s)) return s;
+      if (/^\/(?!\/)[^"'<>\s]*$/.test(s)) return s;
+      if (/^https:\/\/(www\.youtube\.com|youtu\.be|www\.themoviedb\.org|image\.tmdb\.org|t\.me|vk\.com|www\.kinopoisk\.ru|vkvideo\.ru|yandex\.ru|fonts\.googleapis\.com|fonts\.gstatic\.com)\//.test(s)) return s;
+      return fallback;
+    } catch (_) { return fallback; }
+  }
+
   // All "where to watch" links go to Kinopoisk search: https://www.kinopoisk.ru/index.php?kp_query=<encoded "Title Year">
   // Watch links are built at runtime from the Russian title + year — no stored vendor URLs.
   function watchLinks(titleRu, year) {
@@ -1371,11 +1500,200 @@
     try { return window.location.origin; } catch (_) { return ''; }
   }
 
+  /* -------------------- UX-UPGRADE: STREAK, LETTER, THEME, TG BACKUP -------------------- */
+  function nextDateStr(dateStr) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr || '');
+    if (!m) return '';
+    const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]) + 1);
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
+  }
+
+  function prevDateStr(dateStr) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dateStr || '');
+    if (!m) return '';
+    const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]) - 1);
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
+  }
+
+  // Series of consecutive visit days (visitLog seeded from opened doors for old profiles)
+  function recordVisit() {
+    if (!state.progress.visitLog || typeof state.progress.visitLog !== 'object') state.progress.visitLog = {};
+    if (!state.todayStr) return;
+    Object.keys(state.progress.opened || {}).forEach(d => { state.progress.visitLog[d] = 1; });
+    if (!state.progress.visitLog[state.todayStr]) {
+      state.progress.visitLog[state.todayStr] = 1;
+      saveProgress();
+    }
+    const keys = Object.keys(state.progress.visitLog).sort();
+    if (keys.length > 90) {
+      keys.slice(0, keys.length - 90).forEach(k => delete state.progress.visitLog[k]);
+      saveProgress();
+    }
+  }
+
+  function getStreak() {
+    if (!state.todayStr) return 0;
+    const log = state.progress.visitLog || {};
+    const opened = state.progress.opened || {};
+    const has = (d) => log[d] || opened[d];
+    let streak = 0;
+    let cursor = has(state.todayStr) ? state.todayStr : prevDateStr(state.todayStr);
+    while (cursor && has(cursor) && streak < 40) {
+      streak++;
+      cursor = prevDateStr(cursor);
+    }
+    return streak;
+  }
+
+  function updateStreakUI() {
+    const el = document.getElementById('hero-streak-count');
+    if (el) el.textContent = String(Math.max(1, getStreak()));
+  }
+
+  function applyTheme() {
+    const isLight = state.progress.theme === 'light';
+    if (isLight) document.documentElement.setAttribute('data-theme', 'light');
+    else document.documentElement.removeAttribute('data-theme');
+    const btn = document.getElementById('btn-theme');
+    if (btn) {
+      btn.classList.toggle('is-active', isLight);
+      btn.setAttribute('aria-pressed', String(isLight));
+      const lbl = btn.querySelector('.ctrl-label');
+      if (lbl) lbl.textContent = isLight ? t('theme_btn_night') : t('theme_btn_day');
+    }
+  }
+
+  // Compact progress -> URL-safe base64 (no server, restores tree on any device)
+  function encodeProgressToHash() {
+    const dayNums = (obj) => Object.keys(obj || {}).filter(isDateUnlocked).map(dayNumFromDate);
+    const compact = {
+      v: 1,
+      o: dayNums(state.progress.opened),
+      p: state.progress.pickedMovie || {},
+      d: dayNums(state.progress.doneTask),
+      w: state.progress.wheelSpins || {},
+      g: state.progress.garlandMode || 'gold',
+      c: Object.keys(state.progress.cookedRecipes || {}),
+      s: state.progress.globeShakes || 0,
+      lt: (state.progress.letterText || '').slice(0, 1000),
+      ls: state.progress.letterSealed ? 1 : 0
+    };
+    const json = JSON.stringify(compact);
+    return btoa(unescape(encodeURIComponent(json))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function decodeProgressFromHash(code) {
+    if (!code || code.length > 6000) return null;
+    try {
+      const b64 = code.replace(/-/g, '+').replace(/_/g, '/');
+      const json = decodeURIComponent(escape(atob(b64)));
+      const c = JSON.parse(json);
+      if (!c || typeof c !== 'object' || c.v !== 1) return null;
+      const clean = {};
+      const numToDate = (n) => {
+        n = Number(n);
+        if (!Number.isFinite(n) || n < 5 || n > 31) return null;
+        return `2026-12-${String(n).padStart(2, '0')}`;
+      };
+      if (Array.isArray(c.o)) {
+        clean.opened = {};
+        c.o.forEach(n => { const d = numToDate(n); if (d) clean.opened[d] = true; });
+      }
+      if (c.p && typeof c.p === 'object') {
+        clean.pickedMovie = {};
+        for (const [d, id] of Object.entries(c.p)) {
+          if (/^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(Number(id))) clean.pickedMovie[d] = Number(id);
+        }
+      }
+      if (Array.isArray(c.d)) {
+        clean.doneTask = {};
+        c.d.forEach(n => { const d = numToDate(n); if (d) clean.doneTask[d] = true; });
+      }
+      if (c.w && typeof c.w === 'object') {
+        clean.wheelSpins = {};
+        for (const [d, v] of Object.entries(c.w)) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+          const arr = Array.isArray(v) ? v : [v];
+          const ids = arr.filter(x => typeof x === 'string' && /^[a-z0-9_]{1,40}$/.test(x));
+          if (ids.length) clean.wheelSpins[d] = ids;
+        }
+      }
+      if (typeof c.g === 'string' && /^(gold|cola|frost|party|aurora)$/.test(c.g)) clean.garlandMode = c.g;
+      if (Array.isArray(c.c)) {
+        clean.cookedRecipes = {};
+        c.c.forEach(id => { if (typeof id === 'string' && id.length < 60) clean.cookedRecipes[id] = true; });
+      }
+      if (typeof c.s === 'number' && c.s >= 0 && c.s < 100000) clean.globeShakes = Math.floor(c.s);
+      if (typeof c.lt === 'string') clean.letterText = c.lt.slice(0, 1000);
+      if (c.ls === 1) clean.letterSealed = true;
+      if (clean.pickedMovie) {
+        for (const [k, v] of Object.entries(clean.pickedMovie)) {
+          if (v === 13377) clean.pickedMovie[k] = 13187;
+        }
+      }
+      return clean;
+    } catch (_) { return null; }
+  }
+
+  function restoreProgressFromHash() {
+    let code = '';
+    try {
+      const h = window.location.hash || '';
+      if (h.startsWith('#restore=')) code = h.slice('#restore='.length);
+    } catch (_) {}
+    if (!code) return false;
+    const clean = decodeProgressFromHash(code);
+    if (!clean) return false;
+    state.progress = { ...state.progress, ...clean };
+    if (!state.progress.visitLog || typeof state.progress.visitLog !== 'object') state.progress.visitLog = {};
+    Object.keys(state.progress.opened || {}).forEach(d => { state.progress.visitLog[d] = 1; });
+    saveProgress();
+    try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (_) {}
+    return true;
+  }
+
+  // Letter to 2027 capsule
+  function renderLetter() {
+    const ta = document.getElementById('letter-text');
+    const st = document.getElementById('letter-state');
+    const btn = document.getElementById('btn-letter-seal');
+    if (!ta || !st || !btn) return;
+    const canOpen = state.todayStr && state.config && state.todayStr >= state.config.endDate;
+    const sealed = Boolean(state.progress.letterSealed);
+    if (ta.value !== (state.progress.letterText || '')) ta.value = state.progress.letterText || '';
+    const label = btn.querySelector('span') || btn;
+    if (sealed && !canOpen) {
+      ta.disabled = true;
+      st.textContent = t('letter_sealed_msg');
+      label.textContent = t('letter_edit');
+    } else {
+      ta.disabled = false;
+      if (sealed && canOpen) st.textContent = t('letter_opened_msg');
+      else if ((state.progress.letterText || '').trim()) st.textContent = `${(state.progress.letterText || '').trim().length} / 1000`;
+      else st.textContent = t('letter_empty');
+      label.textContent = (sealed && canOpen) ? t('letter_save') : t('letter_seal');
+      if (sealed && canOpen) { state.progress.letterSealed = false; saveProgress(); }
+    }
+    const ph = ta.getAttribute('data-i18n-ph');
+    if (ph) ta.placeholder = t(ph);
+  }
+
   /* -------------------- SNOWFALL -------------------- */
   function initSnow() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const canvas = document.getElementById('snow-canvas');
     if (!canvas) return;
+    state.snowOn = state.progress.snowEnabled !== false;
+    const applySnowVisibility = () => {
+      canvas.style.display = state.snowOn ? '' : 'none';
+      const btn = document.getElementById('btn-snow');
+      if (btn) {
+        btn.classList.toggle('is-active', state.snowOn);
+        btn.setAttribute('aria-pressed', String(state.snowOn));
+      }
+    };
     const ctx = canvas.getContext('2d');
     let w = 0, h = 0;
     const count = window.innerWidth < 768 ? 28 : 72;
@@ -1387,6 +1705,8 @@
     }
     resize();
     window.addEventListener('resize', resize);
+    applySnowVisibility();
+    state.applySnowVisibility = applySnowVisibility;
 
     for (let i = 0; i < count; i++) {
       const layer = i % 3;
@@ -1402,6 +1722,7 @@
     }
 
     function draw() {
+      if (!state.snowOn) { requestAnimationFrame(draw); return; }
       ctx.clearRect(0, 0, w, h);
       for (const f of flakes) {
         f.phase += 0.01;
@@ -1480,6 +1801,12 @@
       Object.keys(state.progress.opened).filter(isDateUnlocked).length;
 
     updateOpenTodayBtn();
+    updateStreakUI();
+
+    // Teaser: tomorrow's locked door shows a blurred poster silhouette
+    const teaserDate = state.todayStr < state.config.startDate
+      ? state.config.startDate
+      : nextDateStr(state.todayStr);
 
     grid.innerHTML = '';
     state.days.forEach((dayObj) => {
@@ -1502,13 +1829,26 @@
       btn.type = 'button';
 
       if (!unlocked) {
-        btn.className = 'advent-door is-locked' + (matchesMood ? '' : ' is-dimmed');
-        btn.setAttribute('aria-label', `${formatDatePretty(date)} — locked`);
-        btn.innerHTML = `
-          <span class="door-num">${num}</span>
-          <span class="door-month">${t('month_dec')}</span>
-          <span class="door-lock-glyph">✦</span>
-        `;
+        const isTeaser = date === teaserDate && state.days.some(d => d.date === teaserDate);
+        if (isTeaser) {
+          const teaserDay = state.days.find(d => d.date === teaserDate);
+          const teaserMovie = (teaserDay && state.moviesById.get(teaserDay.pick_ids[0])) || movie;
+          btn.className = 'advent-door is-locked is-tomorrow' + (matchesMood ? '' : ' is-dimmed');
+          btn.setAttribute('aria-label', `${formatDatePretty(date)} — ${t('tomorrow_badge')}`);
+          btn.innerHTML = `
+            ${teaserMovie.poster ? `<img class="door-teaser-img" src="${escapeAttr(teaserMovie.poster)}?v=3" alt="" loading="lazy">` : ''}
+            <span class="door-num">${num}</span>
+            <span class="door-tomorrow-label">${escapeHTML(t('tomorrow_badge'))}</span>
+          `;
+        } else {
+          btn.className = 'advent-door is-locked' + (matchesMood ? '' : ' is-dimmed');
+          btn.setAttribute('aria-label', `${formatDatePretty(date)} — locked`);
+          btn.innerHTML = `
+            <span class="door-num">${num}</span>
+            <span class="door-month">${t('month_dec')}</span>
+            <span class="door-lock-glyph">✦</span>
+          `;
+        }
         btn.addEventListener('click', () => {
           audio.playLockedShake();
           btn.classList.remove('shake');
@@ -1662,16 +2002,16 @@
         : t('mood_pick');
 
       const rawTrailer = state.lang === 'ru' ? m.trailer_url : (m.trailer_url_en || m.trailer_url);
-      const trailerUrl = escapeAttr(rawTrailer || '#');
+      const trailerUrl = escapeAttr(safeHttpUrl(rawTrailer));
       const wl = watchLinks(m.title_ru, m.year);
-      const channelUrl = escapeAttr((state.config && state.config.telegramChannelUrl) || 'https://t.me/kinoadvent2027');
-      const tmdbUrl = escapeAttr(m.tmdb_url || '#');
+      const channelUrl = escapeAttr(safeHttpUrl((state.config && state.config.telegramChannelUrl) || 'https://t.me/kinoadvent2027'));
+      const tmdbUrl = escapeAttr(safeHttpUrl(m.tmdb_url));
 
       const card = document.createElement('article');
       card.className = `movie-card ${isSelected ? 'is-selected' : ''}`;
       card.innerHTML = `
         <div class="mc-poster" style="background: ${posterGradient(m)}">
-          ${m.poster ? `<img src="${escapeAttr(m.poster)}?v=3" alt="${escapeAttr(movieTitle(m))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(m.emoji || '✦')}</div>`}
+          ${m.poster ? `<img src="${escapeAttr(safeHttpUrl(m.poster) === '#' ? 'assets/posters/fallback.jpg' : m.poster)}?v=3" alt="${escapeAttr(movieTitle(m))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(m.emoji || '✦')}</div>`}
           <div class="mc-poster-top">
             <span class="mc-badge">${escapeHTML(badgeText)}</span>
             <span class="mc-rating">★ ${Number(m.rating).toFixed(1)}</span>
@@ -2714,9 +3054,9 @@
         <svg class="ach-bauble-icon" viewBox="-30 -38 60 66" aria-hidden="true">
           ${buildGlassBaubleMarkup(ach, `stripAch_${ach.id}`, 22)}
         </svg>
-        <span class="ach-prog">${unlocked ? '✓' : `${val} / ${ach.target}`}</span>
-        <div class="ach-name">${state.lang === 'ru' ? ach.title_ru : ach.title_en}</div>
-        <p class="ach-desc">${state.lang === 'ru' ? ach.desc_ru : ach.desc_en}</p>
+        <span class="ach-prog">${unlocked ? '✓' : `${Number(val) || 0} / ${Number(ach.target) || 0}`}</span>
+        <div class="ach-name">${escapeHTML(state.lang === 'ru' ? ach.title_ru : ach.title_en)}</div>
+        <p class="ach-desc">${escapeHTML(state.lang === 'ru' ? ach.desc_ru : ach.desc_en)}</p>
       `;
       grid.appendChild(item);
     });
@@ -2770,15 +3110,15 @@
       card.type = 'button';
       card.className = 'kitchen-tile';
       card.innerHTML = `
-        <img src="${r.image}" alt="${title}" loading="lazy">
+        <img src="${escapeAttr(safeHttpUrl(r.image))}" alt="${escapeHTML(title)}" loading="lazy">
         <div class="kt-top">
-          <span class="kt-time">★ ${r.minutes} ${t('min_short').toUpperCase()}</span>
-          ${isCooked ? `<span class="kt-cooked-mark">✓ ${t('kitchen_cooked_badge')}</span>` : ''}
+          <span class="kt-time">★ ${Number(r.minutes) || 0} ${escapeHTML(t('min_short').toUpperCase())}</span>
+          ${isCooked ? `<span class="kt-cooked-mark">✓ ${escapeHTML(t('kitchen_cooked_badge'))}</span>` : ''}
         </div>
         <div class="kt-bottom">
-          <h3 class="kt-title">${title}</h3>
-          <p class="kt-desc">${desc}</p>
-          <span class="kt-link">${t('kitchen_open')}</span>
+          <h3 class="kt-title">${escapeHTML(title)}</h3>
+          <p class="kt-desc">${escapeHTML(desc)}</p>
+          <span class="kt-link">${escapeHTML(t('kitchen_open'))}</span>
         </div>
       `;
       card.addEventListener('click', () => openRecipeModal(r.id));
@@ -2791,9 +3131,9 @@
     if (!r) return;
     state.activeRecipeId = r.id;
 
-    document.getElementById('recipe-modal-img').src = r.image;
+    document.getElementById('recipe-modal-img').src = safeHttpUrl(r.image);
     document.getElementById('recipe-modal-img').alt = state.lang === 'ru' ? r.title_ru : r.title_en;
-    document.getElementById('recipe-modal-time').textContent = `${r.minutes} ${t('min_short').toUpperCase()}`;
+    document.getElementById('recipe-modal-time').textContent = `${Number(r.minutes) || 0} ${t('min_short').toUpperCase()}`;
     document.getElementById('recipe-modal-title').textContent = state.lang === 'ru' ? r.title_ru : r.title_en;
     document.getElementById('recipe-modal-pairing').textContent = state.lang === 'ru'
       ? `Идеально под фильм: ${r.pairing_ru}`
@@ -2801,11 +3141,11 @@
 
     const ingList = document.getElementById('recipe-modal-ingredients');
     ingList.innerHTML = (state.lang === 'ru' ? r.ingredients_ru : r.ingredients_en)
-      .map(item => `<li>${item}</li>`).join('');
+      .map(item => `<li>${escapeHTML(item)}</li>`).join('');
 
     const stepList = document.getElementById('recipe-modal-steps');
     stepList.innerHTML = (state.lang === 'ru' ? r.steps_ru : r.steps_en)
-      .map(step => `<li>${step}</li>`).join('');
+      .map(step => `<li>${escapeHTML(step)}</li>`).join('');
 
     updateRecipeCookedBtn();
     const modal = document.getElementById('recipe-modal');
@@ -3996,7 +4336,7 @@
       btn.className = `mosaic-tile ${spanClass}`;
       btn.style.background = posterGradient(m);
       btn.innerHTML = `
-        ${m.poster ? `<img class="mosaic-poster-img" src="${escapeAttr(m.poster)}?v=3" alt="${escapeAttr(movieTitle(m))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(m.emoji || '✦')}</div>`}
+        ${m.poster ? `<img class="mosaic-poster-img" src="${escapeAttr(safeHttpUrl(m.poster))}?v=3" alt="${escapeAttr(movieTitle(m))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(m.emoji || '✦')}</div>`}
         <div class="mt-top">
           <span>★ ${Number(m.rating).toFixed(1)}</span>
           <span>${escapeHTML(`${m.runtime} ${t('min_short')}`)}</span>
@@ -4589,6 +4929,10 @@
       }
     });
 
+    document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+      el.placeholder = t(el.getAttribute('data-i18n-ph'));
+    });
+
     updateHeroTicket();
     renderCalendar();
     updateOpenTodayBtn();
@@ -4603,6 +4947,12 @@
     renderMosaic();
     renderQuoteSlider();
     renderWrapped();
+    updateStreakUI();
+    renderLetter();
+    applyTheme();
+    if (state.setMusicUI) state.setMusicUI(audio.musicEnabled);
+    if (state.setFireplaceUI) state.setFireplaceUI(audio.fireRunning);
+    if (state.applySnowVisibility) state.applySnowVisibility();
     if (state.activeRecipeId && document.getElementById('recipe-modal').classList.contains('is-open')) {
       openRecipeModal(state.activeRecipeId);
     }
@@ -4685,17 +5035,35 @@
       });
     }
 
-    // Music Toggle
+    // Music Toggle (mutes fireplace crackle while playing, and vice versa)
+    const setMusicUI = (on) => {
+      btnMusic.classList.toggle('is-active', on);
+      btnMusic.setAttribute('aria-pressed', String(on));
+    };
+    const setFireplaceUI = (on) => {
+      if (btnFireAudio) {
+        btnFireAudio.classList.toggle('is-on', on);
+        btnFireAudio.setAttribute('aria-pressed', String(on));
+        const lbl = document.getElementById('fireplace-audio-label');
+        if (lbl) lbl.textContent = on ? t('hearth_audio_off') : t('hearth_audio_on');
+      }
+    };
+    state.setMusicUI = setMusicUI;
+    state.setFireplaceUI = setFireplaceUI;
     const btnMusic = document.getElementById('btn-music');
     btnMusic.addEventListener('click', () => {
       if (audio.musicEnabled) {
         audio.stopMusic();
-        btnMusic.classList.remove('is-active');
-        btnMusic.setAttribute('aria-pressed', 'false');
+        audio._duckedByFire = false;
+        setMusicUI(false);
       } else {
+        if (audio.fireRunning) {
+          audio.stopFireplace();
+          audio._duckedByFire = false;
+          setFireplaceUI(false);
+        }
         audio.startMusic();
-        btnMusic.classList.add('is-active');
-        btnMusic.setAttribute('aria-pressed', 'true');
+        setMusicUI(true);
       }
     });
 
@@ -4718,6 +5086,73 @@
       saveProgress();
       applyLanguage();
     });
+
+    // Snow on/off (lightweight mode for weak phones, persisted)
+    const btnSnow = document.getElementById('btn-snow');
+    if (btnSnow) {
+      btnSnow.addEventListener('click', () => {
+        state.snowOn = !state.snowOn;
+        state.progress.snowEnabled = state.snowOn;
+        saveProgress();
+        if (state.applySnowVisibility) state.applySnowVisibility();
+        else {
+          const c = document.getElementById('snow-canvas');
+          if (c) c.style.display = state.snowOn ? '' : 'none';
+          btnSnow.classList.toggle('is-active', state.snowOn);
+          btnSnow.setAttribute('aria-pressed', String(state.snowOn));
+        }
+      });
+    }
+
+    // Day / Night theme (dark default, warm light cream-gold)
+    const btnTheme = document.getElementById('btn-theme');
+    if (btnTheme) {
+      btnTheme.addEventListener('click', () => {
+        state.progress.theme = state.progress.theme === 'light' ? 'dark' : 'light';
+        saveProgress();
+        applyTheme();
+      });
+    }
+
+    // Letter to 2027 capsule
+    const btnLetterSeal = document.getElementById('btn-letter-seal');
+    if (btnLetterSeal) {
+      btnLetterSeal.addEventListener('click', () => {
+        const ta = document.getElementById('letter-text');
+        const canOpen = state.todayStr && state.config && state.todayStr >= state.config.endDate;
+        if (state.progress.letterSealed && !canOpen) {
+          state.progress.letterSealed = false;
+          saveProgress();
+          renderLetter();
+          if (ta) ta.focus();
+          return;
+        }
+        state.progress.letterText = (ta ? ta.value : '').slice(0, 1000);
+        state.progress.letterSealed = !canOpen;
+        saveProgress();
+        renderLetter();
+        if (state.progress.letterSealed) {
+          audio.playBell();
+          showToast(t('toast_letter_sealed'));
+        }
+      });
+    }
+
+    // Telegram backup: compact progress in URL hash -> t.me/share/url (no server)
+    const btnTgBackup = document.getElementById('btn-tg-backup');
+    if (btnTgBackup) {
+      btnTgBackup.addEventListener('click', () => {
+        try {
+          const code = encodeProgressToHash();
+          const pageUrl = window.location.href.split('#')[0] + '#restore=' + code;
+          const text = state.lang === 'ru'
+            ? 'Мой Кино-Адвент 2026 — нажми, чтобы восстановить мою ёлку и прогресс'
+            : 'My Cinema Advent 2026 — tap to restore my tree and progress';
+          window.open('https://t.me/share/url?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(text), '_blank', 'noopener');
+          showToast(t('toast_tg_backup'));
+        } catch (_) {}
+      });
+    }
 
     // Mobile burger navigation (<920px)
     const btnBurger = document.getElementById('btn-burger');
@@ -4872,18 +5307,26 @@
     }
 
     // Fireplace Controls (Связка 1: каждый вечер у камина идёт в прогресс)
+    // Ducking: fireplace pauses background music (resumes after), music stops fireplace
     const btnFireAudio = document.getElementById('btn-fireplace-audio');
     if (btnFireAudio) {
       btnFireAudio.addEventListener('click', () => {
-        const lbl = document.getElementById('fireplace-audio-label');
         if (audio.fireRunning) {
           audio.stopFireplace();
-          btnFireAudio.setAttribute('aria-pressed', 'false');
-          if (lbl) lbl.textContent = t('hearth_audio_on');
+          state.setFireplaceUI(false);
+          if (audio._duckedByFire) {
+            audio._duckedByFire = false;
+            audio.startMusic();
+            state.setMusicUI(true);
+          }
         } else {
+          if (audio.musicEnabled) {
+            audio.stopMusic();
+            audio._duckedByFire = true;
+            state.setMusicUI(false);
+          }
           audio.startFireplace();
-          btnFireAudio.setAttribute('aria-pressed', 'true');
-          if (lbl) lbl.textContent = t('hearth_audio_off');
+          state.setFireplaceUI(true);
           if (recordFireplaceNight()) {
             showToast(state.lang === 'ru' ? 'Уютный вечер засчитан! Загляни к ёлке — там стало теплее.' : 'Cozy night counted!');
           }
@@ -5111,6 +5554,11 @@
         if (!Array.isArray(state.progress.oracleLog)) state.progress.oracleLog = [];
         if (!state.progress.fireplaceNights || typeof state.progress.fireplaceNights !== 'object') state.progress.fireplaceNights = {};
         if (!['tree', 'fireplace', 'globe', 'posters'].includes(state.progress.postcardTheme)) state.progress.postcardTheme = 'tree';
+        if (typeof state.progress.snowEnabled !== 'boolean') state.progress.snowEnabled = true;
+        if (state.progress.theme !== 'light' && state.progress.theme !== 'dark') state.progress.theme = 'dark';
+        if (!state.progress.visitLog || typeof state.progress.visitLog !== 'object') state.progress.visitLog = {};
+        if (typeof state.progress.letterText !== 'string') state.progress.letterText = '';
+        if (typeof state.progress.letterSealed !== 'boolean') state.progress.letterSealed = false;
             if (parsed.lang === 'ru' || parsed.lang === 'en') state.lang = parsed.lang;
             saveProgress();
             applyLanguage();
@@ -5138,7 +5586,9 @@
             extraSpinDate: '', garlandMode: 'gold', lang: state.lang,
             cookedRecipes: {}, globeShakes: 0, globeScene: 'snowman',
             oracleLog: [], fireplaceNights: {}, postcardTheme: 'tree',
-            customFlakes: [], unlockedAch: {}
+            customFlakes: [], unlockedAch: {},
+            snowEnabled: true, theme: 'dark', visitLog: {},
+            letterText: '', letterSealed: false
           };
           saveProgress();
           applyLanguage();
@@ -5250,7 +5700,7 @@
             }
           });
           html += `<button type="button" class="cmd-item ${idx === 0 ? 'is-active' : ''}" data-cmd-idx="${idx}" role="option">
-            ${m.poster ? `<img class="cmd-thumb" src="${escapeAttr(m.poster)}?v=3" alt="" width="28" height="40" loading="lazy">` : `<div class="cmd-thumb cmd-thumb-fallback" aria-hidden="true">${escapeHTML((m.emoji || '✦').slice(0, 2))}</div>`}
+            ${m.poster ? `<img class="cmd-thumb" src="${escapeAttr(safeHttpUrl(m.poster))}?v=3" alt="" width="28" height="40" loading="lazy">` : `<div class="cmd-thumb cmd-thumb-fallback" aria-hidden="true">${escapeHTML((m.emoji || '✦').slice(0, 2))}</div>`}
             <div class="cmd-item-main">
               <div class="cmd-item-title">${escapeHTML(movieTitle(m))}</div>
               <div class="cmd-item-meta">${escapeHTML(`${m.year} · ${m.runtime} ${t('min_short')} · ${movieGenres(m)}`)}</div>
@@ -5350,6 +5800,10 @@
       state.days = movData.days || [];
       tasks.forEach(tk => state.tasksByDate.set(tk.date, tk));
 
+      // Telegram backup restore (?no server: #restore=...) then daily-visit streak mark
+      const restoredFromLink = restoreProgressFromHash();
+      recordVisit();
+
       // Channel button: single source of truth is config.telegramChannelUrl
       try {
         const tgChannel = document.getElementById('footer-tg-channel');
@@ -5366,6 +5820,7 @@
       bindEvents();
       applyLanguage();
       checkAchievements(true);
+      if (restoredFromLink) showToast(t('toast_imported'));
 
       const cmdCatEl = document.getElementById('cmd-catalog-count');
       if (cmdCatEl && state.movies.length) cmdCatEl.textContent = `${state.movies.length} фильмов`;
