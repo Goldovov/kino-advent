@@ -1,0 +1,6 @@
+# Dev-файлы (не нужны в релизе сайта)
+*.py
+*.md
+opencode.json
+skills-lock.json
+.agents/

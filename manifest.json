@@ -2,8 +2,21 @@
   "name": "Кино-Адвент — 27 фильмов до Нового года",
   "short_name": "Кино-Адвент",
   "description": "Новогодний кино-адвент с 5 по 31 декабря 2026: по одному фильму на вечер, простые зимние дела, ёлка и колесо фортуны.",
-  "start_url": "./index.html",
+  "id": "./",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0E0D0C",
-  "theme_color": "#0E0D0C"
+  "theme_color": "#0E0D0C",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }

@@ -1192,6 +1192,9 @@
       cookedRecipes: {},
       globeShakes: 0,
       globeScene: 'snowman',
+      oracleLog: [],
+      fireplaceNights: {},
+      postcardTheme: 'tree',
       customFlakes: [],
       unlockedAch: {}
     }
@@ -1219,6 +1222,9 @@
         if (!state.progress.unlockedAch) state.progress.unlockedAch = {};
         if (typeof state.progress.globeShakes !== 'number') state.progress.globeShakes = 0;
         if (!state.progress.globeScene) state.progress.globeScene = 'snowman';
+        if (!Array.isArray(state.progress.oracleLog)) state.progress.oracleLog = [];
+        if (!state.progress.fireplaceNights || typeof state.progress.fireplaceNights !== 'object') state.progress.fireplaceNights = {};
+        if (!['tree', 'fireplace', 'globe', 'posters'].includes(state.progress.postcardTheme)) state.progress.postcardTheme = 'tree';
         if (parsed.lang === 'ru' || parsed.lang === 'en') state.lang = parsed.lang;
         // Migrate stale Mickey TMDB ID (13377 -> 13187)
         if (state.progress.pickedMovie) {
@@ -1871,7 +1877,8 @@
       giftsLayer.innerHTML = '';
       const cookedCnt = Object.keys(state.progress.cookedRecipes || {}).length;
       const bonusGifts = state.progress.bonusGifts || 0;
-      const totalGifts = Math.min(5, Math.max(1, Math.floor(openedDates.length / 2) + cookedCnt + bonusGifts));
+      const hearthGifts = Math.floor(Object.keys(state.progress.fireplaceNights || {}).length / 2); // +1 подарок за каждые 2 вечера у камина
+      const totalGifts = Math.min(5, Math.max(1, Math.floor(openedDates.length / 2) + cookedCnt + bonusGifts + hearthGifts));
       const GIFT_DEFS = [
         { x: 178, y: 566, w: 46, h: 38, box: '#8F1820', rib: '#F2D07D', wish_ru: 'Пусть в 2027 году рядом всегда будут люди, с которыми тепло молчать и весело смеяться.', wish_en: 'May 2027 surround you with people who feel like home.' },
         { x: 298, y: 564, w: 50, h: 40, box: '#174A38', rib: '#E8C67A', wish_ru: 'Желаем неожиданного путешествия и вечера, который запомнится навсегда.', wish_en: 'Wishing you an unforgettable journey and a night you will cherish forever.' },
@@ -2172,6 +2179,13 @@
       else if (v) state.progress.wheelSpins[k] = [v];
       else delete state.progress.wheelSpins[k];
     }
+    // Single-use bonus invariant: extraSpinDate may only survive while the day
+    // has exactly 1 spin (clears stale/farmed flags from older saves).
+    if (state.progress.extraSpinDate) {
+      if (getWheelPrizes(state.progress.extraSpinDate).length !== 1) {
+        state.progress.extraSpinDate = '';
+      }
+    }
   }
 
   function getWheelPrizeCount() {
@@ -2225,12 +2239,17 @@
 
   function spinWheel() {
     if (state.wheelSpinning) return;
-    const alreadySpun = getWheelPrizes(state.todayStr).length > 0;
+    const spinsToday = getWheelPrizes(state.todayStr).length;
+    const alreadySpun = spinsToday > 0;
     const hasExtra = state.progress.extraSpinDate === state.todayStr;
-    if (alreadySpun && !hasExtra) {
+    // Hard cap: no more than 2 spins per day, bonus is strictly single-use
+    if (spinsToday >= 2 || (alreadySpun && !hasExtra)) {
       showToast(t('wheel_spun_btn'));
       return;
     }
+    // This spin consumes the bonus (if it is one); a fresh extra_spin prize
+    // below grants exactly one new bonus — so max 2 spins/day total.
+    const wasBonusSpin = alreadySpun && hasExtra;
 
     state.wheelSpinning = true;
     const n = state.prizes.length;
@@ -2269,11 +2288,14 @@
       } else {
         state.wheelSpinning = false;
         const prize = state.prizes[targetIdx];
-        // Append prize: extra_spin grants one more spin but never erases earlier prizes of the day
+        // Append prize: extra_spin grants one more spin but never erases earlier prizes of the day.
+        // The bonus is single-use: a bonus spin always consumes it, a first spin
+        // grants it only when the prize itself is extra_spin (max 2 spins/day).
         const prev = getWheelPrizes(state.todayStr);
         prev.push(prize.id);
         state.progress.wheelSpins[state.todayStr] = prev;
-        state.progress.extraSpinDate = prize.effect === 'extra_spin' ? state.todayStr : '';
+        if (wasBonusSpin) state.progress.extraSpinDate = '';
+        else state.progress.extraSpinDate = (prize.effect === 'extra_spin' && prev.length === 1) ? state.todayStr : '';
         saveProgress();
         audio.playWinFanfare();
         updateWheelUI();
@@ -2722,6 +2744,7 @@
     }
     renderAchievements();
     renderInteractiveTreeOverlay();
+    try { updateFireplaceDecor(); } catch (_) {}
   }
 
   /* -------------------- DECEMBER KITCHEN (RECIPES) -------------------- */
@@ -3241,7 +3264,7 @@
     gingerbread: {
       ru: [
         '«Не мои пуговки из глазури!» — Челлендж от Пряни: приготовь сегодня горячий шоколад с щепоткой соли из Кухни декабря.',
-        'Пряня требует: включи «Шрек Мороз» или «Один дома» и съешь минимум два мандарина за просмотром!',
+        'Пряня требует: включи «Шрек Мороз, зелёный нос» или «Один дома» и съешь минимум два мандарина за просмотром!',
         'Сладкий квест от Пряни: испеки имбирных человечков и нарисуй самому кривому самое довольное лицо.',
         'Пряня советует: добавь в чай или какао щепотку корицы — квартира сразу запахнет как рождественская ярмарка.'
       ],
@@ -3268,6 +3291,16 @@
     }
   };
 
+  function pushOracleLog(scene, text) {
+    if (!text) return;
+    if (!Array.isArray(state.progress.oracleLog)) state.progress.oracleLog = [];
+    state.progress.oracleLog.push({ date: state.todayStr || '', scene, text: String(text).slice(0, 500) });
+    if (state.progress.oracleLog.length > 12) {
+      state.progress.oracleLog = state.progress.oracleLog.slice(-12);
+    }
+    saveProgress();
+  }
+
   function revealGlobeOracle() {
     const tagEl = document.getElementById('globe-oracle-tag');
     const textEl = document.getElementById('globe-oracle-text');
@@ -3283,6 +3316,7 @@
       textEl.textContent = state.lang === 'ru'
         ? `«${movieTitle(m)}» (${m.year}) — ${movieOverview(m)}`
         : `“${movieTitle(m)}” (${m.year}) — ${movieOverview(m)}`;
+      pushOracleLog(scene, textEl.textContent);
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'btn-text';
@@ -3295,6 +3329,7 @@
         openDayModal(targetDate, 'daily', false);
       });
       actEl.appendChild(btn);
+      renderWrapped();
       return;
     }
 
@@ -3307,6 +3342,36 @@
     };
     if (tagEl) tagEl.textContent = labels[scene] || '';
     textEl.textContent = msg;
+    pushOracleLog(scene, msg);
+    // Связка 2: кросс-кнопки из шара в Кухню и к Камину
+    if (scene === 'gingerbread') {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn-text';
+      btn.textContent = state.lang === 'ru' ? 'Открыть Кухню декабря →' : 'Open December Kitchen →';
+      btn.addEventListener('click', () => {
+        const sec = document.getElementById('kitchen-section');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      actEl.appendChild(btn);
+    } else if (scene === 'cabin') {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn-text';
+      btn.textContent = state.lang === 'ru' ? 'Включить треск камина →' : 'Turn on fireplace crackle →';
+      btn.addEventListener('click', () => {
+        try { audio.startFireplace(); } catch (_) {}
+        recordFireplaceNight();
+        const lbl = document.getElementById('fireplace-audio-label');
+        const btnAudio = document.getElementById('btn-fireplace-audio');
+        if (btnAudio) btnAudio.setAttribute('aria-pressed', 'true');
+        if (lbl) lbl.textContent = t('hearth_audio_off');
+        const sec = document.getElementById('fireplace-section');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      actEl.appendChild(btn);
+    }
+    renderWrapped();
   }
 
   function updateGlobeUI() {
@@ -3565,6 +3630,88 @@
   }
 
   let fireplace = null;
+
+  /* -------------------- СВЯЗКА 1: ВЕЧЕРА У КАМИНА -------------------- */
+  function getFireplaceNightsCount() {
+    return Object.keys(state.progress.fireplaceNights || {}).length;
+  }
+
+  function getFireplaceGiftBonus() {
+    return Math.floor(getFireplaceNightsCount() / 2);
+  }
+
+  // Первый stoke() или включение треска за день = +1 уютный вечер. Возвращает true, если вечер новый.
+  function recordFireplaceNight() {
+    const day = state.todayStr || getBestOpenableDate();
+    if (!state.progress.fireplaceNights || typeof state.progress.fireplaceNights !== 'object') {
+      state.progress.fireplaceNights = {};
+    }
+    if (state.progress.fireplaceNights[day]) return false;
+    state.progress.fireplaceNights[day] = 1;
+    saveProgress();
+    updateFireplaceDecor();
+    renderInteractiveTreeOverlay();
+    renderWrapped();
+    return true;
+  }
+
+  function updateFireplaceStatUI() {
+    const el = document.getElementById('fireplace-night-stat');
+    if (!el) return;
+    const n = getFireplaceNightsCount();
+    el.textContent = state.lang === 'ru' ? `Вечеров у камина: ${n}` : `Cozy nights: ${n}`;
+  }
+
+  // Этапы декора: 1+ вечер — свечи ярко, 3+ — гирлянда ярче, 5+ — тёплые окна домика.
+  // Плюс мини-маркеры открытых ачивок на каминной полке (baker / snowflake / snowman).
+  function updateFireplaceDecor() {
+    updateFireplaceStatUI();
+    const svg = document.getElementById('fireplace-svg');
+    if (!svg) return;
+    const n = getFireplaceNightsCount();
+    const stage = n >= 5 ? 3 : n >= 3 ? 2 : n >= 1 ? 1 : 0;
+    svg.setAttribute('data-cozy-stage', String(stage));
+    svg.querySelectorAll('.fp-candle-flame').forEach(f => {
+      f.setAttribute('opacity', stage >= 1 ? '1' : '0.55');
+    });
+    svg.querySelectorAll('.fp-garland-bulb').forEach(b => {
+      b.setAttribute('opacity', stage >= 2 ? '1' : '0.55');
+      b.setAttribute('r', stage >= 2 ? '2.6' : '2.2');
+    });
+    const halos = document.getElementById('fp-window-halos');
+    if (halos) halos.setAttribute('opacity', stage >= 3 ? '1' : '0.72');
+
+    let layer = svg.querySelector('#fp-ach-decor-layer');
+    if (!layer) {
+      layer = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      layer.setAttribute('id', 'fp-ach-decor-layer');
+      svg.appendChild(layer);
+    }
+    const marks = [];
+    try {
+      if (typeof isAchievementUnlocked === 'function') {
+        const byId = (id) => (typeof ACHIEVEMENTS !== 'undefined' ? ACHIEVEMENTS.find(a => a.id === id) : null);
+        const baker = byId('baker');
+        const flake = byId('snowflake');
+        const snow = byId('snowman');
+        if (baker && isAchievementUnlocked(baker)) marks.push('baker');
+        if (flake && isAchievementUnlocked(flake)) marks.push('snowflake');
+        if (snow && isAchievementUnlocked(snow)) marks.push('snowman');
+      }
+    } catch (_) {}
+    // Fallback по сырому прогрессу, если ачивки ещё не инициализированы
+    if (!marks.length) {
+      if (Object.keys(state.progress.cookedRecipes || {}).length >= 2) marks.push('baker');
+      if ((state.progress.customFlakes || []).length >= 1) marks.push('snowflake');
+      if ((state.progress.globeShakes || 0) >= 3) marks.push('snowman');
+    }
+    layer.innerHTML = marks.map((m, i) => {
+      const x = 120 + i * 34;
+      if (m === 'baker') return `<g transform="translate(${x},132)"><circle r="9" fill="#B86B32" stroke="#5E2D0C" stroke-width="1"/><circle cx="-3" cy="-2" r="1.4" fill="#FFF"/><circle cx="3" cy="-2" r="1.4" fill="#1F140E"/><path d="M-3,3 Q0,5.5 3,3" stroke="#FFF" stroke-width="1.2" fill="none" stroke-linecap="round"/></g>`;
+      if (m === 'snowflake') return `<g transform="translate(${x},132)"><g stroke="#D9F2FF" stroke-width="1.4" stroke-linecap="round"><line x1="0" y1="-8" x2="0" y2="8"/><line x1="-7" y1="0" x2="7" y2="0"/><line x1="-5" y1="-5" x2="5" y2="5"/><line x1="-5" y1="5" x2="5" y2="-5"/></g><circle r="1.8" fill="#FFF"/></g>`;
+      return `<g transform="translate(${x},132)"><circle cy="4" r="6" fill="#FFF" stroke="#9AB8D1" stroke-width="1"/><circle cy="-4" r="4" fill="#FFF" stroke="#9AB8D1" stroke-width="1"/><circle cx="-1.5" cy="-4.5" r="0.8" fill="#1A1817"/><circle cx="1.5" cy="-4.5" r="0.8" fill="#1A1817"/></g>`;
+    }).join('');
+  }
 
   /* -------------------- FREEHAND PENCIL SNOWFLAKE STUDIO -------------------- */
   class SnowflakeStudio {
@@ -3890,89 +4037,215 @@
     const mList = document.getElementById('wrap-movies-list');
     const tList = document.getElementById('wrap-tasks-list');
     const pList = document.getElementById('wrap-prizes-list');
+    const cList = document.getElementById('wrap-cozy-list');
+    const oList = document.getElementById('wrap-oracle-list');
 
     const movieEntries = Object.entries(state.progress.pickedMovie).filter(([d]) => isDateUnlocked(d)).sort();
-    mList.innerHTML = movieEntries.length
-      ? movieEntries.map(([d, id]) => {
-          const m = state.moviesById.get(id);
-          return m ? `<li><span>${escapeHTML(movieTitle(m))}</span><span style="color:var(--gold)">${dayNumFromDate(d)} ${escapeHTML(t('month_dec'))}</span></li>` : '';
-        }).join('')
-      : `<li class="wrap-empty">${escapeHTML(t('empty_movies'))}</li>`;
+    if (mList) {
+      mList.innerHTML = movieEntries.length
+        ? movieEntries.map(([d, id]) => {
+            const m = state.moviesById.get(id);
+            return m ? `<li><span>${escapeHTML(movieTitle(m))}</span><span style="color:var(--gold)">${dayNumFromDate(d)} ${escapeHTML(t('month_dec'))}</span></li>` : '';
+          }).join('')
+        : `<li class="wrap-empty">${escapeHTML(t('empty_movies'))}</li>`;
+    }
 
     const taskEntries = Object.keys(state.progress.doneTask).filter(isDateUnlocked).sort();
-    tList.innerHTML = taskEntries.length
-      ? taskEntries.map(d => {
-          const tk = state.tasksByDate.get(d);
-          return tk ? `<li><span>${escapeHTML(state.lang === 'ru' ? tk.title_ru : tk.title_en)}</span><span style="color:var(--gold)">✓</span></li>` : '';
-        }).join('')
-      : `<li class="wrap-empty">${escapeHTML(t('empty_tasks'))}</li>`;
+    if (tList) {
+      tList.innerHTML = taskEntries.length
+        ? taskEntries.map(d => {
+            const tk = state.tasksByDate.get(d);
+            return tk ? `<li><span>${escapeHTML(state.lang === 'ru' ? tk.title_ru : tk.title_en)}</span><span style="color:var(--gold)">✓</span></li>` : '';
+          }).join('')
+        : `<li class="wrap-empty">${escapeHTML(t('empty_tasks'))}</li>`;
+    }
 
     const prizeEntries = Object.entries(state.progress.wheelSpins).filter(([d]) => isDateUnlocked(d)).sort()
       .flatMap(([d, v]) => {
         const ids = Array.isArray(v) ? v : [v];
         return ids.filter(Boolean).map(pid => [d, pid]);
       });
-    pList.innerHTML = prizeEntries.length
-      ? prizeEntries.map(([d, pid]) => {
-          const pr = state.prizes.find(x => x.id === pid);
-          return pr ? `<li><span>${escapeHTML(state.lang === 'ru' ? pr.title_ru : pr.title_en)}</span><span style="color:var(--gold)">${dayNumFromDate(d)} ${escapeHTML(t('month_dec'))}</span></li>` : '';
-        }).join('')
-      : `<li class="wrap-empty">${escapeHTML(t('empty_prizes'))}</li>`;
+    if (pList) {
+      pList.innerHTML = prizeEntries.length
+        ? prizeEntries.map(([d, pid]) => {
+            const pr = state.prizes.find(x => x.id === pid);
+            return pr ? `<li><span>${escapeHTML(state.lang === 'ru' ? pr.title_ru : pr.title_en)}</span><span style="color:var(--gold)">${dayNumFromDate(d)} ${escapeHTML(t('month_dec'))}</span></li>` : '';
+          }).join('')
+        : `<li class="wrap-empty">${escapeHTML(t('empty_prizes'))}</li>`;
+    }
+
+    // Связки 1–3: уютный блок — кухня, снежинки, шар, камин
+    if (cList) {
+      const cooked = Object.keys(state.progress.cookedRecipes || {}).length;
+      const totalRecipes = state.recipes.length || 6;
+      const flakes = (state.progress.customFlakes || []).length;
+      const shakes = state.progress.globeShakes || 0;
+      const nights = Object.keys(state.progress.fireplaceNights || {}).length;
+      const rows = state.lang === 'ru'
+        ? [
+            `<li><span>Кухня: приготовлено</span><span style="color:var(--gold)">${cooked} / ${totalRecipes}</span></li>`,
+            `<li><span>Снежинок вырезано</span><span style="color:var(--gold)">${flakes}</span></li>`,
+            `<li><span>Встрясок шара</span><span style="color:var(--gold)">${shakes}</span></li>`,
+            `<li><span>Вечеров у камина</span><span style="color:var(--gold)">${nights}</span></li>`
+          ]
+        : [
+            `<li><span>Kitchen cooked</span><span style="color:var(--gold)">${cooked} / ${totalRecipes}</span></li>`,
+            `<li><span>Paper snowflakes</span><span style="color:var(--gold)">${flakes}</span></li>`,
+            `<li><span>Globe shakes</span><span style="color:var(--gold)">${shakes}</span></li>`,
+            `<li><span>Fireplace nights</span><span style="color:var(--gold)">${nights}</span></li>`
+          ];
+      cList.innerHTML = rows.join('');
+    }
+
+    // Связка 2: последние послания оракула из снежного шара
+    if (oList) {
+      const log = (state.progress.oracleLog || []).slice(-4).reverse();
+      oList.innerHTML = log.length
+        ? log.map(e => `<li><span>${escapeHTML((e.text || '').slice(0, 90))}</span><span style="color:var(--gold)">${escapeHTML(e.date ? String(e.date).slice(5) : '')}</span></li>`).join('')
+        : `<li class="wrap-empty">${escapeHTML(state.lang === 'ru' ? 'Потряси снежный шар — здесь соберутся его послания.' : 'Shake the snow globe to collect its messages here.')}</li>`;
+    }
+
+    // Подсветка активной темы открытки
+    document.querySelectorAll('#postcard-themes .gm-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.theme === (state.progress.postcardTheme || 'tree'));
+    });
+
+    const cozyTitle = document.getElementById('wrap-cozy-title');
+    if (cozyTitle) cozyTitle.textContent = state.lang === 'ru' ? 'Уют и кухня' : 'Hearth & Kitchen';
+    const oracleTitle = document.getElementById('wrap-oracle-title');
+    if (oracleTitle) oracleTitle.textContent = state.lang === 'ru' ? 'Послания шара' : 'Globe Messages';
   }
 
-  function generateWrappedPostcard() {
-    const canvas = document.getElementById('postcard-canvas');
-    const ctx = canvas.getContext('2d');
-    const W = canvas.width;
-    const H = canvas.height;
+  function postcardStats() {
+    const openedCount = Object.keys(state.progress.opened).filter(isDateUnlocked).length;
+    const taskCount = Object.keys(state.progress.doneTask).filter(isDateUnlocked).length;
+    const prizeCount = getWheelPrizeCount();
+    const cooked = Object.keys(state.progress.cookedRecipes || {}).length;
+    const totalRecipes = state.recipes.length || 6;
+    const flakes = (state.progress.customFlakes || []).length;
+    const shakes = state.progress.globeShakes || 0;
+    const nights = Object.keys(state.progress.fireplaceNights || {}).length;
+    return { openedCount, taskCount, prizeCount, cooked, totalRecipes, flakes, shakes, nights };
+  }
 
-    // Borderless Warm Cinema Hall Editorial Postcard (matches MUBI / A24 site aesthetic)
-    ctx.fillStyle = '#0E0D0C';
-    ctx.fillRect(0, 0, W, H);
-
-    // Subtle deep forest vignette behind the tree
-    const treeGlow = ctx.createRadialGradient(W / 2, 430, 30, W / 2, 430, 340);
-    treeGlow.addColorStop(0, 'rgba(18, 42, 33, 0.72)');
-    treeGlow.addColorStop(1, 'rgba(14, 13, 12, 0)');
-    ctx.fillStyle = treeGlow;
-    ctx.fillRect(0, 180, W, 520);
-
-    // Top minimal editorial masthead
+  function drawPostcardHeader(ctx, W, title) {
     ctx.textAlign = 'left';
     ctx.fillStyle = '#C42027';
     ctx.font = '700 20px Manrope, sans-serif';
     ctx.fillText('КИНО-АДВЕНТ', 72, 96);
-
     ctx.textAlign = 'right';
     ctx.fillStyle = 'rgba(243, 239, 231, 0.52)';
     ctx.font = '600 20px Manrope, sans-serif';
     ctx.fillText('ДЕКАБРЬ 2026', W - 72, 96);
-
-    // Thin top hairline rule
     ctx.strokeStyle = 'rgba(243, 239, 231, 0.14)';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(72, 122);
     ctx.lineTo(W - 72, 122);
     ctx.stroke();
-
-    // Editorial Serif Title
     ctx.textAlign = 'center';
     ctx.fillStyle = '#F3EFE7';
     ctx.font = '500 72px "Cormorant Garamond", Georgia, serif';
-    ctx.fillText(state.lang === 'ru' ? 'Мой декабрь в кино' : 'My December in Film', W / 2, 206);
+    ctx.fillText(title, W / 2, 206);
+  }
 
-    // Draw live lit tree from interactive-tree-canvas (includes twinkling lights + tinsel!)
-    const liveTreeCanvas = document.getElementById('interactive-tree-canvas');
-    if (liveTreeCanvas) {
-      ctx.drawImage(liveTreeCanvas, W / 2 - 175, 224, 350, 418);
+  function drawPostcardStatsRow(ctx, W, y0, stats) {
+    // stats: array of 3 {num, lbl} — рисует одну строку из 3 колонок
+    ctx.strokeStyle = 'rgba(243, 239, 231, 0.14)';
+    ctx.beginPath();
+    ctx.moveTo(72, y0);
+    ctx.lineTo(W - 72, y0);
+    ctx.moveTo(72, y0 + 120);
+    ctx.lineTo(W - 72, y0 + 120);
+    ctx.moveTo(W / 3, y0 + 20);
+    ctx.lineTo(W / 3, y0 + 100);
+    ctx.moveTo((W / 3) * 2, y0 + 20);
+    ctx.lineTo((W / 3) * 2, y0 + 100);
+    ctx.stroke();
+    stats.forEach((s, i) => {
+      const x = (W / 6) + i * (W / 3);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#F3EFE7';
+      ctx.font = '500 54px "Cormorant Garamond", Georgia, serif';
+      ctx.fillText(String(s.num), x, y0 + 64);
+      ctx.fillStyle = 'rgba(243, 239, 231, 0.54)';
+      ctx.font = '500 19px Manrope, sans-serif';
+      ctx.fillText(s.lbl, x, y0 + 98);
+    });
+  }
+
+  function drawPostcardFilms(ctx, W, yStart, maxItems) {
+    ctx.textAlign = 'left';
+    ctx.fillStyle = 'rgba(243, 239, 231, 0.45)';
+    ctx.font = '600 18px Manrope, sans-serif';
+    ctx.fillText(state.lang === 'ru' ? 'ВЫБРАННЫЕ ФИЛЬМЫ' : 'SELECTED FILMS', 72, yStart);
+    const pickedMovies = Object.entries(state.progress.pickedMovie)
+      .filter(([d]) => isDateUnlocked(d))
+      .map(([d, id]) => ({ d, m: state.moviesById.get(id) }))
+      .filter(x => x.m)
+      .slice(0, maxItems);
+    if (pickedMovies.length) {
+      pickedMovies.forEach(({ d, m }, idx) => {
+        const y = yStart + 66 + idx * 62;
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#F3EFE7';
+        ctx.font = '500 32px "Cormorant Garamond", Georgia, serif';
+        ctx.fillText(`${movieTitle(m)} (${m.year})`.slice(0, 38), 72, y);
+        ctx.textAlign = 'right';
+        ctx.fillStyle = 'rgba(243, 239, 231, 0.45)';
+        ctx.font = '500 20px Manrope, sans-serif';
+        ctx.fillText(`${dayNumFromDate(d)} ${t('month_dec')}`, W - 72, y);
+        ctx.strokeStyle = 'rgba(243, 239, 231, 0.1)';
+        ctx.beginPath();
+        ctx.moveTo(72, y + 18);
+        ctx.lineTo(W - 72, y + 18);
+        ctx.stroke();
+      });
+    } else {
+      ctx.textAlign = 'left';
+      ctx.fillStyle = 'rgba(243, 239, 231, 0.5)';
+      ctx.font = '500 28px "Cormorant Garamond", Georgia, serif';
+      ctx.fillText(state.lang === 'ru' ? 'Фильмы декабря ещё впереди' : 'December films ahead', 72, yStart + 72);
     }
+  }
 
-    // Draw user's actual unlocked ornaments on the postcard tree
-    const openedCount = Object.keys(state.progress.opened).filter(isDateUnlocked).length;
-    const taskCount = Object.keys(state.progress.doneTask).filter(isDateUnlocked).length;
-    const prizeCount = getWheelPrizeCount();
+  function drawPostcardSignoff(ctx, W, y) {
+    ctx.textAlign = 'center';
+    ctx.fillStyle = 'rgba(243, 239, 231, 0.72)';
+    ctx.font = 'italic 400 34px "Cormorant Garamond", Georgia, serif';
+    ctx.fillText(state.lang === 'ru' ? 'С наступающим 2027 годом' : 'Happy New Year 2027', W / 2, y);
+  }
 
+  function loadImage(src) {
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = src;
+    });
+  }
+
+  function finishPostcard(canvas) {
+    try {
+      document.getElementById('btn-download-postcard').href = canvas.toDataURL('image/png');
+    } catch (_) {}
+    const modal = document.getElementById('postcard-modal');
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function paintPostcardTree(ctx, W, H, s) {
+    ctx.fillStyle = '#0E0D0C';
+    ctx.fillRect(0, 0, W, H);
+    const treeGlow = ctx.createRadialGradient(W / 2, 430, 30, W / 2, 430, 340);
+    treeGlow.addColorStop(0, 'rgba(18, 42, 33, 0.72)');
+    treeGlow.addColorStop(1, 'rgba(14, 13, 12, 0)');
+    ctx.fillStyle = treeGlow;
+    ctx.fillRect(0, 180, W, 520);
+    drawPostcardHeader(ctx, W, state.lang === 'ru' ? 'Мой декабрь в кино' : 'My December in Film');
+    const liveTreeCanvas = document.getElementById('interactive-tree-canvas');
+    if (liveTreeCanvas) ctx.drawImage(liveTreeCanvas, W / 2 - 175, 224, 350, 418);
     state.days.forEach((dayObj, idx) => {
       if (!isDateUnlocked(dayObj.date) || !state.progress.opened[dayObj.date]) return;
       const slot = ORNAMENT_SLOTS[idx % ORNAMENT_SLOTS.length];
@@ -3988,90 +4261,280 @@
       ctx.fillStyle = 'rgba(255,255,255,0.65)';
       ctx.fill();
     });
+    drawPostcardStatsRow(ctx, W, 672, [
+      { num: s.openedCount, lbl: state.lang === 'ru' ? 'Окошек' : 'Doors' },
+      { num: s.taskCount, lbl: state.lang === 'ru' ? 'Дел' : 'Tasks' },
+      { num: s.prizeCount, lbl: state.lang === 'ru' ? 'Бонусов' : 'Spins' }
+    ]);
+    drawPostcardStatsRow(ctx, W, 792, [
+      { num: `${s.cooked}/${s.totalRecipes}`, lbl: state.lang === 'ru' ? 'Кухня' : 'Kitchen' },
+      { num: `${s.flakes} · ${s.shakes}`, lbl: state.lang === 'ru' ? 'Снежинки · Шар' : 'Flakes · Shakes' },
+      { num: s.nights, lbl: state.lang === 'ru' ? 'Вечеров у камина' : 'Hearth nights' }
+    ]);
+    drawPostcardFilms(ctx, W, 972, 5);
+    drawPostcardSignoff(ctx, W, 1356);
+    // Миниатюры вырезанных снежинок вокруг ёлки (Связка 3)
+    const flakes = (state.progress.customFlakes || []).slice(0, 4);
+    if (flakes.length) {
+      const spots = [[150, 560], [750, 560], [150, 640], [750, 640]];
+      Promise.all(flakes.map(loadImage)).then(imgs => {
+        imgs.forEach((img, i) => {
+          if (!img) return;
+          ctx.save();
+          ctx.globalAlpha = 0.95;
+          ctx.drawImage(img, spots[i][0] - 28, spots[i][1] - 28, 56, 56);
+          ctx.restore();
+        });
+        try { document.getElementById('btn-download-postcard').href = ctx.canvas.toDataURL('image/png'); } catch (_) {}
+      });
+    }
+  }
 
-    // Open 3-column stats separated by thin vertical hairlines (ZERO boxes!)
-    ctx.strokeStyle = 'rgba(243, 239, 231, 0.14)';
-    ctx.beginPath();
-    ctx.moveTo(72, 672);
-    ctx.lineTo(W - 72, 672);
-    ctx.moveTo(72, 792);
-    ctx.lineTo(W - 72, 792);
-    ctx.moveTo(W / 3, 692);
-    ctx.lineTo(W / 3, 772);
-    ctx.moveTo((W / 3) * 2, 692);
-    ctx.lineTo((W / 3) * 2, 772);
-    ctx.stroke();
-
-    const stats = [
-      { num: String(openedCount), lbl: state.lang === 'ru' ? 'Окошек' : 'Doors' },
-      { num: String(taskCount), lbl: state.lang === 'ru' ? 'Дел' : 'Tasks' },
-      { num: String(prizeCount), lbl: state.lang === 'ru' ? 'Бонусов' : 'Spins' }
-    ];
-    stats.forEach((s, i) => {
-      const x = (W / 6) + i * (W / 3);
-      ctx.textAlign = 'center';
-      ctx.fillStyle = '#F3EFE7';
-      ctx.font = '500 54px "Cormorant Garamond", Georgia, serif';
-      ctx.fillText(s.num, x, 736);
-
-      ctx.fillStyle = 'rgba(243, 239, 231, 0.54)';
-      ctx.font = '500 19px Manrope, sans-serif';
-      ctx.fillText(s.lbl, x, 770);
+  function paintPostcardFireplace(ctx, W, H, s) {
+    // Тёплый янтарный вечер: градиент каминного света
+    const bg = ctx.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#17100B');
+    bg.addColorStop(0.45, '#2B1608');
+    bg.addColorStop(0.75, '#120C08');
+    bg.addColorStop(1, '#0E0D0C');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    const glow = ctx.createRadialGradient(W / 2, 470, 20, W / 2, 470, 380);
+    glow.addColorStop(0, 'rgba(255, 150, 50, 0.5)');
+    glow.addColorStop(0.5, 'rgba(200, 80, 20, 0.22)');
+    glow.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 200, W, 560);
+    drawPostcardHeader(ctx, W, state.lang === 'ru' ? 'Вечера у камина' : 'Nights by the Fire');
+    // Камин: портал + огонь + полено + свечи + пряничный домик
+    const cx = W / 2, baseY = 560;
+    ctx.fillStyle = '#241A14';
+    ctx.fillRect(cx - 190, baseY - 190, 380, 190);
+    ctx.fillStyle = '#0B0605';
+    ctx.fillRect(cx - 140, baseY - 150, 280, 150);
+    const flames = [['#9E1A08', 120, 130], ['#E36414', 88, 105], ['#FFD85E', 56, 80], ['#FFFDF2', 28, 55]];
+    flames.forEach(([c, w, h], i) => {
+      ctx.fillStyle = c;
+      ctx.globalAlpha = 0.92 - i * 0.08;
+      ctx.beginPath();
+      ctx.ellipse(cx + Math.sin(i * 2) * 6, baseY - h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
+      ctx.fill();
     });
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = '#3A2518';
+    ctx.fillRect(cx - 120, baseY - 28, 240, 20);
+    // Свечи слева/справа (яркость зависит от вечеров)
+    const candleLit = s.nights >= 1;
+    [[cx - 230, 0.9], [cx + 230, 1]].forEach(([x]) => {
+      ctx.fillStyle = '#EFE5D4';
+      ctx.fillRect(x - 8, baseY - 190, 16, 70);
+      if (candleLit) {
+        ctx.fillStyle = '#FFE694';
+        ctx.beginPath();
+        ctx.ellipse(x, baseY - 130, 7, 12, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    });
+    // Пряничный домик на полке
+    ctx.fillStyle = '#9E5625';
+    ctx.fillRect(cx - 60, baseY - 280, 120, 90);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath();
+    ctx.moveTo(cx - 75, baseY - 190);
+    ctx.lineTo(cx, baseY - 250);
+    ctx.lineTo(cx + 75, baseY - 250);
+    ctx.closePath();
+    ctx.fill();
+    if (s.nights >= 5) {
+      ctx.fillStyle = '#FFD670';
+      ctx.fillRect(cx - 40, baseY - 260, 26, 30);
+      ctx.fillRect(cx + 14, baseY - 260, 26, 30);
+    } else {
+      ctx.fillStyle = 'rgba(255,214,112,0.35)';
+      ctx.fillRect(cx - 40, baseY - 260, 26, 30);
+      ctx.fillRect(cx + 14, baseY - 260, 26, 30);
+    }
+    drawPostcardStatsRow(ctx, W, 700, [
+      { num: s.nights, lbl: state.lang === 'ru' ? 'Вечеров у камина' : 'Hearth nights' },
+      { num: `${s.cooked}/${s.totalRecipes}`, lbl: state.lang === 'ru' ? 'Кухня' : 'Kitchen' },
+      { num: s.taskCount, lbl: state.lang === 'ru' ? 'Дел' : 'Tasks' }
+    ]);
+    drawPostcardStatsRow(ctx, W, 820, [
+      { num: s.openedCount, lbl: state.lang === 'ru' ? 'Окошек' : 'Doors' },
+      { num: s.prizeCount, lbl: state.lang === 'ru' ? 'Бонусов' : 'Spins' },
+      { num: `${s.flakes} · ${s.shakes}`, lbl: state.lang === 'ru' ? 'Снежинки · Шар' : 'Flakes · Shakes' }
+    ]);
+    drawPostcardFilms(ctx, W, 992, 4);
+    drawPostcardSignoff(ctx, W, 1356);
+  }
 
-    // Open Typographic Film Index directly on dark surface (ZERO boxes!)
-    ctx.textAlign = 'left';
-    ctx.fillStyle = 'rgba(243, 239, 231, 0.45)';
-    ctx.font = '600 18px Manrope, sans-serif';
-    ctx.fillText(state.lang === 'ru' ? 'ВЫБРАННЫЕ ФИЛЬМЫ' : 'SELECTED FILMS', 72, 854);
+  function paintPostcardGlobe(ctx, W, H, s) {
+    // Морозный сине-золотой стиль
+    const bg = ctx.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#0A1522');
+    bg.addColorStop(0.55, '#0E1E33');
+    bg.addColorStop(1, '#0E0D0C');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 90; i++) {
+      const x = (i * 137.5) % W, y = 140 + ((i * 89.3) % 420);
+      ctx.fillStyle = `rgba(255,255,255,${0.12 + (i % 5) * 0.06})`;
+      ctx.beginPath();
+      ctx.arc(x, y, 1 + (i % 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    drawPostcardHeader(ctx, W, state.lang === 'ru' ? 'Шар предсказаний' : 'Snow Globe Magic');
+    // Стеклянный шар по центру
+    const cx = W / 2, cy = 450, R = 150;
+    const sky = ctx.createRadialGradient(cx - 30, cy - 50, 20, cx, cy, R);
+    sky.addColorStop(0, '#1B3347');
+    sky.addColorStop(0.65, '#0F1D29');
+    sky.addColorStop(1, '#081018');
+    ctx.fillStyle = sky;
+    ctx.beginPath();
+    ctx.arc(cx, cy, R, 0, Math.PI * 2);
+    ctx.fill();
+    // Мини-снеговик внутри
+    ctx.fillStyle = '#F7F9FB';
+    ctx.beginPath(); ctx.arc(cx, cy + 60, 42, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy + 8, 30, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy - 34, 22, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#C42027';
+    ctx.fillRect(cx - 23, cy - 16, 46, 11);
+    ctx.fillStyle = '#1B1918';
+    ctx.beginPath(); ctx.arc(cx - 7, cy - 38, 2.7, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx + 7, cy - 38, 2.7, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.5)';
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+    ctx.lineWidth = 7;
+    ctx.beginPath(); ctx.arc(cx, cy, R - 14, Math.PI * 1.12, Math.PI * 1.38); ctx.stroke();
+    // Подставка
+    ctx.fillStyle = '#4A2B1B';
+    ctx.beginPath();
+    ctx.moveTo(cx - 98, cy + 128); ctx.lineTo(cx + 98, cy + 128);
+    ctx.lineTo(cx + 122, cy + 204); ctx.lineTo(cx - 122, cy + 204);
+    ctx.closePath(); ctx.fill();
+    // Цитата-предсказание из oracleLog
+    const last = (state.progress.oracleLog || []).slice(-1)[0];
+    const quote = last && last.text
+      ? String(last.text).slice(0, 120)
+      : (state.lang === 'ru' ? 'Потряси шар — и получи подсказку на этот вечер.' : 'Shake the globe for tonight’s winter tip.');
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#F2D07D';
+    ctx.font = 'italic 400 30px "Cormorant Garamond", Georgia, serif';
+    const words = quote.split(' ');
+    let line = '', yy = 700;
+    words.forEach(w => {
+      if ((line + ' ' + w).length > 42) { ctx.fillText(line, cx, yy); yy += 38; line = w; }
+      else line = line ? line + ' ' + w : w;
+    });
+    if (line) ctx.fillText(line, cx, yy);
+    drawPostcardStatsRow(ctx, W, 840, [
+      { num: s.shakes, lbl: state.lang === 'ru' ? 'Встрясок шара' : 'Globe shakes' },
+      { num: s.openedCount, lbl: state.lang === 'ru' ? 'Окошек' : 'Doors' },
+      { num: s.nights, lbl: state.lang === 'ru' ? 'Вечеров у камина' : 'Hearth nights' }
+    ]);
+    drawPostcardStatsRow(ctx, W, 960, [
+      { num: s.taskCount, lbl: state.lang === 'ru' ? 'Дел' : 'Tasks' },
+      { num: `${s.cooked}/${s.totalRecipes}`, lbl: state.lang === 'ru' ? 'Кухня' : 'Kitchen' },
+      { num: s.flakes, lbl: state.lang === 'ru' ? 'Снежинок' : 'Flakes' }
+    ]);
+    drawPostcardSignoff(ctx, W, 1356);
+  }
 
-    const pickedMovies = Object.entries(state.progress.pickedMovie)
+  function paintPostcardPosters(ctx, W, H, s, done) {
+    // Стильный коллаж киноафиши: тёмный фон + сетка постеров (локальные файлы — CORS-safe)
+    ctx.fillStyle = '#0E0D0C';
+    ctx.fillRect(0, 0, W, H);
+    drawPostcardHeader(ctx, W, state.lang === 'ru' ? 'Афиша декабря' : 'December Marquee');
+    const picked = Object.entries(state.progress.pickedMovie)
       .filter(([d]) => isDateUnlocked(d))
       .map(([d, id]) => ({ d, m: state.moviesById.get(id) }))
-      .filter(x => x.m)
+      .filter(x => x.m && x.m.poster)
       .slice(0, 6);
-
-    if (pickedMovies.length) {
-      pickedMovies.forEach(({ d, m }, idx) => {
-        const y = 920 + idx * 62;
+    const gridX = 72, gridW = W - 144, gridY = 240, cellGap = 12;
+    const cols = 3;
+    const cellW = Math.floor((gridW - cellGap * (cols - 1)) / cols);
+    const cellH = Math.floor(cellW * 1.5);
+    const drawPlaceholders = () => {
+      picked.forEach(({ m }, i) => {
+        const col = i % cols, row = Math.floor(i / cols);
+        const x = gridX + col * (cellW + cellGap), y = gridY + row * (cellH + cellGap);
+        const g = ctx.createLinearGradient(x, y, x + cellW, y + cellH);
+        const pal = (m.palette && m.palette[0]) || '#3A2A1A';
+        g.addColorStop(0, pal);
+        g.addColorStop(1, '#1A1410');
+        ctx.fillStyle = g;
+        ctx.fillRect(x, y, cellW, cellH);
+        ctx.fillStyle = 'rgba(243,239,231,0.9)';
+        ctx.font = '600 17px Manrope, sans-serif';
         ctx.textAlign = 'left';
-        ctx.fillStyle = '#F3EFE7';
-        ctx.font = '500 32px "Cormorant Garamond", Georgia, serif';
-        ctx.fillText(`${movieTitle(m)} (${m.year})`.slice(0, 38), 72, y);
-
-        ctx.textAlign = 'right';
-        ctx.fillStyle = 'rgba(243, 239, 231, 0.45)';
-        ctx.font = '500 20px Manrope, sans-serif';
-        ctx.fillText(`${dayNumFromDate(d)} ${t('month_dec')}`, W - 72, y);
-
-        ctx.strokeStyle = 'rgba(243, 239, 231, 0.1)';
-        ctx.beginPath();
-        ctx.moveTo(72, y + 18);
-        ctx.lineTo(W - 72, y + 18);
-        ctx.stroke();
+        ctx.fillText(movieTitle(m).slice(0, 20), x + 10, y + cellH - 14);
       });
-    } else {
-      ctx.textAlign = 'left';
-      ctx.fillStyle = 'rgba(243, 239, 231, 0.5)';
-      ctx.font = '500 28px "Cormorant Garamond", Georgia, serif';
-      ctx.fillText(state.lang === 'ru' ? 'Фильмы декабря ещё впереди' : 'December films ahead', 72, 926);
+      if (!picked.length) {
+        ctx.textAlign = 'center';
+        ctx.fillStyle = 'rgba(243,239,231,0.5)';
+        ctx.font = '500 28px "Cormorant Garamond", Georgia, serif';
+        ctx.fillText(state.lang === 'ru' ? 'Фильмы декабря ещё впереди' : 'December films ahead', W / 2, gridY + 80);
+      }
+    };
+    drawPlaceholders();
+    const afterGridY = gridY + Math.max(1, Math.ceil(Math.max(picked.length, 1) / cols)) * (cellH + cellGap) + 28;
+    drawPostcardStatsRow(ctx, W, afterGridY, [
+      { num: s.openedCount, lbl: state.lang === 'ru' ? 'Окошек' : 'Doors' },
+      { num: s.prizeCount, lbl: state.lang === 'ru' ? 'Бонусов' : 'Spins' },
+      { num: `${s.cooked}/${s.totalRecipes}`, lbl: state.lang === 'ru' ? 'Кухня' : 'Kitchen' }
+    ]);
+    drawPostcardStatsRow(ctx, W, afterGridY + 120, [
+      { num: s.taskCount, lbl: state.lang === 'ru' ? 'Дел' : 'Tasks' },
+      { num: s.nights, lbl: state.lang === 'ru' ? 'Камин' : 'Hearth' },
+      { num: `${s.flakes} · ${s.shakes}`, lbl: state.lang === 'ru' ? 'Снег · Шар' : 'Snow · Shakes' }
+    ]);
+    // В теме афиши сами постеры — это и есть список фильмов, текстовый индекс не нужен
+    drawPostcardSignoff(ctx, W, 1400);
+    if (!picked.length) { done(); return; }
+    // Подгрузка локальных постеров поверх плейсхолдеров (same-origin — toDataURL безопасен)
+    Promise.all(picked.map(p => loadImage(p.m.poster))).then(imgs => {
+      imgs.forEach((img, i) => {
+        if (!img) return;
+        const col = i % cols, row = Math.floor(i / cols);
+        const x = gridX + col * (cellW + cellGap), y = gridY + row * (cellH + cellGap);
+        try { ctx.drawImage(img, x, y, cellW, cellH); } catch (_) {}
+      });
+      done();
+    });
+  }
+
+  function generateWrappedPostcard(theme) {
+    const canvas = document.getElementById('postcard-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width;
+    const H = canvas.height;
+    const activeTheme = theme || state.progress.postcardTheme || 'tree';
+    if (theme && ['tree', 'fireplace', 'globe', 'posters'].includes(theme)) {
+      state.progress.postcardTheme = theme;
+      saveProgress();
     }
+    document.querySelectorAll('#postcard-themes .gm-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.theme === (state.progress.postcardTheme || 'tree'));
+    });
+    const s = postcardStats();
 
-    // Bottom sign-off
-    ctx.textAlign = 'center';
-    ctx.fillStyle = 'rgba(243, 239, 231, 0.72)';
-    ctx.font = 'italic 400 34px "Cormorant Garamond", Georgia, serif';
-    ctx.fillText(
-      state.lang === 'ru' ? 'С наступающим 2027 годом' : 'Happy New Year 2027',
-      W / 2,
-      1356
-    );
-
-    document.getElementById('btn-download-postcard').href = canvas.toDataURL('image/png');
-    const modal = document.getElementById('postcard-modal');
-    modal.classList.add('is-open');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
+    if (activeTheme === 'fireplace') {
+      paintPostcardFireplace(ctx, W, H, s);
+      finishPostcard(canvas);
+    } else if (activeTheme === 'globe') {
+      paintPostcardGlobe(ctx, W, H, s);
+      finishPostcard(canvas);
+    } else if (activeTheme === 'posters') {
+      paintPostcardPosters(ctx, W, H, s, () => finishPostcard(canvas));
+    } else {
+      paintPostcardTree(ctx, W, H, s);
+      finishPostcard(canvas);
+    }
   }
 
   function updateHeroTicket() {
@@ -4136,6 +4599,7 @@
     updateWheelUI();
     updateGlobeUI();
     updateFlakeCountUI();
+    updateFireplaceDecor();
     renderMosaic();
     renderQuoteSlider();
     renderWrapped();
@@ -4407,7 +4871,7 @@
       });
     }
 
-    // Fireplace Controls
+    // Fireplace Controls (Связка 1: каждый вечер у камина идёт в прогресс)
     const btnFireAudio = document.getElementById('btn-fireplace-audio');
     if (btnFireAudio) {
       btnFireAudio.addEventListener('click', () => {
@@ -4420,15 +4884,24 @@
           audio.startFireplace();
           btnFireAudio.setAttribute('aria-pressed', 'true');
           if (lbl) lbl.textContent = t('hearth_audio_off');
+          if (recordFireplaceNight()) {
+            showToast(state.lang === 'ru' ? 'Уютный вечер засчитан! Загляни к ёлке — там стало теплее.' : 'Cozy night counted!');
+          }
         }
       });
     }
     const btnFireStoke = document.getElementById('btn-fireplace-stoke');
     if (btnFireStoke) {
-      btnFireStoke.addEventListener('click', () => {
+      btnFireStoke.addEventListener('click', (e) => {
         if (fireplace) fireplace.stoke();
+        if (recordFireplaceNight()) {
+          try { audio.playTaskSparkle(); } catch (_) {}
+          if (e && e.clientX) sparklers.burst(e.clientX, e.clientY, 18);
+          showToast(state.lang === 'ru' ? 'Подбросил дров: вечер у камина засчитан!' : 'Log added: cozy night counted!');
+        }
       });
     }
+    updateFireplaceDecor();
 
     // Snow Globe Controls
     document.querySelectorAll('#globe-scenes .gm-btn').forEach(btn => {
@@ -4505,7 +4978,13 @@
       state.quoteIdx = (state.quoteIdx + 1) % QUOTES.length; renderQuoteSlider();
     });
 
-    // Postcard Modal
+    // Postcard Modal (4 дизайна с мгновенным переключением)
+    document.querySelectorAll('#postcard-themes .gm-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        audio.playBell();
+        generateWrappedPostcard(btn.dataset.theme);
+      });
+    });
     document.getElementById('btn-generate-postcard').addEventListener('click', () => {
       audio.playWinFanfare();
       generateWrappedPostcard();
@@ -4609,6 +5088,19 @@
           }
           if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object') clean.unlockedAch = parsed.unlockedAch;
           if (typeof parsed.bonusGifts === 'number') clean.bonusGifts = Math.min(99, Math.max(0, Math.floor(parsed.bonusGifts)));
+          if (Array.isArray(parsed.oracleLog)) {
+            clean.oracleLog = parsed.oracleLog
+              .filter(x => x && typeof x === 'object' && typeof x.text === 'string' && typeof x.scene === 'string')
+              .map(x => ({ date: typeof x.date === 'string' ? x.date.slice(0, 10) : '', scene: /^(snowman|gingerbread|reindeer|cabin)$/.test(x.scene) ? x.scene : 'snowman', text: x.text.slice(0, 500) }))
+              .slice(-12);
+          }
+          if (parsed.fireplaceNights && typeof parsed.fireplaceNights === 'object' && !Array.isArray(parsed.fireplaceNights)) {
+            clean.fireplaceNights = {};
+            for (const [d, v] of Object.entries(parsed.fireplaceNights)) {
+              if (isDateKey(d) && v) clean.fireplaceNights[d] = 1;
+            }
+          }
+          if (typeof parsed.postcardTheme === 'string' && /^(tree|fireplace|globe|posters)$/.test(parsed.postcardTheme)) clean.postcardTheme = parsed.postcardTheme;
           state.progress = { ...state.progress, ...clean };
           normalizeWheelSpins();
         if (!state.progress.cookedRecipes) state.progress.cookedRecipes = {};
@@ -4616,6 +5108,9 @@
         if (!state.progress.unlockedAch) state.progress.unlockedAch = {};
         if (typeof state.progress.globeShakes !== 'number') state.progress.globeShakes = 0;
         if (!state.progress.globeScene) state.progress.globeScene = 'snowman';
+        if (!Array.isArray(state.progress.oracleLog)) state.progress.oracleLog = [];
+        if (!state.progress.fireplaceNights || typeof state.progress.fireplaceNights !== 'object') state.progress.fireplaceNights = {};
+        if (!['tree', 'fireplace', 'globe', 'posters'].includes(state.progress.postcardTheme)) state.progress.postcardTheme = 'tree';
             if (parsed.lang === 'ru' || parsed.lang === 'en') state.lang = parsed.lang;
             saveProgress();
             applyLanguage();
@@ -4642,6 +5137,7 @@
             opened: {}, pickedMovie: {}, doneTask: {}, wheelSpins: {},
             extraSpinDate: '', garlandMode: 'gold', lang: state.lang,
             cookedRecipes: {}, globeShakes: 0, globeScene: 'snowman',
+            oracleLog: [], fireplaceNights: {}, postcardTheme: 'tree',
             customFlakes: [], unlockedAch: {}
           };
           saveProgress();

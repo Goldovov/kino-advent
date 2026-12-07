@@ -280,6 +280,7 @@ section[id] { scroll-margin-top: 68px; }
 .section-hero {
   position: relative;
   min-height: calc(100vh - 60px);
+  min-height: calc(100dvh - 60px);
   display: flex;
   align-items: center;
   padding: 48px 0 64px;
@@ -1531,6 +1532,28 @@ section[id] { scroll-margin-top: 68px; }
 .wrap-list li span:last-child { font-size: 0.78rem; color: var(--ink-faint); white-space: nowrap; }
 .wrap-empty { color: var(--ink-faint) !important; border-bottom: none !important; }
 
+/* Выбор дизайна итоговой открытки (Связка 3 + 4 темы) */
+.postcard-theme-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  padding: 20px 0 4px;
+}
+.postcard-theme-bar .block-label { margin: 0; }
+
+/* Требование аудита: базовый hero-блок не схлопывается на мобильных */
+.hero { min-height: calc(100dvh - 60px); }
+
+/* Счётчик вечеров у камина наследует стиль счётчика шара */
+#fireplace-night-stat { white-space: nowrap; }
+
+/* Этапы уюта камина: data-cozy-stage выставляет JS */
+#fireplace-svg[data-cozy-stage="0"] .fp-garland-bulb { opacity: 0.55; }
+#fireplace-svg[data-cozy-stage="1"] .fp-garland-bulb { opacity: 0.7; }
+#fireplace-svg[data-cozy-stage="2"] .fp-garland-bulb { opacity: 1; }
+#fireplace-svg[data-cozy-stage="3"] .fp-garland-bulb { opacity: 1; }
+
 .progress-utility-bar {
   display: flex;
   flex-wrap: wrap;
@@ -1929,6 +1952,8 @@ section[id] { scroll-margin-top: 68px; }
   .kitchen-grid { grid-template-columns: repeat(3, 1fr); }
   .achievements-grid { grid-template-columns: repeat(6, 1fr); }
   .index-columns { grid-template-columns: repeat(3, 1fr); }
+  .index-columns .index-col:nth-child(4),
+  .index-columns .index-col:nth-child(5) { border-top: 1px dashed var(--line-strong); padding-top: 18px; }
   .poster-strip { grid-template-columns: repeat(5, 1fr); }
   .modal-dialog { padding: 32px 30px; }
 }
