@@ -1292,7 +1292,7 @@
       if (typeof parsed.globeScene === 'string' && /^(snowman|gingerbread|reindeer|cabin)$/.test(parsed.globeScene)) clean.globeScene = parsed.globeScene;
       if (Array.isArray(parsed.customFlakes)) {
         clean.customFlakes = parsed.customFlakes
-          .filter(x => typeof x === 'string' && x.startsWith('data:image/') && x.length < 200000)
+          .filter(x => typeof x === 'string' && (x.startsWith('data:image/png;base64,') || x.startsWith('data:image/jpeg;base64,')) && x.length < 200000)
           .slice(-4);
       }
       if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object' && !Array.isArray(parsed.unlockedAch) && capKeys(parsed.unlockedAch, 50)) {
@@ -4309,12 +4309,10 @@
       // Draw twice with crisp white glow so fine pencil strokes stay vivid on the tree
       this.drawUnfolded(mctx, 128, 128, '#FFFFFF', true, true);
       this.drawUnfolded(mctx, 128, 128, '#FFFFFF', false, false);
-      // JPEG 0.7 keeps localStorage tiny (~10-20KB vs ~100KB PNG); tree shows it on dark boughs
+      // PNG preserves transparency (JPEG fills transparent pixels black → black square on tree)
       try {
-        const jpeg = mini.toDataURL('image/jpeg', 0.7);
-        if (jpeg && jpeg.length < 90000) return jpeg;
-      } catch (_) {}
-      return mini.toDataURL('image/png');
+        return mini.toDataURL('image/png');
+      } catch (_) { return ''; }
     }
 
     downloadPrintablePNG() {
@@ -5558,7 +5556,7 @@
           if (typeof parsed.globeScene === 'string' && /^(snowman|gingerbread|reindeer|cabin)$/.test(parsed.globeScene)) clean.globeScene = parsed.globeScene;
           if (Array.isArray(parsed.customFlakes)) {
             clean.customFlakes = parsed.customFlakes
-              .filter(x => typeof x === 'string' && x.startsWith('data:image/') && x.length < 200000)
+              .filter(x => typeof x === 'string' && (x.startsWith('data:image/png;base64,') || x.startsWith('data:image/jpeg;base64,')) && x.length < 200000)
               .slice(-4);
           }
           if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object') clean.unlockedAch = parsed.unlockedAch;
