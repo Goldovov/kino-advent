@@ -8,5 +8,6 @@
   "targetNewYear": "2027-01-01T00:00:00",
   "seed": "holiday-cinema-2026",
   "defaultLang": "ru",
+  "siteUrl": "https://pages.dev",
   "telegramChannelUrl": "https://t.me/kinoadvent2027"
 }
