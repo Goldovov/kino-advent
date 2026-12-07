@@ -1,0 +1,12 @@
+{
+  "siteName": {
+    "ru": "Кино-Адвент",
+    "en": "Cinema Advent"
+  },
+  "startDate": "2026-12-05",
+  "endDate": "2026-12-31",
+  "targetNewYear": "2027-01-01T00:00:00",
+  "seed": "holiday-cinema-2026",
+  "defaultLang": "ru",
+  "telegramChannelUrl": "https://t.me/kinoadvent2027"
+}

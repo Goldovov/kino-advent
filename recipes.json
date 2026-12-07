@@ -1,0 +1,214 @@
+[
+  {
+    "id": "gingerbread",
+    "minutes": 45,
+    "image": "assets/recipes/gingerbread.jpg",
+    "title_ru": "Имбирное печенье",
+    "title_en": "Gingerbread Cookies",
+    "short_ru": "То самое, что пахнет декабрём: мёд, корица, имбирь. Идеально под «Один дома».",
+    "short_en": "Smells like December: honey, cinnamon, ginger. Made for watching Home Alone.",
+    "pairing_ru": "Один дома (1990) или Шрек Мороз",
+    "pairing_en": "Home Alone (1990)",
+    "ingredients_ru": [
+      "Мука пшеничная — 280 г",
+      "Сливочное масло — 100 г",
+      "Мёд — 100 г",
+      "Сахар коричневый — 80 г",
+      "Яйцо — 1 шт.",
+      "Молотый имбирь — 2 ч. л., корица — 1.5 ч. л., сода — 0.5 ч. л."
+    ],
+    "ingredients_en": [
+      "All-purpose flour — 280 g",
+      "Butter — 100 g",
+      "Honey — 100 g",
+      "Brown sugar — 80 g",
+      "1 egg",
+      "Ground ginger 2 tsp, cinnamon 1.5 tsp, baking soda 0.5 tsp"
+    ],
+    "steps_ru": [
+      "Растопи масло с мёдом и сахаром на слабом огне, добавь специи и соду — масса слегка вспенится.",
+      "Остуди до тёплого состояния, вмешай яйцо и постепенно всыпь муку. Убери тесто в холодильник на 20 минут.",
+      "Раскатайте пласт 4–5 мм, вырежи человечков или звёзды и выпекай 8–10 минут при 180 °C.",
+      "Укрась сахарной глазурью, когда остынут."
+    ],
+    "steps_en": [
+      "Warm butter, honey, and sugar on low heat; stir in spices and baking soda until frothy.",
+      "Cool slightly, whisk in the egg, then fold in flour. Chill dough for 20 minutes.",
+      "Roll to 5 mm, cut gingerbread men or stars, and bake 8–10 min at 180 °C.",
+      "Decorate with icing once cool."
+    ]
+  },
+  {
+    "id": "cocoa",
+    "minutes": 10,
+    "image": "assets/recipes/cocoa.jpg",
+    "title_ru": "Какао с маршмеллоу",
+    "title_en": "Marshmallow Hot Cocoa",
+    "short_ru": "Густое, как в кино: молоко, тёмный шоколад и облачко маршмеллоу сверху.",
+    "short_en": "Rich cinema-style cocoa: whole milk, dark chocolate, and a cloud of marshmallows.",
+    "pairing_ru": "Полярный экспресс (2004)",
+    "pairing_en": "The Polar Express (2004)",
+    "ingredients_ru": [
+      "Молоко — 350 мл",
+      "Какао-порошок — 2 ст. л.",
+      "Тёмный шоколад — 30 г",
+      "Сахар или кленовый сироп — по вкусу",
+      "Щепотка корицы и горсть мини-маршмеллоу"
+    ],
+    "ingredients_en": [
+      "Milk — 350 ml",
+      "Cocoa powder — 2 tbsp",
+      "Dark chocolate — 30 g",
+      "Sugar or maple syrup to taste",
+      "Pinch of cinnamon & mini marshmallows"
+    ],
+    "steps_ru": [
+      "Смешай какао с 3 ложками тёплого молока до гладкой пасты без комочков.",
+      "Влей оставшееся молоко, добавь кусочки шоколада и прогрей почти до кипения, помешивая.",
+      "Разлей по кружкам, присыпь корицей и выложи сверху маршмеллоу."
+    ],
+    "steps_en": [
+      "Whisk cocoa powder with 3 tbsp warm milk into a smooth paste.",
+      "Pour in remaining milk, add dark chocolate, and heat gently while stirring.",
+      "Pour into mugs, dust with cinnamon, and top generously with marshmallows."
+    ]
+  },
+  {
+    "id": "mulled",
+    "minutes": 20,
+    "image": "assets/recipes/mulled.jpg",
+    "title_ru": "Безалкогольный глинтвейн",
+    "title_en": "Spiced Mulled Cider",
+    "short_ru": "Вишнёвый сок, апельсин, корица и бадьян. Греет лучше пледа.",
+    "short_en": "Cherry juice, orange slices, cinnamon, and star anise. Warmer than a wool blanket.",
+    "pairing_ru": "Отпуск по обмену (2006)",
+    "pairing_en": "The Holiday (2006)",
+    "ingredients_ru": [
+      "Вишнёвый или виноградный сок — 700 мл",
+      "Апельсин — 1 шт. (кружочками)",
+      "Палочки корицы — 2 шт.",
+      "Бадьян — 2 звёздочки, гвоздика — 4 бутона",
+      "Ломтик свежего имбиря и ложка мёда"
+    ],
+    "ingredients_en": [
+      "Cherry or dark grape juice — 700 ml",
+      "1 orange, sliced",
+      "2 cinnamon sticks",
+      "2 star anise, 4 cloves",
+      "Slice of fresh ginger & 1 tbsp honey"
+    ],
+    "steps_ru": [
+      "Вылей сок в кастрюлю, добавь дольки апельсина, имбирь и все специи.",
+      "Прогрей на минимальном огне 15 минут до ~75 °C (не кипяти, чтобы сохранить аромат!).",
+      "Сними с огня, добавь мёд, дай настояться 5 минут под крышкой и разливай."
+    ],
+    "steps_en": [
+      "Combine juice, sliced orange, ginger, and whole spices in a saucepan.",
+      "Simmer gently on lowest heat for 15 minutes without boiling.",
+      "Remove from heat, stir in honey, steep covered for 5 minutes, and serve warm."
+    ]
+  },
+  {
+    "id": "tangerine_cake",
+    "minutes": 50,
+    "image": "assets/recipes/tangerine_cake.jpg",
+    "title_ru": "Мандариновый кекс",
+    "title_en": "Tangerine Holiday Cake",
+    "short_ru": "Влажный, солнечный, с цедрой. Запах — сразу Новый год.",
+    "short_en": "Moist, bright, citrus-scented cake that fills the whole apartment with holiday warmth.",
+    "pairing_ru": "Клаус (2019) или Реальная любовь",
+    "pairing_en": "Klaus (2019)",
+    "ingredients_ru": [
+      "Мандарины — 4 шт. (сок + цедра)",
+      "Яйца — 3 шт., сахар — 140 г",
+      "Сливочное масло растопленное — 90 г",
+      "Мука — 200 г, разрыхлитель — 1.5 ч. л.",
+      "Щепотка ванили и сахарная пудра сверху"
+    ],
+    "ingredients_en": [
+      "4 tangerines (zest + juice)",
+      "3 eggs, 140 g sugar",
+      "90 g melted butter",
+      "200 g flour, 1.5 tsp baking powder",
+      "Pinch of vanilla & powdered sugar"
+    ],
+    "steps_ru": [
+      "Сотри цедру с двух мандаринов и выжми сок из всех четырёх.",
+      "Взбей яйца с сахаром, влей масло и мандариновый сок, вмешай цедру и муку с разрыхлителем.",
+      "Выпекай 35–40 минут при 175 °C до сухой шпажки, сверху присыпь сахарной пудрой."
+    ],
+    "steps_en": [
+      "Grate zest from two tangerines and squeeze juice from all four.",
+      "Whisk eggs with sugar, add melted butter and juice, then fold in zest, flour, and baking powder.",
+      "Bake 35–40 min at 175 °C until golden; dust with powdered sugar."
+    ]
+  },
+  {
+    "id": "baked_apples",
+    "minutes": 15,
+    "image": "assets/recipes/baked_apples.jpg",
+    "title_ru": "Запечённые яблоки",
+    "title_en": "Cinnamon Baked Apples",
+    "short_ru": "Самый быстрый зимний десерт: мёд, грецкие орехи и корица за 15 минут.",
+    "short_en": "The quickest cozy winter dessert: warm honey, toasted walnuts, and cinnamon in 15 minutes.",
+    "pairing_ru": "Гарри Поттер и философский камень",
+    "pairing_en": "Harry Potter and the Philosopher's Stone",
+    "ingredients_ru": [
+      "Крепкие яблоки — 2–3 шт.",
+      "Мёд — 2 ст. л.",
+      "Грецкие орехи или изюм — горсть",
+      "Сливочное масло — по кусочку в каждое яблоко",
+      "Корица — 1 ч. л."
+    ],
+    "ingredients_en": [
+      "2–3 firm apples",
+      "2 tbsp honey",
+      "Handful of chopped walnuts or raisins",
+      "Small pat of butter per apple",
+      "1 tsp ground cinnamon"
+    ],
+    "steps_ru": [
+      "Аккуратно вырежи сердцевину яблок, не прорезая донышко.",
+      "Смешай орехи, мёд и корицу, наполни яблоки и положи сверху по кусочку масла.",
+      "Запекай 15 минут в духовке при 190 °C (или 4–5 минут в микроволновке)."
+    ],
+    "steps_en": [
+      "Core the apples carefully, leaving the bottoms intact.",
+      "Stuff with walnuts, honey, and cinnamon, then top each with a dab of butter.",
+      "Bake 15 min at 190 °C (or 4–5 min in the microwave)."
+    ]
+  },
+  {
+    "id": "hot_chocolate",
+    "minutes": 15,
+    "image": "assets/recipes/hot_chocolate.jpg",
+    "title_ru": "Горячий шоколад",
+    "title_en": "Parisian Hot Chocolate",
+    "short_ru": "Густой, со сливками и щепоткой соли — как в парижском кафе.",
+    "short_en": "Velvety thick drinking chocolate with cream and a pinch of flaky sea salt.",
+    "pairing_ru": "Отель «Гранд Будапешт» (2014)",
+    "pairing_en": "The Grand Budapest Hotel (2014)",
+    "ingredients_ru": [
+      "Тёмный шоколад (70%) — 100 г",
+      "Молоко — 200 мл",
+      "Сливки 20% — 80 мл",
+      "Щепотка морской соли и капля ванили"
+    ],
+    "ingredients_en": [
+      "Dark chocolate (70%) — 100 g",
+      "Whole milk — 200 ml",
+      "Heavy cream — 80 ml",
+      "Pinch of sea salt & drop of vanilla"
+    ],
+    "steps_ru": [
+      "Мелко поруби шоколад. Прогрей молоко со сливками до лёгкого пара.",
+      "Сними с огня, всыпь шоколад и мешай венчиком 2 минуты до густого глянца.",
+      "Добавь щепотку соли — она делает вкус шоколада в два раза глубже."
+    ],
+    "steps_en": [
+      "Finely chop the chocolate. Warm milk and cream together until steaming.",
+      "Take off the heat, add chocolate, and whisk 2 minutes until glossy and thick.",
+      "Finish with a tiny pinch of sea salt to deepen the chocolate flavor."
+    ]
+  }
+]

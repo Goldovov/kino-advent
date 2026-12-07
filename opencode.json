@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/minimax-m4",
+  "agents": {
+    "explore": {
+      "model": "opencode/beam-contributor"
+    },
+    "general": {
+      "model": "opencode/beam-contributor"
+    }
+  }
+}

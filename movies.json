@@ -1,0 +1,3578 @@
+{
+  "catalog": [
+    {
+      "tmdb_id": 771,
+      "title_ru": "Один дома",
+      "title_en": "Home Alone",
+      "year": 1990,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "classic"
+      ],
+      "rating": 7.4,
+      "runtime": 103,
+      "overview_ru": "Восьмилетний Кевин случайно остаётся один в огромном доме на Рождество — и ему предстоит защитить его от двух незадачливых грабителей.",
+      "overview_en": "Eight-year-old Kevin is accidentally left home alone for Christmas and must defend his house from two bumbling burglars.",
+      "poster": "assets/posters/771.jpg",
+      "palette": [
+        "#B50022",
+        "#1B4D3E",
+        "#F4C44E"
+      ],
+      "emoji": "🏠",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D0%B4%D0%B8%D0%BD+%D0%B4%D0%BE%D0%BC%D0%B0+1990+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Home+Alone+1990+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/771"
+    },
+    {
+      "tmdb_id": 508965,
+      "title_ru": "Клаус",
+      "title_en": "Klaus",
+      "year": 2019,
+      "genres_ru": [
+        "Мультфильм",
+        "Семейный",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "fairytale"
+      ],
+      "rating": 8.2,
+      "runtime": 96,
+      "overview_ru": "Избалованного почтальона отправляют на далёкий северный остров, где его дружба с загадочным плотником Клаусом рождает легенду о Санте.",
+      "overview_en": "A spoiled postman is stationed on a frozen island, where his unlikely friendship with a reclusive toymaker sparks the legend of Santa.",
+      "poster": "assets/posters/508965.jpg",
+      "palette": [
+        "#163853",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "✉️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D0%BB%D0%B0%D1%83%D1%81+2019+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Klaus+2019+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/508965"
+    },
+    {
+      "tmdb_id": 26517,
+      "title_ru": "Ирония судьбы, или С лёгким паром!",
+      "title_en": "The Irony of Fate",
+      "year": 1975,
+      "genres_ru": [
+        "Комедия",
+        "Мелодрама",
+        "Классика"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "romance",
+        "classic",
+        "comedy"
+      ],
+      "rating": 7.7,
+      "runtime": 184,
+      "overview_ru": "Поход в баню 31 декабря оборачивается перелётом в Ленинград, перепутанной квартирой и самой знаменитой новогодней историей любви.",
+      "overview_en": "A New Year's Eve sauna tradition leads to a mistaken flight to Leningrad, an identical apartment, and an unforgettable romance.",
+      "poster": "assets/posters/26517.jpg",
+      "palette": [
+        "#A3001E",
+        "#2C4A52",
+        "#F8DDA4"
+      ],
+      "emoji": "🔑",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%98%D1%80%D0%BE%D0%BD%D0%B8%D1%8F+%D1%81%D1%83%D0%B4%D1%8C%D0%B1%D1%8B+1975",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Irony+of+Fate+1975+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/26517"
+    },
+    {
+      "tmdb_id": 671,
+      "title_ru": "Гарри Поттер и философский камень",
+      "title_en": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
+      "genres_ru": [
+        "Фэнтези",
+        "Приключения",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "mood": [
+        "fairytale",
+        "family",
+        "classic"
+      ],
+      "rating": 7.9,
+      "runtime": 152,
+      "overview_ru": "Снежный Хогвартс, парящие свечи, тёплые свитеры миссис Уизли и первое настоящее волшебное Рождество Гарри Поттера.",
+      "overview_en": "Snowy Hogwarts, floating candles, cozy hand-knitted sweaters, and Harry Potter's very first magical Christmas.",
+      "poster": "assets/posters/671.jpg",
+      "palette": [
+        "#5E0B15",
+        "#1F363D",
+        "#F4C44E"
+      ],
+      "emoji": "⚡",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%93%D0%B0%D1%80%D1%80%D0%B8+%D0%9F%D0%BE%D1%82%D1%82%D0%B5%D1%80+%D0%B8+%D1%84%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84%D1%81%D0%BA%D0%B8%D0%B9+%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Harry+Potter+and+the+Sorcerer+Stone+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/671"
+    },
+    {
+      "tmdb_id": 10719,
+      "title_ru": "Эльф",
+      "title_en": "Elf",
+      "year": 2003,
+      "genres_ru": [
+        "Комедия",
+        "Семейный",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "mood": [
+        "comedy",
+        "family"
+      ],
+      "rating": 6.7,
+      "runtime": 97,
+      "overview_ru": "Выросший среди эльфов на Северном полюсе Бадди отправляется в предрождественский Нью-Йорк, чтобы найти отца и вернуть людям веру в чудо.",
+      "overview_en": "Raised by Santa's elves at the North Pole, Buddy travels to New York City to find his father and spread Christmas cheer.",
+      "poster": "assets/posters/10719.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🧝",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%AD%D0%BB%D1%8C%D1%84+2003+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Elf+2003+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/10719"
+    },
+    {
+      "tmdb_id": 5255,
+      "title_ru": "Полярный экспресс",
+      "title_en": "The Polar Express",
+      "year": 2004,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "family"
+      ],
+      "rating": 6.7,
+      "runtime": 100,
+      "overview_ru": "В канун Рождества у дома мальчика останавливается волшебный поезд, мчащийся прямо на Северный полюс — главное не переставать слышать звон колокольчика.",
+      "overview_en": "On Christmas Eve, a young boy boards a magical train headed straight for the North Pole on an unforgettable journey of belief.",
+      "poster": "assets/posters/5255.jpg",
+      "palette": [
+        "#0F2C4C",
+        "#3A6EA5",
+        "#F4C44E"
+      ],
+      "emoji": "🚂",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9+%D1%8D%D0%BA%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81+2004+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Polar+Express+2004+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/5255"
+    },
+    {
+      "tmdb_id": 1581,
+      "title_ru": "Отпуск по обмену",
+      "title_en": "The Holiday",
+      "year": 2006,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy"
+      ],
+      "rating": 7.1,
+      "runtime": 136,
+      "overview_ru": "Две женщины меняются домами перед Рождеством — заснеженный английский коттедж против солнечной Калифорнии — и обе находят любовь.",
+      "overview_en": "Two women swap homes for the holidays — a snowy English cottage for sunny Los Angeles — and discover unexpected romance.",
+      "poster": "assets/posters/1581.jpg",
+      "palette": [
+        "#8C2F39",
+        "#461220",
+        "#FCE3C0"
+      ],
+      "emoji": "🏡",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D1%82%D0%BF%D1%83%D1%81%D0%BA+%D0%BF%D0%BE+%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D1%83+2006+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Holiday+2006+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/1581"
+    },
+    {
+      "tmdb_id": 508,
+      "title_ru": "Реальная любовь",
+      "title_en": "Love Actually",
+      "year": 2003,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия",
+        "Драма"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "mood": [
+        "romance",
+        "comedy",
+        "nostalgia"
+      ],
+      "rating": 7.1,
+      "runtime": 135,
+      "overview_ru": "Девять переплетающихся историй в праздничном Лондоне за пять недель до Рождества — смешных, трогательных и бесконечно тёплых.",
+      "overview_en": "Nine intertwining stories unfold across festive London in the weeks before Christmas — funny, tender, and deeply heartwarming.",
+      "poster": "assets/posters/508.jpg",
+      "palette": [
+        "#C4123F",
+        "#7A0A26",
+        "#FFE8EC"
+      ],
+      "emoji": "💌",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F+%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C+2003+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Love+Actually+2003+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/508"
+    },
+    {
+      "tmdb_id": 13187,
+      "title_ru": "Микки: Однажды под Рождеством",
+      "title_en": "Mickey's Once Upon a Christmas",
+      "year": 1999,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "classic"
+      ],
+      "rating": 7.0,
+      "runtime": 66,
+      "overview_ru": "Три тёплые рождественские сказки со старыми добрыми героями Disney — Микки, Минни, Дональдом, Гуфи и племянниками.",
+      "overview_en": "Three heartwarming classic Disney Christmas tales starring Mickey, Minnie, Donald, Goofy, and Huey, Dewey, and Louie.",
+      "poster": "assets/posters/13187.jpg",
+      "palette": [
+        "#D90429",
+        "#1B4D3E",
+        "#F4C44E"
+      ],
+      "emoji": "🐭",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%B8%D0%BA%D0%BA%D0%B8+%D0%9E%D0%B4%D0%BD%D0%B0%D0%B6%D0%B4%D1%8B+%D0%BF%D0%BE%D0%B4+%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Mickey+Once+Upon+a+Christmas+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/13187"
+    },
+    {
+      "tmdb_id": 10020,
+      "title_ru": "Красавица и Чудовище (Disney)",
+      "title_en": "Beauty and the Beast",
+      "year": 1991,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Мюзикл",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Musical",
+        "Fairytale"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "romance",
+        "classic"
+      ],
+      "rating": 7.7,
+      "runtime": 84,
+      "overview_ru": "Заснеженный замок, золотой бальный зал, волшебные свечи и одна из самых атмосферных зимних сказок классического Disney.",
+      "overview_en": "A snowy enchanted castle, a golden ballroom, and one of classic Disney's most magical winter fairytales.",
+      "poster": "assets/posters/10020.jpg",
+      "palette": [
+        "#1D3557",
+        "#A3001E",
+        "#F4C44E"
+      ],
+      "emoji": "🌹",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D0%B8%D1%86%D0%B0+%D0%B8+%D0%A7%D1%83%D0%B4%D0%BE%D0%B2%D0%B8%D1%89%D0%B5+1991+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Beauty+and+the+Beast+1991+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/10020"
+    },
+    {
+      "tmdb_id": 43817,
+      "title_ru": "Чародеи",
+      "title_en": "Magicians (Charodei)",
+      "year": 1982,
+      "genres_ru": [
+        "Комедия",
+        "Мюзикл",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Musical",
+        "Fantasy"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "comedy",
+        "classic"
+      ],
+      "rating": 7.4,
+      "runtime": 152,
+      "overview_ru": "Институт волшебства НУИНУ, заколдованная невеста, три белых коня и знаменитые песни, без которых не представить советский Новый год.",
+      "overview_en": "A Soviet magical research institute, an enchanted fiancée, and beloved winter songs in a whimsical New Year's Eve musical.",
+      "poster": "assets/posters/43817.jpg",
+      "palette": [
+        "#24527A",
+        "#5DACBD",
+        "#FFF8F0"
+      ],
+      "emoji": "🪄",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A7%D0%B0%D1%80%D0%BE%D0%B4%D0%B5%D0%B8+1982",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Charodei+1982+movie",
+      "tmdb_url": "https://www.themoviedb.org/movie/43817"
+    },
+    {
+      "tmdb_id": 772,
+      "title_ru": "Один дома 2: Затерянный в Нью-Йорке",
+      "title_en": "Home Alone 2: Lost in New York",
+      "year": 1992,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "classic"
+      ],
+      "rating": 6.8,
+      "runtime": 120,
+      "overview_ru": "Кевин садится не на тот самолёт и оказывается в сияющем огнями рождественском Нью-Йорке — отель «Плаза», магазин игрушек и старые знакомые бандиты.",
+      "overview_en": "Kevin boards the wrong plane and lands in dazzling Christmas-lit New York City, complete with the Plaza Hotel and a giant toy store.",
+      "poster": "assets/posters/772.jpg",
+      "palette": [
+        "#0B2545",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🗽",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D0%B4%D0%B8%D0%BD+%D0%B4%D0%BE%D0%BC%D0%B0+2+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Home+Alone+2+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/772"
+    },
+    {
+      "tmdb_id": 9444,
+      "title_ru": "Анастасия",
+      "title_en": "Anastasia",
+      "year": 1997,
+      "genres_ru": [
+        "Мультфильм",
+        "Мюзикл",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Musical",
+        "Adventure"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "nostalgia",
+        "romance"
+      ],
+      "rating": 7.6,
+      "runtime": 94,
+      "overview_ru": "Зимний Петербург, музыкальная шкатулка «Вальс декабря» и завораживающая анимационная сказка с неповторимой атмосферой.",
+      "overview_en": "Wintery St. Petersburg, the iconic 'Once Upon a December' music box, and a sweeping animated fairytale.",
+      "poster": "assets/posters/9444.jpg",
+      "palette": [
+        "#1E2D59",
+        "#8E244D",
+        "#F4C44E"
+      ],
+      "emoji": "🎶",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%90%D0%BD%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%8F+1997+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Anastasia+1997+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/9444"
+    },
+    {
+      "tmdb_id": 8871,
+      "title_ru": "Гринч — похититель Рождества",
+      "title_en": "How the Grinch Stole Christmas",
+      "year": 2000,
+      "genres_ru": [
+        "Комедия",
+        "Фэнтези",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "fairytale"
+      ],
+      "rating": 6.8,
+      "runtime": 104,
+      "overview_ru": "Зелёный ворчун Гринч решает украсть Рождество у жителей сказочного Ктограда, но маленькая Синди Лу растапливает его сердце.",
+      "overview_en": "The grumpy green Grinch plots to steal Christmas from Whoville, until little Cindy Lou Who melts his icy heart.",
+      "poster": "assets/posters/8871.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#4A7C59",
+        "#D90429"
+      ],
+      "emoji": "🎄",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%93%D1%80%D0%B8%D0%BD%D1%87+2000+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=How+the+Grinch+Stole+Christmas+2000+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/8871"
+    },
+    {
+      "tmdb_id": 109445,
+      "title_ru": "Холодное сердце",
+      "title_en": "Frozen",
+      "year": 2013,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Мюзикл"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Musical"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "fairytale"
+      ],
+      "rating": 7.2,
+      "runtime": 102,
+      "overview_ru": "Снежное королевство Эренделл, озорной снеговик Олаф, ледяной дворец Эльзы и сказка о силе сестринской любви.",
+      "overview_en": "Snowy Arendelle, lovable snowman Olaf, Elsa's ice palace, and a beloved Disney tale of sisterly love.",
+      "poster": "assets/posters/109445.jpg",
+      "palette": [
+        "#1B6CA8",
+        "#72B5E8",
+        "#FFFFFF"
+      ],
+      "emoji": "❄️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A5%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5+%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5+2013+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Frozen+2013+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/109445"
+    },
+    {
+      "tmdb_id": 17979,
+      "title_ru": "Рождественская история (Disney)",
+      "title_en": "A Christmas Carol",
+      "year": 2009,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Fantasy"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "nostalgia"
+      ],
+      "rating": 6.9,
+      "runtime": 96,
+      "overview_ru": "Завораживающая экранизация Чарльза Диккенса о скупом Скрудже и трёх духах Рождества, возвращающих веру в доброту.",
+      "overview_en": "A visually enchanting Disney retelling of Charles Dickens' classic tale of Ebenezer Scrooge and the three Christmas spirits.",
+      "poster": "assets/posters/17979.jpg",
+      "palette": [
+        "#1C2541",
+        "#3A506B",
+        "#F4C44E"
+      ],
+      "emoji": "🕯️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F+%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F+2009+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=A+Christmas+Carol+2009+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/17979"
+    },
+    {
+      "tmdb_id": 28029,
+      "title_ru": "Морозко",
+      "title_en": "Jack Frost (Morozko)",
+      "year": 1964,
+      "genres_ru": [
+        "Сказка",
+        "Семейный",
+        "Классика"
+      ],
+      "genres_en": [
+        "Fairytale",
+        "Family",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "classic"
+      ],
+      "rating": 7.1,
+      "runtime": 84,
+      "overview_ru": "Настоящая русская зимняя сказка Александра Роу: добрый дедушка Морозко, хруст снега, Баба-Яга и уютное волшебство детства.",
+      "overview_en": "A beloved Russian winter fairytale filled with snowy forests, kind Frost, folklore charm, and childhood nostalgia.",
+      "poster": "assets/posters/28029.jpg",
+      "palette": [
+        "#274C77",
+        "#6096BA",
+        "#FFF8F0"
+      ],
+      "emoji": "🌲",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE+1964",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Morozko+1964+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/28029"
+    },
+    {
+      "tmdb_id": 27993,
+      "title_ru": "Карнавальная ночь",
+      "title_en": "Carnival Night",
+      "year": 1956,
+      "genres_ru": [
+        "Комедия",
+        "Мюзикл",
+        "Классика"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Musical",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "classic"
+      ],
+      "rating": 7.5,
+      "runtime": 78,
+      "overview_ru": "Пять минут до Нового года, джаз-оркестр, серпантин и весёлая борьба молодёжи с бюрократом Огурцовым за лучший праздник.",
+      "overview_en": "Five minutes to midnight, big-band music, and joyful New Year's Eve antics in Eldar Ryazanov's sparkling classic.",
+      "poster": "assets/posters/27993.jpg",
+      "palette": [
+        "#A3001E",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🕰️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D0%B0%D1%80%D0%BD%D0%B0%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F+%D0%BD%D0%BE%D1%87%D1%8C+1956",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Carnival+Night+1956",
+      "tmdb_url": "https://www.themoviedb.org/movie/27993"
+    },
+    {
+      "tmdb_id": 411,
+      "title_ru": "Хроники Нарнии: Лев, колдунья и волшебный шкаф",
+      "title_en": "The Chronicles of Narnia",
+      "year": 2005,
+      "genres_ru": [
+        "Фэнтези",
+        "Приключения",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "mood": [
+        "fairytale",
+        "family",
+        "disney"
+      ],
+      "rating": 7.1,
+      "runtime": 143,
+      "overview_ru": "За дверцей старого платяного шкафа скрыт заснеженный лес Нарнии, уличный фонарь, мистер Тумнус и вечная зима.",
+      "overview_en": "Step through the wardrobe into snow-covered Narnia, glowing lampposts, and a magical winter adventure.",
+      "poster": "assets/posters/411.jpg",
+      "palette": [
+        "#1D3557",
+        "#457B9D",
+        "#F4C44E"
+      ],
+      "emoji": "🦁",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A5%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8+%D0%9D%D0%B0%D1%80%D0%BD%D0%B8%D0%B8+2005+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Chronicles+of+Narnia+2005+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/411"
+    },
+    {
+      "tmdb_id": 51052,
+      "title_ru": "Секретная служба Санта-Клауса",
+      "title_en": "Arthur Christmas",
+      "year": 2011,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "comedy",
+        "family"
+      ],
+      "rating": 6.9,
+      "runtime": 97,
+      "overview_ru": "Как Санта успевает развести миллиарды подарков за одну ночь? И что делать, если забыли ровно один велосипед — на помощь приходит добрый Артур!",
+      "overview_en": "How does Santa deliver billions of gifts in one night? When one child is missed, clumsy, big-hearted Arthur saves Christmas!",
+      "poster": "assets/posters/51052.jpg",
+      "palette": [
+        "#D90429",
+        "#1B4D3E",
+        "#CFE8F7"
+      ],
+      "emoji": "🛷",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%B0%D1%8F+%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D0%B0+%D0%A1%D0%B0%D0%BD%D1%82%D0%B0+%D0%9A%D0%BB%D0%B0%D1%83%D1%81%D0%B0+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Arthur+Christmas+2011+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/51052"
+    },
+    {
+      "tmdb_id": 81188,
+      "title_ru": "Хранители снов",
+      "title_en": "Rise of the Guardians",
+      "year": 2012,
+      "genres_ru": [
+        "Мультфильм",
+        "Фэнтези",
+        "Приключения"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "family"
+      ],
+      "rating": 7.4,
+      "runtime": 97,
+      "overview_ru": "Ледяной Джек, Северянин (Санта), Зубная фея и Песочный человек объединяются, чтобы защитить детские мечты и веру в чудо.",
+      "overview_en": "Jack Frost, Santa, the Tooth Fairy, and the Sandman unite to protect children's hopes and belief in winter magic.",
+      "poster": "assets/posters/81188.jpg",
+      "palette": [
+        "#0B3954",
+        "#087E8B",
+        "#CFE8F7"
+      ],
+      "emoji": "🌨️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A5%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%B8+%D1%81%D0%BD%D0%BE%D0%B2+2012+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Rise+of+the+Guardians+2012+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/81188"
+    },
+    {
+      "tmdb_id": 1585,
+      "title_ru": "Эта замечательная жизнь",
+      "title_en": "It's a Wonderful Life",
+      "year": 1946,
+      "genres_ru": [
+        "Драма",
+        "Фэнтези",
+        "Классика"
+      ],
+      "genres_en": [
+        "Drama",
+        "Fantasy",
+        "Classic"
+      ],
+      "mood": [
+        "classic",
+        "nostalgia",
+        "family"
+      ],
+      "rating": 8.3,
+      "runtime": 130,
+      "overview_ru": "В сочельник ангел-хранитель показывает Джорджу Бейли, каким бы стал мир, если бы его никогда не было — самое душевное кино в истории.",
+      "overview_en": "On Christmas Eve, a guardian angel shows George Bailey how many lives he has touched in cinema's most timeless holiday masterpiece.",
+      "poster": "assets/posters/1585.jpg",
+      "palette": [
+        "#2B2D42",
+        "#8D99AE",
+        "#F4C44E"
+      ],
+      "emoji": "🔔",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%AD%D1%82%D0%B0+%D0%B7%D0%B0%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F+%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C+1946+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Its+a+Wonderful+Life+1946+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/1585"
+    },
+    {
+      "tmdb_id": 5994,
+      "title_ru": "Семьянин",
+      "title_en": "The Family Man",
+      "year": 2000,
+      "genres_ru": [
+        "Драма",
+        "Мелодрама",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Drama",
+        "Romance",
+        "Fantasy"
+      ],
+      "mood": [
+        "romance",
+        "nostalgia",
+        "family"
+      ],
+      "rating": 6.8,
+      "runtime": 125,
+      "overview_ru": "Успешный холостяк с Уолл-стрит просыпается рождественским утром в другом варианте своей жизни — с любимой женой, детьми и скромным домом.",
+      "overview_en": "A wealthy Wall Street bachelor wakes up on Christmas morning in an alternate life — married to his college sweetheart with two kids.",
+      "poster": "assets/posters/5994.jpg",
+      "palette": [
+        "#3D405B",
+        "#A3001E",
+        "#F2CC8F"
+      ],
+      "emoji": "👨‍👩‍👧‍👦",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D0%BC%D1%8C%D1%8F%D0%BD%D0%B8%D0%BD+2000+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Family+Man+2000+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/5994"
+    },
+    {
+      "tmdb_id": 9778,
+      "title_ru": "Интуиция",
+      "title_en": "Serendipity",
+      "year": 2001,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "nostalgia"
+      ],
+      "rating": 6.9,
+      "runtime": 90,
+      "overview_ru": "Двое незнакомцев встречаются в суете предрождественского Нью-Йорка из-за пары кашемировых перчаток и доверяют судьбе найти друг друга снова.",
+      "overview_en": "Two strangers meet in snowy New York over a pair of cashmere gloves and leave their reunion up to fate.",
+      "poster": "assets/posters/9778.jpg",
+      "palette": [
+        "#22333B",
+        "#5E503F",
+        "#EAE0D5"
+      ],
+      "emoji": "🧤",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%98%D0%BD%D1%82%D1%83%D0%B8%D1%86%D0%B8%D1%8F+2001+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Serendipity+2001+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/9778"
+    },
+    {
+      "tmdb_id": 2064,
+      "title_ru": "Пока ты спал",
+      "title_en": "While You Were Sleeping",
+      "year": 1995,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy",
+        "classic"
+      ],
+      "rating": 7.0,
+      "runtime": 103,
+      "overview_ru": "Застенчивая Люси случайно попадает на тёплый рождественский ужин к чужой большой семье — и находит настоящее счастье там, где не ждала.",
+      "overview_en": "Shy transit worker Lucy is mistaken for a coma patient's fiancée and swept into his wonderfully warm family's Christmas.",
+      "poster": "assets/posters/2064.jpg",
+      "palette": [
+        "#7F4F24",
+        "#B50022",
+        "#FFF8F0"
+      ],
+      "emoji": "🚇",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%BE%D0%BA%D0%B0+%D1%82%D1%8B+%D1%81%D0%BF%D0%B0%D0%BB+1995+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=While+You+Were+Sleeping+1995+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/2064"
+    },
+    {
+      "tmdb_id": 9479,
+      "title_ru": "Кошмар перед Рождеством",
+      "title_en": "The Nightmare Before Christmas",
+      "year": 1993,
+      "genres_ru": [
+        "Мультфильм",
+        "Фэнтези",
+        "Мюзикл"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Musical"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "classic"
+      ],
+      "rating": 7.8,
+      "runtime": 76,
+      "overview_ru": "Джек Скеллингтон случайно попадает в город Рождества и с таким восторгом влюбляется в гирлянды и снег, что решает устроить праздник сам.",
+      "overview_en": "Jack Skellington stumbles into Christmas Town and falls so in love with its glowing lights and snow that he decides to host the holiday himself.",
+      "poster": "assets/posters/9479.jpg",
+      "palette": [
+        "#1A1B2E",
+        "#4A2C5A",
+        "#F4C44E"
+      ],
+      "emoji": "🌙",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D0%BE%D1%88%D0%BC%D0%B0%D1%80+%D0%BF%D0%B5%D1%80%D0%B5%D0%B4+%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC+1993+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Nightmare+Before+Christmas+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/9479"
+    },
+    {
+      "tmdb_id": 622855,
+      "title_ru": "Серебряные коньки",
+      "title_en": "Silver Skates",
+      "year": 2020,
+      "genres_ru": [
+        "Мелодрама",
+        "Приключения",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Romance",
+        "Adventure",
+        "Historical"
+      ],
+      "mood": [
+        "romance",
+        "fairytale"
+      ],
+      "rating": 7.3,
+      "runtime": 136,
+      "overview_ru": "Предновогодний Петербург 1899 года, ледяные каналы, ярмарки с огнями, погони на коньках и красивая зимняя история любви.",
+      "overview_en": "Turn-of-the-century St. Petersburg frozen canals, glowing winter fairs, ice-skating chases, and a sweeping holiday romance.",
+      "poster": "assets/posters/622855.jpg",
+      "palette": [
+        "#163853",
+        "#8C1C13",
+        "#F4C44E"
+      ],
+      "emoji": "⛸️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B5+%D0%BA%D0%BE%D0%BD%D1%8C%D0%BA%D0%B8+2020+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Silver+Skates+2020+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/622855"
+    },
+    {
+      "tmdb_id": 58904,
+      "title_ru": "Вечера на хуторе близ Диканьки",
+      "title_en": "The Night Before Christmas",
+      "year": 1961,
+      "genres_ru": [
+        "Сказка",
+        "Комедия",
+        "Классика"
+      ],
+      "genres_en": [
+        "Fairytale",
+        "Comedy",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "comedy",
+        "classic"
+      ],
+      "rating": 7.5,
+      "runtime": 66,
+      "overview_ru": "Ночь перед Рождеством по Гоголю: кузнец Вакула, красавица Оксана, летающие вареники и самый уютный фольклорный колорит.",
+      "overview_en": "Gogol's whimsical Christmas Eve tale of blacksmith Vakula, starry snowy nights, and folk magic.",
+      "poster": "assets/posters/58904.jpg",
+      "palette": [
+        "#14213D",
+        "#A3001E",
+        "#FCA311"
+      ],
+      "emoji": "🌙",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%B0+%D0%BD%D0%B0+%D1%85%D1%83%D1%82%D0%BE%D1%80%D0%B5+%D0%B1%D0%BB%D0%B8%D0%B7+%D0%94%D0%B8%D0%BA%D0%B0%D0%BD%D1%8C%D0%BA%D0%B8+1961",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Night+Before+Christmas+1961+Rou",
+      "tmdb_url": "https://www.themoviedb.org/movie/58904"
+    },
+    {
+      "tmdb_id": 527435,
+      "title_ru": "Рождественские хроники",
+      "title_en": "The Christmas Chronicles",
+      "year": 2018,
+      "genres_ru": [
+        "Приключения",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "fairytale"
+      ],
+      "rating": 7.2,
+      "runtime": 104,
+      "overview_ru": "Брат и сестра пытаются снять Санта-Клауса на камеру, случайно ломают его сани и отправляются спасать Рождество вместе с харизматичным Куртом Расселом.",
+      "overview_en": "A sister and brother accidentally crash Santa's sleigh and team up with Kurt Russell's charismatic Santa to save Christmas.",
+      "poster": "assets/posters/527435.jpg",
+      "palette": [
+        "#B50022",
+        "#1B4D3E",
+        "#F4C44E"
+      ],
+      "emoji": "🎅",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5+%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8+2018+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Christmas+Chronicles+2018+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/527435"
+    },
+    {
+      "tmdb_id": 360920,
+      "title_ru": "Гринч (мультфильм)",
+      "title_en": "The Grinch",
+      "year": 2018,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "comedy",
+        "family"
+      ],
+      "rating": 6.9,
+      "runtime": 86,
+      "overview_ru": "Яркий, уютный и невероятно смешной мультфильм про Гринча и его верного пса Макса — чистая порция новогоднего позитива.",
+      "overview_en": "A vibrant, hilarious animated retelling of the Grinch and his loyal dog Max trying to outsmart the most cheerful town on Earth.",
+      "poster": "assets/posters/360920.jpg",
+      "palette": [
+        "#2D6A4F",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🐶",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%93%D1%80%D0%B8%D0%BD%D1%87+2018+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Grinch+2018+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/360920"
+    },
+    {
+      "tmdb_id": 11881,
+      "title_ru": "Чудо на 34-й улице",
+      "title_en": "Miracle on 34th Street",
+      "year": 1994,
+      "genres_ru": [
+        "Семейный",
+        "Фэнтези",
+        "Драма"
+      ],
+      "genres_en": [
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
+      "mood": [
+        "family",
+        "classic",
+        "nostalgia"
+      ],
+      "rating": 6.8,
+      "runtime": 114,
+      "overview_ru": "Маленькая Сьюзан не верит в Санту, пока в нью-йоркском универмаге не появляется загадочный Крис Крингл, утверждающий, что он и есть настоящий Санта.",
+      "overview_en": "Little Susan doubts Santa exists until a kind department store Santa named Kris Kringle proves magic is real.",
+      "poster": "assets/posters/11881.jpg",
+      "palette": [
+        "#A3001E",
+        "#1B4D3E",
+        "#FFF8F0"
+      ],
+      "emoji": "🎁",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A7%D1%83%D0%B4%D0%BE+%D0%BD%D0%B0+34-%D0%B9+%D1%83%D0%BB%D0%B8%D1%86%D0%B5+1994+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Miracle+on+34th+Street+1994+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/11881"
+    },
+    {
+      "tmdb_id": 615666,
+      "title_ru": "Мальчик по имени Рождество",
+      "title_en": "A Boy Called Christmas",
+      "year": 2021,
+      "genres_ru": [
+        "Фэнтези",
+        "Приключения",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "mood": [
+        "fairytale",
+        "family"
+      ],
+      "rating": 7.3,
+      "runtime": 106,
+      "overview_ru": "Юный Николас вместе с упрямым оленем и верным мышонком отправляется на заснеженный север на поиски легендарной деревни эльфов.",
+      "overview_en": "Young Nikolas sets out across the snowy north with a loyal mouse and reindeer to find the fabled village of the elves.",
+      "poster": "assets/posters/615666.jpg",
+      "palette": [
+        "#1D3557",
+        "#B50022",
+        "#F4C44E"
+      ],
+      "emoji": "🦌",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA+%D0%BF%D0%BE+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE+2021+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=A+Boy+Called+Christmas+2021+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/615666"
+    },
+    {
+      "tmdb_id": 21032,
+      "title_ru": "Балто",
+      "title_en": "Balto",
+      "year": 1995,
+      "genres_ru": [
+        "Мультфильм",
+        "Приключения",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Adventure",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "nostalgia",
+        "classic"
+      ],
+      "rating": 7.3,
+      "runtime": 78,
+      "overview_ru": "Снежная Аляска, северное сияние и трогательная рисованная история о храбром псе Балто, спасающем целый городок сквозь метель.",
+      "overview_en": "Snowy Alaska, northern lights, and a deeply moving hand-drawn classic about a brave sled dog racing through a blizzard.",
+      "poster": "assets/posters/21032.jpg",
+      "palette": [
+        "#0B3954",
+        "#3C6E71",
+        "#CFE8F7"
+      ],
+      "emoji": "🐺",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D0%B0%D0%BB%D1%82%D0%BE+1995+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Balto+1995+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/21032"
+    },
+    {
+      "tmdb_id": 45826,
+      "title_ru": "Зима в Простоквашино + Падал прошлогодний снег",
+      "title_en": "Winter in Prostokvashino (Classic Shorts)",
+      "year": 1984,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Классика"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family",
+        "classic"
+      ],
+      "rating": 7.7,
+      "runtime": 40,
+      "overview_ru": "Идеальный уютный вечерний дубль любимых советских новогодних мультфильмов — Матроскин, Шарик, «Кабы не было зимы» и пластилиновое чудо.",
+      "overview_en": "A cozy double feature of iconic Soviet winter cartoons filled with humor, warmth, and timeless holiday songs.",
+      "poster": "assets/posters/45826.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#3A86FF",
+        "#FFF8F0"
+      ],
+      "emoji": "🐱",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%97%D0%B8%D0%BC%D0%B0+%D0%B2+%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B2%D0%B0%D1%88%D0%B8%D0%BD%D0%BE",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Winter+in+Prostokvashino",
+      "tmdb_url": "https://www.themoviedb.org/movie/45826"
+    },
+    {
+      "tmdb_id": 50942,
+      "title_ru": "Двенадцать месяцев",
+      "title_en": "The Twelve Months",
+      "year": 1956,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка",
+        "Классика"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fairytale",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "classic"
+      ],
+      "rating": 7.3,
+      "runtime": 54,
+      "overview_ru": "Волшебный костёр в зимнем лесу, подснежники посреди вьюги и одна из самых красивых рисованных сказок «Союзмультфильма».",
+      "overview_en": "A magical bonfire in a snow-covered forest where all twelve months meet in a classic hand-drawn winter fairytale.",
+      "poster": "assets/posters/50942.jpg",
+      "palette": [
+        "#1E3A5F",
+        "#4A7C59",
+        "#F4C44E"
+      ],
+      "emoji": "🔥",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C+%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2+1956",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Twelve+Months+1956",
+      "tmdb_url": "https://www.themoviedb.org/movie/50942"
+    },
+    {
+      "tmdb_id": 562,
+      "title_ru": "Крепкий орешек",
+      "title_en": "Die Hard",
+      "year": 1988,
+      "genres_ru": [
+        "Боевик",
+        "Триллер",
+        "Классика"
+      ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Classic"
+      ],
+      "mood": [
+        "classic",
+        "comedy"
+      ],
+      "rating": 7.8,
+      "runtime": 132,
+      "overview_ru": "Главный спор декабря: рождественский ли это фильм? Огни небоскрёба, свитер «Хо-хо-хо» и песня Let It Snow в финале говорят — однозначно да!",
+      "overview_en": "The ultimate December debate: is it a Christmas movie? Holiday party, 'Ho-Ho-Ho', and 'Let It Snow' at the end say YES!",
+      "poster": "assets/posters/562.jpg",
+      "palette": [
+        "#2B2D42",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🏢",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D1%80%D0%B5%D0%BF%D0%BA%D0%B8%D0%B9+%D0%BE%D1%80%D0%B5%D1%88%D0%B5%D0%BA+1988+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Die+Hard+1988+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/562"
+    },
+    {
+      "tmdb_id": 11395,
+      "title_ru": "Санта-Клаус",
+      "title_en": "The Santa Clause",
+      "year": 1994,
+      "genres_ru": [
+        "Комедия",
+        "Семейный",
+        "Disney"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Disney"
+      ],
+      "mood": [
+        "disney",
+        "comedy",
+        "family",
+        "classic"
+      ],
+      "rating": 6.5,
+      "runtime": 97,
+      "overview_ru": "Обычный папа Скотт случайно надевает костюм Санты в рождественскую ночь — и неожиданно для себя становится новым Санта-Клаусом.",
+      "overview_en": "An ordinary dad accidentally puts on Santa's suit on Christmas Eve and discovers he's bound by the magical 'Santa Clause'.",
+      "poster": "assets/posters/11395.jpg",
+      "palette": [
+        "#B50022",
+        "#1B4D3E",
+        "#FFF8F0"
+      ],
+      "emoji": "🧥",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B0%D0%BD%D1%82%D0%B0-%D0%9A%D0%BB%D0%B0%D1%83%D1%81+1994+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The+Santa+Clause+1994+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/11395"
+    },
+    {
+      "tmdb_id": 634,
+      "title_ru": "Дневник Бриджит Джонс",
+      "title_en": "Bridget Jones's Diary",
+      "year": 2001,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy"
+      ],
+      "rating": 6.8,
+      "runtime": 97,
+      "overview_ru": "Начинается и заканчивается в заснеженном Лондоне на Новый год: свитер с оленем, список обещаний себе и море британского юмора.",
+      "overview_en": "Bookended by snowy London New Year's resolutions, reindeer sweaters, and endlessly charming British wit.",
+      "poster": "assets/posters/634.jpg",
+      "palette": [
+        "#A3001E",
+        "#5E2B3B",
+        "#FFE5EC"
+      ],
+      "emoji": "📔",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA+%D0%91%D1%80%D0%B8%D0%B4%D0%B6%D0%B8%D1%82+%D0%94%D0%B6%D0%BE%D0%BD%D1%81+2001+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Bridget+Jones+Diary+2001+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/634"
+    },
+    {
+      "tmdb_id": 116149,
+      "title_ru": "Паддингтон",
+      "title_en": "Paddington",
+      "year": 2014,
+      "genres_ru": [
+        "Комедия",
+        "Семейный",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "mood": [
+        "family",
+        "comedy",
+        "fairytale"
+      ],
+      "rating": 7.1,
+      "runtime": 95,
+      "overview_ru": "Самый вежливый и уютный медвежонок в красной шляпе, апельсиновый мармелад и волшебный Лондон, дарящий ощущение праздника.",
+      "overview_en": "The politest marmalade-loving bear in London brings pure warmth, laughter, and holiday-grade coziness.",
+      "poster": "assets/posters/116149.jpg",
+      "palette": [
+        "#1D3557",
+        "#D90429",
+        "#F4A261"
+      ],
+      "emoji": "🧸",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%B0%D0%B4%D0%B4%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD+2014+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Paddington+2014+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/116149"
+    },
+    {
+      "tmdb_id": 10009,
+      "title_ru": "Братец медвежонок (Disney)",
+      "title_en": "Brother Bear",
+      "year": 2003,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Приключения"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Adventure"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "nostalgia"
+      ],
+      "rating": 7.3,
+      "runtime": 85,
+      "overview_ru": "Северное сияние, снежные вершины, тёплая классическая 2D-анимация Disney и невероятно душевная история о дружбе и семье.",
+      "overview_en": "Shimmering northern lights, snowy peaks, and classic hand-drawn Disney warmth in a touching tale of brotherhood.",
+      "poster": "assets/posters/10009.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#2A9D8F",
+        "#F4C44E"
+      ],
+      "emoji": "🐻",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D1%80%D0%B0%D1%82%D0%B5%D1%86+%D0%BC%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D0%BE%D0%BD%D0%BE%D0%BA+2003+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Brother+Bear+2003+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/10009"
+    },
+    {
+      "tmdb_id": 8587,
+      "title_ru": "Бэмби (Disney)",
+      "title_en": "Bambi",
+      "year": 1942,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Классика"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Classic"
+      ],
+      "mood": [
+        "disney",
+        "classic",
+        "nostalgia"
+      ],
+      "rating": 7.0,
+      "runtime": 70,
+      "overview_ru": "Культовая сцена катания Бэмби и Топотуна по первому льду, тихий зимний лес и очарование золотой эпохи Disney.",
+      "overview_en": "The iconic scene of Bambi and Thumper sliding on winter ice, filled with golden-age Disney artistry.",
+      "poster": "assets/posters/8587.jpg",
+      "palette": [
+        "#2D4739",
+        "#729B79",
+        "#FFF8F0"
+      ],
+      "emoji": "🦌",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D1%8D%D0%BC%D0%B1%D0%B8+1942+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Bambi+1942+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/8587"
+    },
+    {
+      "tmdb_id": 10340,
+      "title_ru": "Леди и Бродяга (Disney)",
+      "title_en": "Lady and the Tramp",
+      "year": 1955,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Мелодрама"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Romance"
+      ],
+      "mood": [
+        "disney",
+        "romance",
+        "classic"
+      ],
+      "rating": 7.1,
+      "runtime": 76,
+      "overview_ru": "Фильм начинается и заканчивается на Рождество: щенок в подарочной коробке с красным бантом, уютный старый городок и романтика.",
+      "overview_en": "Bookended by snowy Christmas mornings — a puppy in a ribbon-wrapped hatbox and classic Disney romance.",
+      "poster": "assets/posters/10340.jpg",
+      "palette": [
+        "#7A0A26",
+        "#1D3557",
+        "#F4C44E"
+      ],
+      "emoji": "🎀",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9B%D0%B5%D0%B4%D0%B8+%D0%B8+%D0%91%D1%80%D0%BE%D0%B4%D1%8F%D0%B3%D0%B0+1955+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Lady+and+the+Tramp+1955+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/10340"
+    },
+    {
+      "tmdb_id": 51143,
+      "title_ru": "Ёлки",
+      "title_en": "Yolki",
+      "year": 2010,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family"
+      ],
+      "rating": 6.4,
+      "runtime": 90,
+      "overview_ru": "Теория шести рукопожатий в канун Нового года — от Калининграда до Якутска, где каждый помогает свершиться маленькому чуду.",
+      "overview_en": "Six degrees of separation across snowy Russia on New Year's Eve, connecting strangers to make a little girl's wish come true.",
+      "poster": "assets/posters/51143.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#D90429",
+        "#F4C44E"
+      ],
+      "emoji": "🎄",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%81%D0%BB%D0%BA%D0%B8+2010+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Yolki+2010+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/51143"
+    },
+    {
+      "tmdb_id": 15804,
+      "title_ru": "Девчата",
+      "title_en": "The Girls (Devchata)",
+      "year": 1961,
+      "genres_ru": [
+        "Комедия",
+        "Мелодрама",
+        "Классика"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance",
+        "Classic"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "romance",
+        "classic"
+      ],
+      "rating": 7.9,
+      "runtime": 92,
+      "overview_ru": "Заснеженный уральский посёлок, неунывающая повариха Тося, тёплый юмор и самая душевная зимняя атмосфера советского кино.",
+      "overview_en": "A snowed-in Siberian logging town, spirited young cook Tosya, and endlessly charming winter romance.",
+      "poster": "assets/posters/15804.jpg",
+      "palette": [
+        "#3D5A80",
+        "#98C1D9",
+        "#FFF8F0"
+      ],
+      "emoji": "🧣",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%94%D0%B5%D0%B2%D1%87%D0%B0%D1%82%D0%B0+1961",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Devchata+1961+movie",
+      "tmdb_url": "https://www.themoviedb.org/movie/15804"
+    },
+    {
+      "tmdb_id": 120467,
+      "title_ru": "Отель «Гранд Будапешт»",
+      "title_en": "The Grand Budapest Hotel",
+      "year": 2014,
+      "genres_ru": [
+        "Комедия",
+        "Приключения",
+        "Драма"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Adventure",
+        "Drama"
+      ],
+      "mood": [
+        "comedy",
+        "nostalgia",
+        "fairytale"
+      ],
+      "rating": 8.1,
+      "runtime": 100,
+      "overview_ru": "Заснеженные Альпы, кондитерские коробочки Mendl's, пастельная сказочная эстетика Уэса Андерсона — как открытка в стеклянном шаре.",
+      "overview_en": "Snowy alpine peaks, pastel pastry boxes, and Wes Anderson's storybook charm — like stepping inside a snow globe.",
+      "poster": "assets/posters/120467.jpg",
+      "palette": [
+        "#C4123F",
+        "#E88D9F",
+        "#FFF8F0"
+      ],
+      "emoji": "🏨",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D1%82%D0%B5%D0%BB%D1%8C+%D0%93%D1%80%D0%B0%D0%BD%D0%B4+%D0%91%D1%83%D0%B4%D0%B0%D0%BF%D0%B5%D1%88%D1%82+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Grand+Budapest+Hotel+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/120467"
+    },
+    {
+      "tmdb_id": 10895,
+      "title_ru": "Пиноккио (Disney)",
+      "title_en": "Pinocchio",
+      "year": 1940,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Fairytale"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "classic"
+      ],
+      "rating": 7.1,
+      "runtime": 88,
+      "overview_ru": "Уютная мастерская Джеппетто, полная резных часов, кукол и тёплого света, и легендарная песня «When You Wish Upon a Star».",
+      "overview_en": "Geppetto's warm woodcarving workshop brimming with cuckoo clocks and the iconic anthem 'When You Wish Upon a Star'.",
+      "poster": "assets/posters/10895.jpg",
+      "palette": [
+        "#1E3A5F",
+        "#A3001E",
+        "#F4C44E"
+      ],
+      "emoji": "⭐",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%B8%D0%BD%D0%BE%D0%BA%D0%BA%D0%B8%D0%BE+1940+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Pinocchio+1940+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/10895"
+    },
+    {
+      "tmdb_id": 12230,
+      "title_ru": "101 далматинец (Disney)",
+      "title_en": "One Hundred and One Dalmatians",
+      "year": 1961,
+      "genres_ru": [
+        "Мультфильм",
+        "Disney",
+        "Приключения"
+      ],
+      "genres_en": [
+        "Animation",
+        "Disney",
+        "Adventure"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "classic"
+      ],
+      "rating": 7.2,
+      "runtime": 79,
+      "overview_ru": "Снежный уютный Лондон, тёплый камин, рождественское спасение щенков и неповторимый винтажный стиль классического Disney.",
+      "overview_en": "Snowy vintage London, a crackling fireplace, and a joyful wintry puppy rescue in classic Disney animation.",
+      "poster": "assets/posters/12230.jpg",
+      "palette": [
+        "#2B2D42",
+        "#D90429",
+        "#FFFFFF"
+      ],
+      "emoji": "🐾",
+      "trailer_url": "https://www.youtube.com/results?search_query=101+%D0%B4%D0%B0%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D0%B5%D1%86+1961+%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=101+Dalmatians+1961+trailer",
+      "tmdb_url": "https://www.themoviedb.org/movie/12230"
+    },
+    {
+      "tmdb_id": 29896,
+      "title_ru": "Морозко",
+      "title_en": "Jack Frost (Morozko)",
+      "year": 1964,
+      "runtime": 84,
+      "rating": 7.4,
+      "genres_ru": [
+        "Сказка",
+        "Фэнтези",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fairytale",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "family",
+        "nostalgia"
+      ],
+      "overview_ru": "Главная зимняя сказка детства: добрая Настенька, хвастливый Иванушка и могучий волшебник Морозко в заснеженном лесу.",
+      "overview_en": "Beloved Soviet winter fairytale about kind Nastenka, boastful Ivan, and the mighty winter spirit Morozko.",
+      "palette": [
+        "#1E3B5A",
+        "#6D1B22"
+      ],
+      "poster": "assets/posters/29896.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/29896",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE%201964%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Jack%20Frost%20%28Morozko%29%201964%20trailer"
+    },
+    {
+      "tmdb_id": 57933,
+      "title_ru": "Двенадцать месяцев",
+      "title_en": "The Twelve Months",
+      "year": 1956,
+      "runtime": 56,
+      "rating": 7.6,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fairytale"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "disney",
+        "nostalgia"
+      ],
+      "overview_ru": "В канун Нового года капризная королева требует подснежников — и девочка встречает у лесного костра всех двенадцать братьев-месяцев.",
+      "overview_en": "On New Year's Eve, a girl sent into the winter forest meets all twelve months gathered around a glowing campfire.",
+      "palette": [
+        "#13293D",
+        "#C88A32"
+      ],
+      "poster": "assets/posters/57933.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/57933",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%201956%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Twelve%20Months%201956%20trailer"
+    },
+    {
+      "tmdb_id": 52794,
+      "title_ru": "Вечера на хуторе близ Диканьки",
+      "title_en": "The Night Before Christmas",
+      "year": 1961,
+      "runtime": 69,
+      "rating": 7.5,
+      "genres_ru": [
+        "Фэнтези",
+        "Комедия",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy",
+        "Fairytale"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "comedy",
+        "nostalgia"
+      ],
+      "overview_ru": "Кузнец Вакула седлает чёрта и летит в Петербург за царскими черевичками, чтобы покорить красавицу Оксану в волшебную ночь перед Рождеством.",
+      "overview_en": "Blacksmith Vakula outwits a mischievous devil to fetch royal slippers for his beloved on a magical Christmas Eve.",
+      "palette": [
+        "#122138",
+        "#8A1E24"
+      ],
+      "poster": "assets/posters/52794.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/52794",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B0%20%D1%85%D1%83%D1%82%D0%BE%D1%80%D0%B5%20%D0%B1%D0%BB%D0%B8%D0%B7%20%D0%94%D0%B8%D0%BA%D0%B0%D0%BD%D1%8C%D0%BA%D0%B8%201961%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Night%20Before%20Christmas%201961%20trailer"
+    },
+    {
+      "tmdb_id": 65501,
+      "title_ru": "Зима в Простоквашино",
+      "title_en": "Winter in Prostokvashino",
+      "year": 1984,
+      "runtime": 16,
+      "rating": 8.0,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family",
+        "nostalgia"
+      ],
+      "overview_ru": "Шарик и Матроскин поссорились из-за кед, но в новогоднюю ночь вся семья собирается в заснеженной деревне — «кабы не было зимы».",
+      "overview_en": "Beloved animated winter classic where friends reunite in a snowed-in village for New Year's Eve.",
+      "palette": [
+        "#1A344D",
+        "#B84A27"
+      ],
+      "poster": "assets/posters/65501.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/65501",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%97%D0%B8%D0%BC%D0%B0%20%D0%B2%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B2%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%201984%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Winter%20in%20Prostokvashino%201984%20trailer"
+    },
+    {
+      "tmdb_id": 65502,
+      "title_ru": "Падал прошлогодний снег",
+      "title_en": "Last Year's Snow Was Falling",
+      "year": 1983,
+      "runtime": 20,
+      "rating": 8.2,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "nostalgia"
+      ],
+      "overview_ru": "Пластилиновый шедевр Александра Татарского: мужичок идёт в зимний лес за ёлкой и попадает в череду абсурдных и невероятно смешных превращений.",
+      "overview_en": "Iconic claymation comedy following a hapless man's surreal New Year's quest to fetch a Christmas tree.",
+      "palette": [
+        "#243B2E",
+        "#A63826"
+      ],
+      "poster": "assets/posters/65502.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/65502",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%B0%D0%B4%D0%B0%D0%BB%20%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9%20%D1%81%D0%BD%D0%B5%D0%B3%201983%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Last%20Year%27s%20Snow%20Was%20Falling%201983%20trailer"
+    },
+    {
+      "tmdb_id": 57935,
+      "title_ru": "Щелкунчик (1973)",
+      "title_en": "The Nutcracker (1973)",
+      "year": 1973,
+      "runtime": 27,
+      "rating": 7.9,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка",
+        "Музыка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fairytale",
+        "Music"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "nostalgia"
+      ],
+      "overview_ru": "Поэтический мультфильм без единого слова под великую музыку Чайковского: рождественский бал, битва с Мышиным королём и настоящее чудо.",
+      "overview_en": "Poetic wordless animated adaptation set to Tchaikovsky's timeless Nutcracker score.",
+      "palette": [
+        "#1A1F38",
+        "#A8202B"
+      ],
+      "poster": "assets/posters/57935.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/57935",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA%20%281973%29%201973%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Nutcracker%20%281973%29%201973%20trailer"
+    },
+    {
+      "tmdb_id": 20892,
+      "title_ru": "Джентльмены удачи",
+      "title_en": "Gentlemen of Fortune",
+      "year": 1971,
+      "runtime": 88,
+      "rating": 8.1,
+      "genres_ru": [
+        "Комедия",
+        "Приключения"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Adventure"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "nostalgia"
+      ],
+      "overview_ru": "Добрейший заведующий детсадом выдаёт себя за грозного рецидивиста Доцента, чтобы найти украденный золотой шлем перед Новым годом.",
+      "overview_en": "A kind kindergarten director goes undercover as a notorious gangster in a snow-filled Soviet comedy classic.",
+      "palette": [
+        "#2A241E",
+        "#8A1C22"
+      ],
+      "poster": "assets/posters/20892.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/20892",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%94%D0%B6%D0%B5%D0%BD%D1%82%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B%20%D1%83%D0%B4%D0%B0%D1%87%D0%B8%201971%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Gentlemen%20of%20Fortune%201971%20trailer"
+    },
+    {
+      "tmdb_id": 698967,
+      "title_ru": "Серебряные коньки",
+      "title_en": "The Silver Skates",
+      "year": 2020,
+      "runtime": 136,
+      "rating": 7.4,
+      "genres_ru": [
+        "Романтика",
+        "Приключения",
+        "Драма"
+      ],
+      "genres_en": [
+        "Romance",
+        "Adventure",
+        "Drama"
+      ],
+      "mood": [
+        "romance",
+        "fairytale",
+        "soviet"
+      ],
+      "overview_ru": "Заснеженный Петербург 1899 года, ледяные каналы, ярмарки и история любви сына фонарщика и юной аристократки в канун нового века.",
+      "overview_en": "Frozen 1899 St. Petersburg canals, festive markets, and a sweeping winter romance on silver skates.",
+      "palette": [
+        "#142A3A",
+        "#8A262B"
+      ],
+      "poster": "assets/posters/698967.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/698967",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BE%D0%BD%D1%8C%D0%BA%D0%B8%202020%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Silver%20Skates%202020%20trailer"
+    },
+    {
+      "tmdb_id": 53042,
+      "title_ru": "Ёлки",
+      "title_en": "Six Degrees of Celebration (Yolki)",
+      "year": 2010,
+      "runtime": 90,
+      "rating": 6.8,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family"
+      ],
+      "overview_ru": "Теория шести рукопожатий в действии: 11 городов России объединяются 31 декабря, чтобы исполнить новогоднюю мечту девочки из детского дома.",
+      "overview_en": "Eleven Russian cities connect through six degrees of separation on New Year's Eve to make a child's wish come true.",
+      "palette": [
+        "#173128",
+        "#A81C24"
+      ],
+      "poster": "assets/posters/53042.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/53042",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%81%D0%BB%D0%BA%D0%B8%202010%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Six%20Degrees%20of%20Celebration%20%28Yolki%29%202010%20trailer"
+    },
+    {
+      "tmdb_id": 47004,
+      "title_ru": "Тариф Новогодний",
+      "title_en": "New Year's Tariff",
+      "year": 2008,
+      "runtime": 83,
+      "rating": 6.9,
+      "genres_ru": [
+        "Фэнтези",
+        "Романтика",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "soviet",
+        "romance",
+        "comedy"
+      ],
+      "overview_ru": "Случайный звонок в новогоднюю ночь соединяет Андрея из 2009 года с Алёной из 2008-го — и теперь у него есть всего несколько часов, чтобы изменить судьбу.",
+      "overview_en": "A midnight New Year's phone call connects two strangers separated by exactly one year in Moscow.",
+      "palette": [
+        "#1C2236",
+        "#B3242E"
+      ],
+      "poster": "assets/posters/47004.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/47004",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A2%D0%B0%D1%80%D0%B8%D1%84%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9%202008%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=New%20Year%27s%20Tariff%202008%20trailer"
+    },
+    {
+      "tmdb_id": 845781,
+      "title_ru": "Миссия: Красный",
+      "title_en": "Red One",
+      "year": 2024,
+      "runtime": 123,
+      "rating": 7.0,
+      "genres_ru": [
+        "Приключения",
+        "Комедия",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "fairytale"
+      ],
+      "overview_ru": "Накануне Рождества похищают Санта-Клауса под кодовым именем «Красный». Начальник охраны Северного полюса и лучший охотник за головами объединяются, чтобы спасти праздник.",
+      "overview_en": "When Santa Claus is kidnapped, the North Pole's Head of Security teams up with a master tracker to save Christmas.",
+      "palette": [
+        "#7A1219",
+        "#13222E"
+      ],
+      "poster": "assets/posters/845781.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/845781",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%B8%D1%81%D1%81%D0%B8%D1%8F%3A%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9%202024%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Red%20One%202024%20trailer"
+    },
+    {
+      "tmdb_id": 840430,
+      "title_ru": "Оставленные",
+      "title_en": "The Holdovers",
+      "year": 2023,
+      "runtime": 133,
+      "rating": 7.9,
+      "genres_ru": [
+        "Комедия",
+        "Драма"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
+      "mood": [
+        "nostalgia",
+        "comedy",
+        "family"
+      ],
+      "overview_ru": "Зима 1970 года: ворчливый преподаватель, ершистый ученик и повар школы остаются втроём в заснеженном пансионе на все рождественские каникулы.",
+      "overview_en": "A curmudgeonly teacher, a bright troublemaker, and a grieving cook spend Christmas break together at a snowy 1970 boarding school.",
+      "palette": [
+        "#24332C",
+        "#7C3022"
+      ],
+      "poster": "assets/posters/840430.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/840430",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%202023%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Holdovers%202023%20trailer"
+    },
+    {
+      "tmdb_id": 787699,
+      "title_ru": "Вонка",
+      "title_en": "Wonka",
+      "year": 2023,
+      "runtime": 116,
+      "rating": 7.2,
+      "genres_ru": [
+        "Фэнтези",
+        "Мюзикл",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Musical",
+        "Family"
+      ],
+      "mood": [
+        "fairytale",
+        "family",
+        "comedy"
+      ],
+      "overview_ru": "Молодой мечтатель и фокусник Вилли Вонка приезжает в заснеженный европейский город с шляпой, полной волшебного шоколада и больших надежд.",
+      "overview_en": "Armed with a hatful of dreams and magical chocolates, young Willy Wonka arrives in a wintry city to open his own shop.",
+      "palette": [
+        "#5A1A2D",
+        "#253B4D"
+      ],
+      "poster": "assets/posters/787699.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/787699",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%92%D0%BE%D0%BD%D0%BA%D0%B0%202023%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Wonka%202023%20trailer"
+    },
+    {
+      "tmdb_id": 914215,
+      "title_ru": "То самое Рождество",
+      "title_en": "That Christmas",
+      "year": 2024,
+      "runtime": 91,
+      "rating": 7.1,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "comedy",
+        "fairytale"
+      ],
+      "overview_ru": "Новогодний мультфильм Netflix от сценариста «Реальной любви»: сильнейшая метель меняет планы целого приморского городка — и самого Санты.",
+      "overview_en": "From the writer of Love Actually: a massive blizzard scrambles every Christmas plan in a cozy seaside town—including Santa's.",
+      "palette": [
+        "#16324A",
+        "#A82026"
+      ],
+      "poster": "assets/posters/914215.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/914215",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A2%D0%BE%20%D1%81%D0%B0%D0%BC%D0%BE%D0%B5%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%202024%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=That%20Christmas%202024%20trailer"
+    },
+    {
+      "tmdb_id": 653664,
+      "title_ru": "В духе Рождества",
+      "title_en": "Spirited",
+      "year": 2022,
+      "runtime": 127,
+      "rating": 6.8,
+      "genres_ru": [
+        "Комедия",
+        "Мюзикл",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Musical",
+        "Fantasy"
+      ],
+      "mood": [
+        "comedy",
+        "fairytale",
+        "family"
+      ],
+      "overview_ru": "Уилл Феррелл и Райан Рейнольдс в остроумной музыкальной версии истории о Духе Рождества, который решил перевоспитать «неисправимого» циника.",
+      "overview_en": "Will Ferrell and Ryan Reynolds headline a witty musical twist on A Christmas Carol told from the ghosts' perspective.",
+      "palette": [
+        "#1A3B31",
+        "#9C1C24"
+      ],
+      "poster": "assets/posters/653664.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/653664",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%92%20%D0%B4%D1%83%D1%85%D0%B5%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B0%202022%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Spirited%202022%20trailer"
+    },
+    {
+      "tmdb_id": 654028,
+      "title_ru": "Рождественские хроники 2",
+      "title_en": "The Christmas Chronicles 2",
+      "year": 2020,
+      "runtime": 112,
+      "rating": 6.6,
+      "genres_ru": [
+        "Приключения",
+        "Фэнтези",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "family",
+        "fairytale",
+        "comedy"
+      ],
+      "overview_ru": "Кейт возвращается в деревню Санты на Северном полюсе, чтобы остановить озорного эльфа Белсникеля, который хочет украсть Рождественскую звезду.",
+      "overview_en": "Kate reunites with Santa and Mrs. Claus at the North Pole to stop a mischievous troublemaker from extinguishing Christmas.",
+      "palette": [
+        "#18382F",
+        "#9E1F28"
+      ],
+      "poster": "assets/posters/654028.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/654028",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5%20%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8%202%202020%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Christmas%20Chronicles%202%202020%20trailer"
+    },
+    {
+      "tmdb_id": 549053,
+      "title_ru": "Рождество на двоих",
+      "title_en": "Last Christmas",
+      "year": 2019,
+      "runtime": 103,
+      "rating": 7.2,
+      "genres_ru": [
+        "Романтика",
+        "Комедия",
+        "Драма"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "mood": [
+        "romance",
+        "comedy"
+      ],
+      "overview_ru": "Эмилия Кларк работает эльфом в круглогодичном рождественском магазине в Лондоне и однажды встречает загадочного Тома, который учит её снова верить в чудо.",
+      "overview_en": "A cynical London Christmas-shop elf meets a charming stranger who helps her rediscover holiday magic.",
+      "palette": [
+        "#19382D",
+        "#A81F29"
+      ],
+      "poster": "assets/posters/549053.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/549053",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%BD%D0%B0%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85%202019%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Last%20Christmas%202019%20trailer"
+    },
+    {
+      "tmdb_id": 734265,
+      "title_ru": "Неуловимый аромат любви",
+      "title_en": "Love Hard",
+      "year": 2021,
+      "runtime": 106,
+      "rating": 7.0,
+      "genres_ru": [
+        "Романтика",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy"
+      ],
+      "overview_ru": "Журналистка летит через всю страну на Рождество к «идеальному парню» из приложения для знакомств — и обнаруживает, что он использовал чужие фото.",
+      "overview_en": "An LA writer flies 3,000 miles to surprise her dating-app crush for Christmas, only to discover she's been catfished.",
+      "palette": [
+        "#7A1D2B",
+        "#1F2E3D"
+      ],
+      "poster": "assets/posters/734265.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/734265",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9D%D0%B5%D1%83%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D1%8B%D0%B9%20%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82%20%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8%202021%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Love%20Hard%202021%20trailer"
+    },
+    {
+      "tmdb_id": 346648,
+      "title_ru": "Приключения Паддингтона 2",
+      "title_en": "Paddington 2",
+      "year": 2017,
+      "runtime": 103,
+      "rating": 7.5,
+      "genres_ru": [
+        "Комедия",
+        "Семейный",
+        "Приключения"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
+      "mood": [
+        "family",
+        "comedy",
+        "fairytale"
+      ],
+      "overview_ru": "Один из самых добрых фильмов современности: Паддингтон копит на антикварную книгу-панораму в подарок тётушке Люси, но книгу похищает хитрый актёр.",
+      "overview_en": "Paddington takes odd jobs to buy a pop-up book for Aunt Lucy's birthday, sparking a joyful London adventure.",
+      "palette": [
+        "#21384F",
+        "#B52E28"
+      ],
+      "poster": "assets/posters/346648.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/346648",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9F%D0%B0%D0%B4%D0%B4%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B0%202%202017%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Paddington%202%202017%20trailer"
+    },
+    {
+      "tmdb_id": 798021,
+      "title_ru": "Семейный обмен",
+      "title_en": "Family Switch",
+      "year": 2023,
+      "runtime": 106,
+      "rating": 6.4,
+      "genres_ru": [
+        "Комедия",
+        "Семейный",
+        "Фэнтези"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "mood": [
+        "comedy",
+        "family"
+      ],
+      "overview_ru": "За несколько дней до Рождества редкое расположение планет меняет местами родителей, детей и даже семейного пса прямо перед самым важным днём в году.",
+      "overview_en": "A rare planetary alignment causes parents and teens to swap bodies right before Christmas.",
+      "palette": [
+        "#1A332C",
+        "#9E1F2A"
+      ],
+      "poster": "assets/posters/798021.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/798021",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%202023%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Family%20Switch%202023%20trailer"
+    },
+    {
+      "tmdb_id": 850,
+      "title_ru": "Рождественская история (1983)",
+      "title_en": "A Christmas Story",
+      "year": 1983,
+      "runtime": 93,
+      "rating": 7.3,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "nostalgia"
+      ],
+      "overview_ru": "Культовая американская комедия о девятилетнем Ральфи, у которого на Рождество есть ровно одна заветная мечта, а все взрослые твердят: «Глаз себе выбьешь!».",
+      "overview_en": "In the 1940s, nine-year-old Ralphie campaigns relentlessly for the ultimate Christmas gift despite every adult's warning.",
+      "palette": [
+        "#782022",
+        "#1F302B"
+      ],
+      "poster": "assets/posters/850.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/850",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%281983%29%201983%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=A%20Christmas%20Story%201983%20trailer"
+    },
+    {
+      "tmdb_id": 13394,
+      "title_ru": "Шрек Мороз, зелёный нос",
+      "title_en": "Shrek the Halls",
+      "year": 2007,
+      "runtime": 28,
+      "rating": 6.5,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "comedy",
+        "family"
+      ],
+      "overview_ru": "Шрек пытается устроить идеальное тихое Рождество для Фионы и малышей, но на болото врываются Осёл, Кот в сапогах и Пряня со своими историями.",
+      "overview_en": "Shrek's attempt at a quiet family Christmas is hilariously crashed by Donkey, Puss in Boots, and Gingy.",
+      "palette": [
+        "#244225",
+        "#A61D24"
+      ],
+      "poster": "assets/posters/13394.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/13394",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A8%D1%80%D0%B5%D0%BA%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%2C%20%D0%B7%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%BE%D1%81%202007%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Shrek%20the%20Halls%202007%20trailer"
+    },
+    {
+      "tmdb_id": 330457,
+      "title_ru": "Холодное сердце 2",
+      "title_en": "Frozen II",
+      "year": 2019,
+      "runtime": 103,
+      "rating": 7.3,
+      "genres_ru": [
+        "Мультфильм",
+        "Фэнтези",
+        "Мюзикл"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Musical"
+      ],
+      "mood": [
+        "disney",
+        "fairytale",
+        "family"
+      ],
+      "overview_ru": "Эльза, Анна, Кристофф и Олаф отправляются далеко за пределы Эренделла в зачарованный лес, чтобы узнать тайну ледяной магии.",
+      "overview_en": "Elsa, Anna, Kristoff, and Olaf journey beyond Arendelle into an enchanted forest to uncover the origin of Elsa's powers.",
+      "palette": [
+        "#14283D",
+        "#6C3B5E"
+      ],
+      "poster": "assets/posters/330457.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/330457",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A5%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5%202%202019%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Frozen%20II%202019%20trailer"
+    },
+    {
+      "tmdb_id": 118,
+      "title_ru": "Чарли и шоколадная фабрика",
+      "title_en": "Charlie and the Chocolate Factory",
+      "year": 2005,
+      "runtime": 115,
+      "rating": 7.0,
+      "genres_ru": [
+        "Фэнтези",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "fairytale",
+        "family",
+        "comedy"
+      ],
+      "overview_ru": "Снежная зима, пять золотых билетов и экскурсия по самой невероятной шоколадной фабрике в мире от Тима Бёртона.",
+      "overview_en": "Tim Burton's snowy, whimsical tour inside Willy Wonka's magical chocolate factory after five golden tickets are found.",
+      "palette": [
+        "#4A1828",
+        "#212E3B"
+      ],
+      "poster": "assets/posters/118.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/118",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A7%D0%B0%D1%80%D0%BB%D0%B8%20%D0%B8%20%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0%202005%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Charlie%20and%20the%20Chocolate%20Factory%202005%20trailer"
+    },
+    {
+      "tmdb_id": 12193,
+      "title_ru": "Четыре Рождества",
+      "title_en": "Four Christmases",
+      "year": 2008,
+      "runtime": 88,
+      "rating": 5.9,
+      "genres_ru": [
+        "Комедия",
+        "Романтика"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
+      "mood": [
+        "comedy",
+        "romance"
+      ],
+      "overview_ru": "Пара планировала сбежать на Фиджи, но из-за тумана им приходится за один день объехать всех четверых разведённых родителей.",
+      "overview_en": "When fog cancels their tropical getaway, a couple must survive visiting all four of their divorced parents in one Christmas Day.",
+      "palette": [
+        "#8C1C22",
+        "#1C352C"
+      ],
+      "poster": "assets/posters/12193.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/12193",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A7%D0%B5%D1%82%D1%8B%D1%80%D0%B5%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B0%202008%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Four%20Christmases%202008%20trailer"
+    },
+    {
+      "tmdb_id": 331482,
+      "title_ru": "Маленькие женщины",
+      "title_en": "Little Women",
+      "year": 2019,
+      "runtime": 135,
+      "rating": 7.9,
+      "genres_ru": [
+        "Драма",
+        "Романтика",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Drama",
+        "Romance",
+        "Family"
+      ],
+      "mood": [
+        "romance",
+        "family",
+        "nostalgia"
+      ],
+      "overview_ru": "Тёплая, светлая экранизация Греты Гервиг о четырёх сёстрах Марч, зимних вечерах у камина, рождественских подарках и взрослении.",
+      "overview_en": "Greta Gerwig's luminous, fireside-warm adaptation following the four March sisters through snowy New England winters.",
+      "palette": [
+        "#4A2622",
+        "#20332C"
+      ],
+      "poster": "assets/posters/331482.jpg",
+      "tmdb_url": "https://www.themoviedb.org/movie/331482",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B5%20%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%D1%8B%202019%20%D1%82%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Little%20Women%202019%20trailer"
+    },
+    {
+      "tmdb_id": 900101,
+      "title_ru": "Новогодние приключения Маши и Вити",
+      "title_en": "New Year Adventures of Masha and Vitya",
+      "year": 1975,
+      "genres_ru": [
+        "Сказка",
+        "Мюзикл",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Fairytale",
+        "Musical",
+        "Family"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "family"
+      ],
+      "rating": 7.4,
+      "runtime": 67,
+      "overview_ru": "Музыкальная сказка: школьники Маша и Витя отправляются в волшебный лес спасать Снегурочку из лап Кощея.",
+      "overview_en": "Musical Soviet fairytale: two schoolkids venture into a magic forest to rescue Snegurochka from Koschei.",
+      "poster": "assets/posters/900101.jpg",
+      "palette": [
+        "#1C3A5A",
+        "#8C1E2E"
+      ],
+      "emoji": "🧙",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9D%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%9C%D0%B0%D1%88%D0%B8%20%D0%B8%20%D0%92%D0%B8%D1%82%D0%B8%201975",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=New%20Year%20Adventures%20of%20Masha%20and%20Vitya%201975",
+      "tmdb_url": "https://www.themoviedb.org/search?query=New%20Year%20Adventures%20of%20Masha%20and%20Vitya"
+    },
+    {
+      "tmdb_id": 900102,
+      "title_ru": "Снежная королева",
+      "title_en": "The Snow Queen",
+      "year": 1957,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fairytale"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "nostalgia"
+      ],
+      "rating": 7.7,
+      "runtime": 63,
+      "overview_ru": "Классика «Союзмультфильма» по Андерсену: Герда идёт через метели и разбойников, чтобы растопить ледяное сердце Кая.",
+      "overview_en": "Classic adaptation of Andersen: Gerda crosses blizzards and bandits to melt Kai’s frozen heart.",
+      "poster": "assets/posters/900102.jpg",
+      "palette": [
+        "#274C77",
+        "#6096BA"
+      ],
+      "emoji": "👑",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%201957",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Snow%20Queen%201957",
+      "tmdb_url": "https://www.themoviedb.org/search?query=The%20Snow%20Queen"
+    },
+    {
+      "tmdb_id": 900103,
+      "title_ru": "Сирота казанская",
+      "title_en": "The Orphan of Kazan",
+      "year": 1997,
+      "genres_ru": [
+        "Комедия",
+        "Мелодрама"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family"
+      ],
+      "rating": 7.0,
+      "runtime": 82,
+      "overview_ru": "Учительница из Казани публикует письмо отцу, которого не видела, — и в новогоднюю ночь к ней приезжают сразу три «папы».",
+      "overview_en": "A Kazan teacher’s letter summons three would-be fathers to her door on New Year’s Eve.",
+      "poster": "",
+      "palette": [
+        "#3D405B",
+        "#A3001E"
+      ],
+      "emoji": "🎄",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B8%D1%80%D0%BE%D1%82%D0%B0%20%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%201997",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Orphan%20of%20Kazan%201997",
+      "tmdb_url": "https://www.themoviedb.org/search?query=The%20Orphan%20of%20Kazan"
+    },
+    {
+      "tmdb_id": 900104,
+      "title_ru": "Бедная Саша",
+      "title_en": "Poor Sasha",
+      "year": 1997,
+      "genres_ru": [
+        "Комедия",
+        "Мелодрама"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family"
+      ],
+      "rating": 7.3,
+      "runtime": 95,
+      "overview_ru": "Чтобы мама наконец была дома в Новый год, девочка Саша «нанимает» грабителя обчистить её же банк — план идёт не по плану.",
+      "overview_en": "To get her banker mom home for New Year, Sasha hires a burglar to rob her own bank — chaos ensues.",
+      "poster": "assets/posters/900104.jpg",
+      "palette": [
+        "#22333B",
+        "#5E503F"
+      ],
+      "emoji": "💰",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D0%B5%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%A1%D0%B0%D1%88%D0%B0%201997",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Poor%20Sasha%201997",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Poor%20Sasha"
+    },
+    {
+      "tmdb_id": 900105,
+      "title_ru": "Приходи на меня посмотреть",
+      "title_en": "Come Look at Me",
+      "year": 2000,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "soviet",
+        "romance",
+        "nostalgia"
+      ],
+      "rating": 7.6,
+      "runtime": 102,
+      "overview_ru": "Самая уютная новогодняя мелодрама: немолодая Софья и её мама разыгрывают «счастливую семью» перед гостем — и ложь становится правдой.",
+      "overview_en": "A cozy New Year melodrama: two women fake a happy family for a guest — and the lie turns tenderly real.",
+      "poster": "assets/posters/900105.jpg",
+      "palette": [
+        "#7F4F24",
+        "#B50022"
+      ],
+      "emoji": "🕯️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D0%B8%20%D0%BD%D0%B0%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%202000",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Come%20Look%20at%20Me%202000",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Come%20Look%20at%20Me"
+    },
+    {
+      "tmdb_id": 900106,
+      "title_ru": "Ирония судьбы. Продолжение",
+      "title_en": "The Irony of Fate 2",
+      "year": 2007,
+      "genres_ru": [
+        "Комедия",
+        "Мелодрама"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
+      "mood": [
+        "soviet",
+        "romance",
+        "comedy"
+      ],
+      "rating": 5.8,
+      "runtime": 115,
+      "overview_ru": "Спустя 30 лет дети героев путают те же адреса: баня 31 декабря, перелёт и чужая квартира — уже в новой Москве.",
+      "overview_en": "Thirty years later the children repeat the mix-up: sauna, flight, identical apartment — in modern Moscow.",
+      "poster": "assets/posters/900106.jpg",
+      "palette": [
+        "#A3001E",
+        "#2C4A52"
+      ],
+      "emoji": "🔑",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%98%D1%80%D0%BE%D0%BD%D0%B8%D1%8F%20%D1%81%D1%83%D0%B4%D1%8C%D0%B1%D1%8B.%20%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%202007",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Irony%20of%20Fate%202%202007",
+      "tmdb_url": "https://www.themoviedb.org/search?query=The%20Irony%20of%20Fate%202"
+    },
+    {
+      "tmdb_id": 900107,
+      "title_ru": "Ёлки 2",
+      "title_en": "Yolki 2",
+      "year": 2011,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "soviet",
+        "comedy",
+        "family"
+      ],
+      "rating": 6.5,
+      "runtime": 96,
+      "overview_ru": "Вторая часть новогодней киноёлки: новые города, письма Деду Морозу и старая добрая теория шести рукопожатий.",
+      "overview_en": "Second chapter of the Yolki anthology: new cities, letters to Ded Moroz, and six degrees of celebration.",
+      "poster": "assets/posters/900107.jpg",
+      "palette": [
+        "#173128",
+        "#A81C24"
+      ],
+      "emoji": "🎅",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%81%D0%BB%D0%BA%D0%B8%202%202011",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Yolki%202%202011",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Yolki%202"
+    },
+    {
+      "tmdb_id": 900108,
+      "title_ru": "Снегурочка",
+      "title_en": "The Snow Maiden",
+      "year": 1952,
+      "genres_ru": [
+        "Мультфильм",
+        "Сказка"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fairytale"
+      ],
+      "mood": [
+        "soviet",
+        "fairytale",
+        "disney"
+      ],
+      "rating": 7.5,
+      "runtime": 63,
+      "overview_ru": "Рисованная опера-сказка по Островскому и Римскому-Корсакову: нежная Снегурочка хочет узнать, что такое любовь.",
+      "overview_en": "Hand-drawn opera-fairytale: the tender Snow Maiden longs to learn what love feels like.",
+      "poster": "",
+      "palette": [
+        "#1E2D59",
+        "#8E244D"
+      ],
+      "emoji": "❄️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%BD%D0%B5%D0%B3%D1%83%D1%80%D0%BE%D1%87%D0%BA%D0%B0%201952",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Snow%20Maiden%201952",
+      "tmdb_url": "https://www.themoviedb.org/search?query=The%20Snow%20Maiden"
+    },
+    {
+      "tmdb_id": 900109,
+      "title_ru": "Чудо на 34-й улице",
+      "title_en": "Miracle on 34th Street",
+      "year": 1947,
+      "genres_ru": [
+        "Семейный",
+        "Фэнтези",
+        "Драма"
+      ],
+      "genres_en": [
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
+      "mood": [
+        "family",
+        "nostalgia",
+        "fairytale"
+      ],
+      "rating": 7.9,
+      "runtime": 96,
+      "overview_ru": "Оригинал 1947 года: нанятый универмагом Санта утверждает, что он настоящий, — и дело доходит до суда.",
+      "overview_en": "The 1947 original: a hired department-store Santa claims to be the real thing — and it goes to court.",
+      "poster": "assets/posters/900109.jpg",
+      "palette": [
+        "#A3001E",
+        "#1B4D3E"
+      ],
+      "emoji": "🎁",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A7%D1%83%D0%B4%D0%BE%20%D0%BD%D0%B0%2034-%D0%B9%20%D1%83%D0%BB%D0%B8%D1%86%D0%B5%201947",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Miracle%20on%2034th%20Street%201947",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Miracle%20on%2034th%20Street"
+    },
+    {
+      "tmdb_id": 900110,
+      "title_ru": "Скрудж",
+      "title_en": "Scrooge",
+      "year": 1951,
+      "genres_ru": [
+        "Фэнтези",
+        "Драма",
+        "Классика"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Drama",
+        "Classic"
+      ],
+      "mood": [
+        "nostalgia",
+        "fairytale",
+        "family"
+      ],
+      "rating": 7.8,
+      "runtime": 86,
+      "overview_ru": "Эталонная экранизация Диккенса с Аластером Симом: самая убедительная ночь перерождения Эбенезера Скруджа.",
+      "overview_en": "The definitive Dickens adaptation with Alastair Sim as the most convincing Scrooge ever redeemed.",
+      "poster": "assets/posters/900110.jpg",
+      "palette": [
+        "#1C2541",
+        "#3A506B"
+      ],
+      "emoji": "🕯️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%BA%D1%80%D1%83%D0%B4%D0%B6%201951",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Scrooge%201951",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Scrooge"
+    },
+    {
+      "tmdb_id": 900111,
+      "title_ru": "Светлое Рождество",
+      "title_en": "White Christmas",
+      "year": 1954,
+      "genres_ru": [
+        "Мюзикл",
+        "Мелодрама",
+        "Классика"
+      ],
+      "genres_en": [
+        "Musical",
+        "Romance",
+        "Classic"
+      ],
+      "mood": [
+        "nostalgia",
+        "romance",
+        "comedy"
+      ],
+      "rating": 7.3,
+      "runtime": 120,
+      "overview_ru": "Бинг Кросби и Дэнни Кей спасают заснеженный отель своего генерала большим рождественским шоу и песней «White Christmas».",
+      "overview_en": "Bing Crosby and Danny Kaye save their general’s snowy inn with a big Christmas show.",
+      "poster": "assets/posters/900111.jpg",
+      "palette": [
+        "#8C2F39",
+        "#461220"
+      ],
+      "emoji": "🎙️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%BE%D0%B5%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%201954",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=White%20Christmas%201954",
+      "tmdb_url": "https://www.themoviedb.org/search?query=White%20Christmas"
+    },
+    {
+      "tmdb_id": 900112,
+      "title_ru": "Один дома 3",
+      "title_en": "Home Alone 3",
+      "year": 1997,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family"
+      ],
+      "rating": 4.7,
+      "runtime": 102,
+      "overview_ru": "Новый герой Алекс и чип с секретом в машинке на радиоуправлении: четверо шпионов против изобретательного восьмилетки в снегах Чикаго.",
+      "overview_en": "New kid Alex, a stolen missile chip in a toy car, and four spies vs one inventive Chicago eight-year-old.",
+      "poster": "assets/posters/900112.jpg",
+      "palette": [
+        "#0B2545",
+        "#D90429"
+      ],
+      "emoji": "🚗",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D0%B4%D0%B8%D0%BD%20%D0%B4%D0%BE%D0%BC%D0%B0%203%201997",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Home%20Alone%203%201997",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Home%20Alone%203"
+    },
+    {
+      "tmdb_id": 900113,
+      "title_ru": "Санта-Клаус 2",
+      "title_en": "The Santa Clause 2",
+      "year": 2002,
+      "genres_ru": [
+        "Комедия",
+        "Фэнтези",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "fairytale"
+      ],
+      "rating": 5.9,
+      "runtime": 104,
+      "overview_ru": "Чтобы остаться Сантой, Скотту нужно срочно жениться к Рождеству — а на полюсе его пластиковый двойник вводит комендантский час.",
+      "overview_en": "To keep the suit, Scott must marry by Christmas — while his toy double imposes martial law at the Pole.",
+      "poster": "assets/posters/900113.jpg",
+      "palette": [
+        "#B50022",
+        "#1B4D3E"
+      ],
+      "emoji": "🎅",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B0%D0%BD%D1%82%D0%B0-%D0%9A%D0%BB%D0%B0%D1%83%D1%81%202%202002",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=The%20Santa%20Clause%202%202002",
+      "tmdb_url": "https://www.themoviedb.org/search?query=The%20Santa%20Clause%202"
+    },
+    {
+      "tmdb_id": 900114,
+      "title_ru": "Крепкий орешек 2",
+      "title_en": "Die Hard 2",
+      "year": 1990,
+      "genres_ru": [
+        "Боевик",
+        "Триллер"
+      ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
+      "mood": [
+        "nostalgia",
+        "comedy"
+      ],
+      "rating": 7.0,
+      "runtime": 124,
+      "overview_ru": "Рождественский Вашингтон в метели: аэропорт захвачен, самолёты в небе, а Джон Макклейн снова не в том месте не в то время.",
+      "overview_en": "A blizzard-locked Dulles airport on Christmas Eve — and John McClane is once again in the wrong place.",
+      "poster": "assets/posters/900114.jpg",
+      "palette": [
+        "#22333B",
+        "#5E503F"
+      ],
+      "emoji": "✈️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9A%D1%80%D0%B5%D0%BF%D0%BA%D0%B8%D0%B9%20%D0%BE%D1%80%D0%B5%D1%88%D0%B5%D0%BA%202%201990",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Die%20Hard%202%201990",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Die%20Hard%202"
+    },
+    {
+      "tmdb_id": 900115,
+      "title_ru": "Бэтмен возвращается",
+      "title_en": "Batman Returns",
+      "year": 1992,
+      "genres_ru": [
+        "Фэнтези",
+        "Боевик"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Action"
+      ],
+      "mood": [
+        "nostalgia",
+        "fairytale"
+      ],
+      "rating": 7.0,
+      "runtime": 126,
+      "overview_ru": "Готический заснеженный Готэм Тима Бёртона: Пингвин, Женщина-кошка и самое мрачное Рождество в кинокомиксах.",
+      "overview_en": "Tim Burton’s snowy Gotham: the Penguin, Catwoman, and the darkest Christmas in comic-book cinema.",
+      "poster": "assets/posters/900115.jpg",
+      "palette": [
+        "#1A1B2E",
+        "#4A2C5A"
+      ],
+      "emoji": "🦇",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D1%8D%D1%82%D0%BC%D0%B5%D0%BD%20%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D0%B5%D1%82%D1%81%D1%8F%201992",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Batman%20Returns%201992",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Batman%20Returns"
+    },
+    {
+      "tmdb_id": 900116,
+      "title_ru": "Эдвард руки-ножницы",
+      "title_en": "Edward Scissorhands",
+      "year": 1990,
+      "genres_ru": [
+        "Фэнтези",
+        "Мелодрама"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Romance"
+      ],
+      "mood": [
+        "romance",
+        "fairytale",
+        "nostalgia"
+      ],
+      "rating": 7.9,
+      "runtime": 105,
+      "overview_ru": "Снег из ледяных скульптур: грустная сказка Бёртона о нежном Эдварде, Рождестве в пастельном пригороде и первой любви.",
+      "overview_en": "Snow from ice sculptures: Burton’s tender tale of Edward, a pastel suburb’s Christmas, and first love.",
+      "poster": "assets/posters/900116.jpg",
+      "palette": [
+        "#2B2D42",
+        "#8D99AE"
+      ],
+      "emoji": "✂️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%AD%D0%B4%D0%B2%D0%B0%D1%80%D0%B4%20%D1%80%D1%83%D0%BA%D0%B8-%D0%BD%D0%BE%D0%B6%D0%BD%D0%B8%D1%86%D1%8B%201990",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Edward%20Scissorhands%201990",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Edward%20Scissorhands"
+    },
+    {
+      "tmdb_id": 900117,
+      "title_ru": "Вам письмо",
+      "title_en": "You’ve Got Mail",
+      "year": 1998,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy",
+        "nostalgia"
+      ],
+      "rating": 6.9,
+      "runtime": 119,
+      "overview_ru": "Нью-Йорк в гирляндах: война книжного гиганта и уютного магазина на фоне анонимной переписки, расцветающей к Рождеству.",
+      "overview_en": "Garland-lit New York: a bookstore rivalry and an anonymous correspondence blooming by Christmas.",
+      "poster": "assets/posters/900117.jpg",
+      "palette": [
+        "#C4123F",
+        "#7A0A26"
+      ],
+      "emoji": "💌",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%92%D0%B0%D0%BC%20%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%201998",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=You%E2%80%99ve%20Got%20Mail%201998",
+      "tmdb_url": "https://www.themoviedb.org/search?query=You%E2%80%99ve%20Got%20Mail"
+    },
+    {
+      "tmdb_id": 900118,
+      "title_ru": "Подарок на Рождество",
+      "title_en": "Jingle All the Way",
+      "year": 1996,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "nostalgia"
+      ],
+      "rating": 5.8,
+      "runtime": 89,
+      "overview_ru": "Шварценеггер против всего города в погоне за Турбомэном — дефицитная игрушка, парад и хаос сочельника.",
+      "overview_en": "Schwarzenegger vs the whole city hunting the sold-out Turbo-Man on Christmas Eve.",
+      "poster": "assets/posters/900118.jpg",
+      "palette": [
+        "#D90429",
+        "#1B4D3E"
+      ],
+      "emoji": "🤖",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA%20%D0%BD%D0%B0%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%201996",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Jingle%20All%20the%20Way%201996",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Jingle%20All%20the%20Way"
+    },
+    {
+      "tmdb_id": 900119,
+      "title_ru": "Плохой Санта",
+      "title_en": "Bad Santa",
+      "year": 2003,
+      "genres_ru": [
+        "Комедия",
+        "Драма"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
+      "mood": [
+        "comedy",
+        "nostalgia"
+      ],
+      "rating": 7.0,
+      "runtime": 91,
+      "overview_ru": "Циничный вор в костюме Санты грабит универмаги — пока приставучий мальчишка не растапливает его ледяное сердце.",
+      "overview_en": "A cynical mall-Santa thief meets the one kid who melts his frozen heart.",
+      "poster": "assets/posters/900119.jpg",
+      "palette": [
+        "#7A0A26",
+        "#1B4D3E"
+      ],
+      "emoji": "🥃",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9F%D0%BB%D0%BE%D1%85%D0%BE%D0%B9%20%D0%A1%D0%B0%D0%BD%D1%82%D0%B0%202003",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Bad%20Santa%202003",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Bad%20Santa"
+    },
+    {
+      "tmdb_id": 900120,
+      "title_ru": "Рождество с неудачниками",
+      "title_en": "Christmas with the Kranks",
+      "year": 2004,
+      "genres_ru": [
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family"
+      ],
+      "rating": 5.5,
+      "runtime": 99,
+      "overview_ru": "Супруги Крэнк решают пропустить Рождество ради круиза — но улица, соседи и вернувшаяся дочь против.",
+      "overview_en": "The Kranks try skipping Christmas for a cruise — until the street, the neighbors, and their daughter intervene.",
+      "poster": "assets/posters/900120.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#D90429"
+      ],
+      "emoji": "⛱️",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D1%81%20%D0%BD%D0%B5%D1%83%D0%B4%D0%B0%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%202004",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Christmas%20with%20the%20Kranks%202004",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Christmas%20with%20the%20Kranks"
+    },
+    {
+      "tmdb_id": 900121,
+      "title_ru": "Ноэль",
+      "title_en": "Noelle",
+      "year": 2019,
+      "genres_ru": [
+        "Комедия",
+        "Фэнтези",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Fantasy",
+        "Family"
+      ],
+      "mood": [
+        "comedy",
+        "family",
+        "fairytale"
+      ],
+      "rating": 6.3,
+      "runtime": 100,
+      "overview_ru": "Дочь Санты отправляется спасать сбежавшего брата Ника — и сама влюбляется в рождественский Аризону.",
+      "overview_en": "Santa’s daughter sets out to bring runaway brother Nick home — and finds her own Christmas magic.",
+      "poster": "assets/posters/900121.jpg",
+      "palette": [
+        "#163853",
+        "#D90429"
+      ],
+      "emoji": "🦌",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9D%D0%BE%D1%8D%D0%BB%D1%8C%202019",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Noelle%202019",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Noelle"
+    },
+    {
+      "tmdb_id": 900122,
+      "title_ru": "Самый счастливый сезон",
+      "title_en": "Happiest Season",
+      "year": 2020,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy",
+        "family"
+      ],
+      "rating": 6.6,
+      "runtime": 102,
+      "overview_ru": "Эбби едет знакомиться с родителями девушки на Рождество — но Харпер ещё не совершила каминг-аут дома.",
+      "overview_en": "Abby meets her girlfriend’s parents for Christmas — but Harper isn’t out to them yet.",
+      "poster": "assets/posters/900122.jpg",
+      "palette": [
+        "#8E244D",
+        "#1E2D59"
+      ],
+      "emoji": "🏳️‍🌈",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A1%D0%B0%D0%BC%D1%8B%D0%B9%20%D1%81%D1%87%D0%B0%D1%81%D1%82%D0%BB%D0%B8%D0%B2%D1%8B%D0%B9%20%D1%81%D0%B5%D0%B7%D0%BE%D0%BD%202020",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Happiest%20Season%202020",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Happiest%20Season"
+    },
+    {
+      "tmdb_id": 900123,
+      "title_ru": "Одинокий — всем",
+      "title_en": "Single All the Way",
+      "year": 2021,
+      "genres_ru": [
+        "Мелодрама",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
+      "mood": [
+        "romance",
+        "comedy",
+        "family"
+      ],
+      "rating": 6.5,
+      "runtime": 100,
+      "overview_ru": "Питер привозит «жениха» Ника на семейное Рождество ради мамы — но лучший друг детства Джеймс явно волнуется больше всех.",
+      "overview_en": "Peter brings fake fiancé Nick home for Christmas — while childhood best friend James pines away.",
+      "poster": "",
+      "palette": [
+        "#24527A",
+        "#5DACBD"
+      ],
+      "emoji": "🎄",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%9E%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%B2%D1%81%D0%B5%D0%BC%202021",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Single%20All%20the%20Way%202021",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Single%20All%20the%20Way"
+    },
+    {
+      "tmdb_id": 900124,
+      "title_ru": "Токийские крёстные",
+      "title_en": "Tokyo Godfathers",
+      "year": 2003,
+      "genres_ru": [
+        "Аниме",
+        "Драма",
+        "Комедия"
+      ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Comedy"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "nostalgia"
+      ],
+      "rating": 7.8,
+      "runtime": 92,
+      "overview_ru": "Шедевр Сатоси Кона: трое бездомных находят младенца в сочельник и бредут через зимний Токио в поисках её мамы.",
+      "overview_en": "Satoshi Kon’s masterpiece: three homeless friends find a baby on Christmas Eve and cross wintry Tokyo.",
+      "poster": "assets/posters/900124.jpg",
+      "palette": [
+        "#0F2C4C",
+        "#3A6EA5"
+      ],
+      "emoji": "👶",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A2%D0%BE%D0%BA%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BA%D1%80%D1%91%D1%81%D1%82%D0%BD%D1%8B%D0%B5%202003",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Tokyo%20Godfathers%202003",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Tokyo%20Godfathers"
+    },
+    {
+      "tmdb_id": 900125,
+      "title_ru": "Робин",
+      "title_en": "Robin Robin",
+      "year": 2021,
+      "genres_ru": [
+        "Мультфильм",
+        "Семейный",
+        "Мюзикл"
+      ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Musical"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "fairytale"
+      ],
+      "rating": 7.1,
+      "runtime": 32,
+      "overview_ru": "Кукольная короткометражка Aardman: малиновка, воспитанная мышами, крадёт звезду с ёлки, чтобы доказать, кто она.",
+      "overview_en": "Aardman’s stop-motion gem: a robin raised by mice steals the tree-top star to prove herself.",
+      "poster": "assets/posters/900125.jpg",
+      "palette": [
+        "#2D6A4F",
+        "#D90429"
+      ],
+      "emoji": "🐭",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%A0%D0%BE%D0%B1%D0%B8%D0%BD%202021",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Robin%20Robin%202021",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Robin%20Robin"
+    },
+    {
+      "tmdb_id": 900126,
+      "title_ru": "Барашек Шон: Рождественский полёт",
+      "title_en": "Shaun the Sheep: The Flight Before Christmas",
+      "year": 2021,
+      "genres_ru": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "mood": [
+        "disney",
+        "family",
+        "comedy"
+      ],
+      "rating": 7.3,
+      "runtime": 62,
+      "overview_ru": "Фермер заказывает носки вместо перчаток — и Тимми улетает с подарком. Шон мчит через метель спасать Рождество.",
+      "overview_en": "A gift mix-up sends Timmy soaring away — Shaun dashes through the blizzard to save Christmas.",
+      "poster": "",
+      "palette": [
+        "#5A7A8C",
+        "#B50022"
+      ],
+      "emoji": "🐑",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%91%D0%B0%D1%80%D0%B0%D1%88%D0%B5%D0%BA%20%D0%A8%D0%BE%D0%BD%3A%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D1%91%D1%82%202021",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Shaun%20the%20Sheep%3A%20The%20Flight%20Before%20Christmas%202021",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Shaun%20the%20Sheep%3A%20The%20Flight%20Before%20Christmas"
+    },
+    {
+      "tmdb_id": 900127,
+      "title_ru": "Гремлины",
+      "title_en": "Gremlins",
+      "year": 1984,
+      "genres_ru": [
+        "Комедия",
+        "Фэнтези",
+        "Ужасы"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "mood": [
+        "comedy",
+        "nostalgia",
+        "fairytale"
+      ],
+      "rating": 7.2,
+      "runtime": 106,
+      "overview_ru": "Три правила: не мочить, не кормить после полуночи, беречь от света. Рождественский Кингстон-Фоллз их нарушит — и будет весело.",
+      "overview_en": "Three rules: no water, no food after midnight, no bright light. Snowy Kingston Falls breaks them all.",
+      "poster": "assets/posters/900127.jpg",
+      "palette": [
+        "#1B4D3E",
+        "#D90429"
+      ],
+      "emoji": "👾",
+      "trailer_url": "https://www.youtube.com/results?search_query=%D0%93%D1%80%D0%B5%D0%BC%D0%BB%D0%B8%D0%BD%D1%8B%201984",
+      "trailer_url_en": "https://www.youtube.com/results?search_query=Gremlins%201984",
+      "tmdb_url": "https://www.themoviedb.org/search?query=Gremlins"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-05",
+      "pick_ids": [
+        771,
+        508965,
+        13187
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "pick_ids": [
+        508965,
+        10719,
+        10020
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "pick_ids": [
+        671,
+        5255,
+        43817
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "pick_ids": [
+        10719,
+        1581,
+        360920
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "pick_ids": [
+        13187,
+        116149,
+        28029
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "pick_ids": [
+        1581,
+        508,
+        9778
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "pick_ids": [
+        5255,
+        81188,
+        9444
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "pick_ids": [
+        10020,
+        109445,
+        10340
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "pick_ids": [
+        43817,
+        27993,
+        15804
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "pick_ids": [
+        8871,
+        360920,
+        51052
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "pick_ids": [
+        9444,
+        21032,
+        10009
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "pick_ids": [
+        508,
+        634,
+        2064
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "pick_ids": [
+        411,
+        615666,
+        671
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "pick_ids": [
+        51052,
+        527435,
+        11395
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "pick_ids": [
+        28029,
+        50942,
+        58904
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "pick_ids": [
+        109445,
+        12230,
+        8587
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "pick_ids": [
+        17979,
+        9479,
+        1585
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "pick_ids": [
+        622855,
+        120467,
+        1581
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "pick_ids": [
+        5994,
+        11881,
+        2064
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "pick_ids": [
+        1585,
+        17979,
+        10895
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "pick_ids": [
+        772,
+        527435,
+        13187
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "pick_ids": [
+        81188,
+        21032,
+        10009
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "pick_ids": [
+        120467,
+        562,
+        634
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "pick_ids": [
+        15804,
+        45826,
+        51143
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "pick_ids": [
+        58904,
+        50942,
+        43817
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "pick_ids": [
+        27993,
+        51143,
+        771
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "pick_ids": [
+        26517,
+        45826,
+        508
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кино-Адвент — 27 фильмов до Нового года</title>
+  <meta name="description" content="Новогодний кино-адвент с 5 по 31 декабря 2026: по одному фильму на вечер, простые зимние дела, ёлка и колесо фортуны.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Кино-Адвент — 27 фильмов до Нового года">
+  <meta property="og:description" content="По одному фильму на каждый вечер с 5 по 31 декабря, простое зимнее дело и открытка в конце месяца.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="assets/images/mascot-cozy.jpg">
+  <meta property="og:image:alt" content="Кино-Адвент — уютный зимний кино-календарь">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Кино-Адвент — 27 фильмов до Нового года">
+  <meta name="twitter:description" content="По одному фильму на каждый вечер с 5 по 31 декабря, простое зимнее дело и открытка в конце месяца.">
+  <meta name="twitter:image" content="assets/images/mascot-cozy.jpg">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; script-src 'self'; connect-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self';">
+  <meta name="theme-color" content="#0E0D0C">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230E0D0C%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-size=%2254%22 fill=%22%23F4EFE6%22>27</text></svg>">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Перейти к контенту</a>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <canvas id="sparkler-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Floating Cinema Header (Zero Boxes) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Кино-Адвент">
+        <span class="brand-hat" aria-hidden="true">
+          <svg viewBox="0 0 36 28" width="22" height="17" fill="none">
+            <path d="M5 20 C8 8, 19 4, 29 10 C25 13, 24 17, 25 20 Z" fill="#C42027"/>
+            <path d="M29 10 C31 11, 32 13, 31 15" stroke="#C42027" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="31.5" cy="15.5" r="3.2" fill="#F3EFE7"/>
+            <rect x="3" y="18.5" width="23" height="5" rx="2.5" fill="#F3EFE7"/>
+          </svg>
+        </span>
+        <span class="brand-text" translate="no" data-i18n="brand">Кино-Адвент</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Навигация">
+        <a href="#calendar" data-i18n="nav_calendar">Календарь</a>
+        <a href="#tree-section" data-i18n="nav_tree">Ёлка</a>
+        <a href="#kitchen-section" data-i18n="nav_kitchen">Кухня</a>
+        <a href="#fireplace-section" data-i18n="nav_hearth">Камин</a>
+        <a href="#wheel-section" data-i18n="nav_wheel">Снежинка</a>
+        <a href="#globe-section" data-i18n="nav_globe">Шар</a>
+        <a href="#snowflake-section" data-i18n="nav_cut">Рисовать</a>
+        <a href="#wrapped-section" data-i18n="nav_wrapped">Итоги</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="nav-action burger-btn" id="btn-burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+          <svg class="ui-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span class="ctrl-label" data-i18n="menu_btn">Меню</span>
+        </button>
+        <button type="button" class="nav-action" id="btn-open-cmd" aria-label="Поиск фильмов (Ctrl+K)" title="Поиск (Ctrl+K)">
+          <svg class="ui-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span class="ctrl-label" data-i18n="cmd_btn">Поиск</span>
+        </button>
+        <button type="button" class="nav-action" id="btn-music" aria-pressed="false" title="Фоновая музыка">
+          <svg class="ui-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          <span class="ctrl-label" data-i18n="music_off">Музыка</span>
+        </button>
+        <button type="button" class="nav-action" id="btn-sfx" aria-pressed="false" title="Звуки">
+          <svg class="ui-ico" id="sfx-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          <span class="ctrl-label" data-i18n="sfx_label">Звук</span>
+        </button>
+        <button type="button" class="nav-action lang-btn" id="btn-lang" aria-label="Язык">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 1. FULL-BLEED MUBI-STYLE CINEMA HERO ==================== -->
+    <section id="hero" class="section-hero">
+      <!-- Atmospheric blurred backdrop from today's actual movie poster -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <img id="hero-backdrop-img" src="assets/posters/771.jpg?v=3" alt="">
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span data-i18n="hero_dates">5 — 31 декабря 2026</span>
+            <span class="sep">/</span>
+            <span><b id="hero-opened-count">0</b> из 27 <span data-i18n="stat_opened">открыто</span></span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero_h1">
+            Что посмотреть<br><em>до Нового года</em>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_sub">
+            27 фильмов — по одному на каждый вечер декабря. Внутри ещё простое дело на 15 минут, чтобы появилось настроение, ёлка, которая наряжается сама, и колесо на случай, если хочется сюрприз.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-solid" id="btn-open-today">
+              <span data-i18n="btn_open_today">Открыть сегодняшнее кино</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <a href="#calendar" class="btn-text" data-i18n="btn_all_days">Смотреть все 27 дней</a>
+          </div>
+
+          <div class="hero-countdown" aria-label="Обратный отсчёт до Нового года">
+            <span class="hc-lbl" data-i18n="countdown_title">До 2027 года</span>
+            <div class="hc-nums">
+              <span><b id="cd-days">00</b><small data-i18n="cd_days">д</small></span>
+              <span><b id="cd-hours">00</b><small data-i18n="cd_hours">ч</small></span>
+              <span><b id="cd-mins">00</b><small data-i18n="cd_mins">м</small></span>
+              <span><b id="cd-secs">00</b><small data-i18n="cd_secs">с</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Borderless Layered 3-Poster Fan of Today's Movies -->
+        <div class="hero-fan-wrap">
+          <div class="poster-fan" id="hero-poster-fan" role="button" tabindex="0" aria-label="Открыть фильмы сегодняшнего дня">
+            <figure class="fan-card fan-back-left"><img id="fan-img-1" src="assets/posters/508965.jpg?v=3" alt="" width="240" height="360"></figure>
+            <figure class="fan-card fan-back-right"><img id="fan-img-2" src="assets/posters/13187.jpg?v=3" alt="" width="240" height="360"></figure>
+            <figure class="fan-card fan-front">
+              <img id="hero-ticket-poster" src="assets/posters/771.jpg?v=3" alt="Фильм дня" width="300" height="450" fetchpriority="high">
+              <div class="fan-caption">
+                <span class="fan-date" id="hero-ticket-date">5 ДЕК</span>
+                <span class="fan-rating" id="hero-ticket-rating">★ 7.4</span>
+              </div>
+            </figure>
+          </div>
+          <div class="fan-under">
+            <span class="fan-title" id="hero-ticket-title">Один дома</span>
+            <span class="fan-meta" id="hero-ticket-meta">1990 · 103 мин</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. EDGE-TO-EDGE FILM FESTIVAL CALENDAR ==================== -->
+    <section id="calendar" class="section-band">
+      <div class="container">
+        <div class="band-head">
+          <div class="band-head-left">
+            <h2 class="band-title" data-i18n="cal_title">Календарь на декабрь</h2>
+            <p class="band-sub" id="today-banner"></p>
+          </div>
+          <button type="button" class="btn-text" id="btn-mood-random" data-i18n="btn_pick_mood">Не знаешь что включить? Подборщик →</button>
+        </div>
+
+        <!-- Clean Borderless Underline Filter Tabs -->
+        <div class="mood-tabs" id="mood-filter-bar" role="group" aria-label="Фильтр по настроению">
+          <button type="button" class="mood-tab active" data-mood="all" data-i18n="mood_all">Всё подряд</button>
+          <button type="button" class="mood-tab" data-mood="disney" data-i18n="mood_disney">Disney и мультфильмы</button>
+          <button type="button" class="mood-tab" data-mood="soviet" data-i18n="mood_soviet">Советский Новый год</button>
+          <button type="button" class="mood-tab" data-mood="comedy" data-i18n="mood_comedy">Комедия</button>
+          <button type="button" class="mood-tab" data-mood="family" data-i18n="mood_family">Семейный</button>
+          <button type="button" class="mood-tab" data-mood="romance" data-i18n="mood_romance">Романтика</button>
+          <button type="button" class="mood-tab" data-mood="fairytale" data-i18n="mood_fairytale">Сказка</button>
+          <button type="button" class="mood-tab" data-mood="nostalgia" data-i18n="mood_nostalgia">Ностальгия</button>
+        </div>
+
+        <!-- Edge-to-Edge 1px Hairline Calendar Wall (Zero floating rounded cards!) -->
+        <div class="advent-wall" id="advent-grid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. BORDERLESS TREE STAGE ==================== -->
+    <section id="tree-section" class="section-band section-tree-band">
+      <div class="container">
+        <div class="tree-split">
+          <div class="tree-visual-col">
+            <div class="tree-canvas-wrap">
+              <canvas id="interactive-tree-canvas" width="520" height="620" aria-label="Новогодняя ёлка"></canvas>
+              <svg id="interactive-tree-overlay" class="tree-overlay-svg" viewBox="0 0 520 620">
+                <g id="tree-gifts-layer"></g>
+                <g id="tree-ornaments-layer"></g>
+                <g id="tree-top-star" class="tree-top-star" transform="translate(260, 62)" role="button" tabindex="0" aria-label="Зажечь бенгальский огонь">
+                  <circle r="34" fill="transparent"/>
+                  <polygon points="0,-24 6,-7 24,-7 10,4 15,21 0,11 -15,21 -10,4 -24,-7 -6,-7" fill="#F2D07D" stroke="#FFF9E6" stroke-width="1.5"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="tree-info-col">
+            <h2 class="band-title" data-i18n="tree_title">Ёлка, которая наряжается сама</h2>
+            <p class="band-sub" data-i18n="tree_lead">За каждый открытый день появляется шар, за выполненное дело — звезда. Нажми на любой шар, чтобы вспомнить фильм того вечера.</p>
+
+            <!-- Open typographic progress (No boxes!) -->
+            <div class="tree-stat-block">
+              <div class="ts-row">
+                <span data-i18n="tree_progress_title">Собрано украшений</span>
+                <b id="tree-progress-text">0 / 27</b>
+              </div>
+              <div class="progress-line">
+                <div class="progress-fill" id="tree-progress-bar" style="width: 0%"></div>
+              </div>
+              <div class="ts-sub">
+                <span><b id="tree-orn-count">0</b> <span data-i18n="tree_ornaments_word">шаров</span></span>
+                <span>·</span>
+                <span><b id="tree-task-count">0</b> <span data-i18n="tree_stars_word">звёзд за задания</span></span>
+              </div>
+            </div>
+
+            <!-- Inline Light Mode Switcher (No boxes!) -->
+            <div class="tree-modes-block">
+              <span class="block-label" data-i18n="garland_mode_title">Огни на ёлке</span>
+              <div class="inline-modes" id="garland-modes">
+                <button type="button" class="gm-btn active" data-mode="gold" data-i18n="gm_gold">Тёплые лампы</button>
+                <button type="button" class="gm-btn" data-mode="cola" data-i18n="gm_cola">Красный и белый</button>
+                <button type="button" class="gm-btn" data-mode="frost" data-i18n="gm_frost">Холодный иней</button>
+                <button type="button" class="gm-btn" data-mode="party" data-i18n="gm_party">Разноцветные</button>
+              </div>
+              <button type="button" class="btn-text" id="btn-tree-sparkler" style="margin-top: 14px;" data-i18n="btn_light_sparkler">Зажечь бенгальский огонь →</button>
+            </div>
+
+            <!-- Ornament Inspector directly on surface -->
+            <div class="ornament-inspector" id="ornament-inspector">
+              <p class="oi-placeholder" data-i18n="oi_placeholder">Кликни на любой шар на ёлке — покажем, какой фильм ты выбрал в этот день и сделал ли задание.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievement Baubles Strip (Borderless Hairline Band) -->
+        <div class="achievements-band">
+          <div class="ach-head">
+            <div>
+              <span class="block-label" data-i18n="ach_eyebrow">ШАРИКИ-ДОСТИЖЕНИЯ НА ЁЛКУ</span>
+              <h3 class="ach-title" data-i18n="ach_title">Особые игрушки декабря</h3>
+            </div>
+            <span class="ach-counter" id="ach-counter">0 / 6</span>
+          </div>
+          <div class="achievements-grid" id="achievements-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3B. DECEMBER KITCHEN (RECIPES) ==================== -->
+    <section id="kitchen-section" class="section-band">
+      <div class="container">
+        <div class="band-head">
+          <div class="band-head-left">
+            <h2 class="band-title" data-i18n="kitchen_title">Кухня декабря</h2>
+            <p class="band-sub" data-i18n="kitchen_sub">6 тёплых рецептов под кино: имбирные человечки, какао, глинтвейн. Нажми «Приготовил» — получишь шаг к шарику-прянику на ёлку.</p>
+          </div>
+          <span class="kitchen-counter" id="kitchen-counter">0 / 6 · приготовлено</span>
+        </div>
+
+        <div class="kitchen-grid" id="kitchen-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ICICLE SNOWFLAKE WHEEL OF FORTUNE ==================== -->
+    <section id="wheel-section" class="section-band section-alt">
+      <div class="container">
+        <div class="wheel-split">
+          <div class="wheel-stage">
+            <div class="wheel-pointer" id="wheel-pointer" aria-hidden="true">
+              <svg viewBox="0 0 36 52" width="30" height="44" fill="none">
+                <defs>
+                  <linearGradient id="iciclePtrLeft" x1="6" y1="2" x2="18" y2="49" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="38%" stop-color="#D6F0FF"/>
+                    <stop offset="100%" stop-color="#7CC2EC"/>
+                  </linearGradient>
+                  <linearGradient id="iciclePtrRight" x1="30" y1="2" x2="18" y2="49" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#CBEAFF"/>
+                    <stop offset="50%" stop-color="#6BB2DF"/>
+                    <stop offset="100%" stop-color="#35749E"/>
+                  </linearGradient>
+                  <filter id="ptrIceGlow" x="-40%" y="-30%" width="180%" height="160%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#7CC8F8" flood-opacity="0.55"/>
+                  </filter>
+                </defs>
+                <g filter="url(#ptrIceGlow)">
+                  <!-- Crown diamond facet -->
+                  <polygon points="18,2 29,11 18,16 7,11" fill="#F2FAFF" stroke="#FFFFFF" stroke-width="0.9"/>
+                  <polygon points="18,2 29,11 18,16" fill="#BCE3FC"/>
+                  <!-- Lower tapered crystal icicle facets -->
+                  <polygon points="7,11 18,16 18,49" fill="url(#iciclePtrLeft)"/>
+                  <polygon points="29,11 18,16 18,49" fill="url(#iciclePtrRight)"/>
+                  <!-- Outer crisp crystal bevel & central refraction ridge -->
+                  <polygon points="18,2 29,11 18,49 7,11" stroke="#EBF7FF" stroke-width="1.1" stroke-linejoin="round"/>
+                  <line x1="18" y1="2" x2="18" y2="48" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.85"/>
+                </g>
+              </svg>
+            </div>
+            <div class="wheel-rim wheel-rim-snowflake">
+              <svg id="wheel-svg" class="wheel-svg" viewBox="-260 -260 520 520" role="img" aria-label="Кристаллическая снежинка удачи"></svg>
+              <button type="button" class="wheel-center-btn" id="btn-spin-center" aria-label="Крутить колесо">
+                <span class="wheel-center-ring" aria-hidden="true"></span>
+                <span data-i18n="wheel_go">КРУТИТЬ</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="wheel-copy" id="wheel-result-card">
+            <span class="block-label" id="wheel-status-badge" data-i18n="wheel_ready_badge">Доступно сегодня</span>
+            <h2 class="band-title" id="wheel-res-title" data-i18n="wheel_ready_title">Снежинка удачи на один раз в день</h2>
+            <p class="band-sub" id="wheel-res-desc" data-i18n="wheel_ready_desc">
+              12 ледяных лучей: северное сияние на ёлке, подарок под ёлку, золотой билет на любой из 100 фильмов, письмо в 2027 или пряничный вечер.
+            </p>
+            <div style="margin-top: 24px;">
+              <button type="button" class="btn-solid" id="btn-spin">
+                <span data-i18n="wheel_spin_btn">Крутить снежинку</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4A. CRACKLING FIREPLACE & GINGERBREAD HOUSE ==================== -->
+    <section id="fireplace-section" class="section-band">
+      <div class="container">
+        <div class="hearth-split">
+          <div class="hearth-visual-col">
+            <svg id="fireplace-svg" class="fireplace-svg" viewBox="0 0 580 460" role="img" aria-label="Камин с живым огнём и пряничным домиком">
+              <defs>
+                <!-- Ambient warm room & firebox glows -->
+                <radialGradient id="fpWallGlowGrad" cx="50%" cy="62%" r="52%">
+                  <stop offset="0%" stop-color="#FF8E2B" stop-opacity="0.34"/>
+                  <stop offset="48%" stop-color="#C84616" stop-opacity="0.14"/>
+                  <stop offset="100%" stop-color="#0E0D0C" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="fpFloorReflGrad" cx="50%" cy="35%" r="55%">
+                  <stop offset="0%" stop-color="#FFA23A" stop-opacity="0.46"/>
+                  <stop offset="52%" stop-color="#D44E18" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="#0E0D0C" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="fpFireboxBackGlow" cx="50%" cy="80%" r="65%">
+                  <stop offset="0%" stop-color="#FF9428" stop-opacity="0.62"/>
+                  <stop offset="45%" stop-color="#B83310" stop-opacity="0.32"/>
+                  <stop offset="82%" stop-color="#3A0F06" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#070504" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="fpCoalsGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FFE082"/>
+                  <stop offset="38%" stop-color="#FF6B1A"/>
+                  <stop offset="76%" stop-color="#B5220B"/>
+                  <stop offset="100%" stop-color="#2B0904" stop-opacity="0"/>
+                </radialGradient>
+
+                <!-- Stone & Wood Material Gradients -->
+                <linearGradient id="fpStoneBody" x1="0" y1="172" x2="0" y2="416" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#28231F"/>
+                  <stop offset="45%" stop-color="#1E1A17"/>
+                  <stop offset="100%" stop-color="#151210"/>
+                </linearGradient>
+                <linearGradient id="fpPilasterGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#181512"/>
+                  <stop offset="28%" stop-color="#2B2621"/>
+                  <stop offset="75%" stop-color="#221E1A"/>
+                  <stop offset="100%" stop-color="#13100E"/>
+                </linearGradient>
+                <linearGradient id="fpArchChamfer" x1="290" y1="208" x2="290" y2="414" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3E281B"/>
+                  <stop offset="55%" stop-color="#6B381B"/>
+                  <stop offset="100%" stop-color="#8C4319"/>
+                </linearGradient>
+                <linearGradient id="fpMantelWood" x1="0" y1="148" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6B4028"/>
+                  <stop offset="18%" stop-color="#522F1C"/>
+                  <stop offset="72%" stop-color="#381F12"/>
+                  <stop offset="100%" stop-color="#24130B"/>
+                </linearGradient>
+                <linearGradient id="fpHearthSlab" x1="0" y1="412" x2="0" y2="434" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#3A332D"/>
+                  <stop offset="24%" stop-color="#27221E"/>
+                  <stop offset="100%" stop-color="#141210"/>
+                </linearGradient>
+                <linearGradient id="fpBrassGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FFF0B8"/>
+                  <stop offset="35%" stop-color="#D9A84E"/>
+                  <stop offset="75%" stop-color="#8F6320"/>
+                  <stop offset="100%" stop-color="#4A300C"/>
+                </linearGradient>
+                <linearGradient id="fpLogBark1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#543320"/>
+                  <stop offset="48%" stop-color="#382012"/>
+                  <stop offset="85%" stop-color="#211109"/>
+                  <stop offset="100%" stop-color="#7A2A0E"/>
+                </linearGradient>
+                <linearGradient id="fpLogBark2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#4A2B1A"/>
+                  <stop offset="55%" stop-color="#2E190E"/>
+                  <stop offset="88%" stop-color="#1A0D07"/>
+                  <stop offset="100%" stop-color="#9E3812"/>
+                </linearGradient>
+
+                <!-- Gingerbread House Gradients -->
+                <radialGradient id="fpCookieWall" cx="48%" cy="44%" r="62%">
+                  <stop offset="0%" stop-color="#C8793E"/>
+                  <stop offset="58%" stop-color="#9E5625"/>
+                  <stop offset="100%" stop-color="#6E3612"/>
+                </radialGradient>
+                <linearGradient id="fpCookieSide" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#7E4019"/>
+                  <stop offset="100%" stop-color="#4F250B"/>
+                </linearGradient>
+                <linearGradient id="fpIcingSnow" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="72%" stop-color="#F7F1E8"/>
+                  <stop offset="100%" stop-color="#D9CEC0"/>
+                </linearGradient>
+                <radialGradient id="fpWinWarmLight" cx="50%" cy="55%" r="58%">
+                  <stop offset="0%" stop-color="#FFFDF0"/>
+                  <stop offset="38%" stop-color="#FFD670"/>
+                  <stop offset="78%" stop-color="#F08C24"/>
+                  <stop offset="100%" stop-color="#B84B0E"/>
+                </radialGradient>
+                <radialGradient id="fpWinSpill" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FFC654" stop-opacity="0.58"/>
+                  <stop offset="55%" stop-color="#E87A1E" stop-opacity="0.2"/>
+                  <stop offset="100%" stop-color="#E87A1E" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="fpStockingWool" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#D62832"/>
+                  <stop offset="55%" stop-color="#A3161F"/>
+                  <stop offset="100%" stop-color="#6B0C13"/>
+                </linearGradient>
+
+                <!-- Filters for Soft Shadows & Warm Glows -->
+                <filter id="fpSoftShadow" x="-20%" y="-20%" width="140%" height="150%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#050404" flood-opacity="0.62"/>
+                </filter>
+                <filter id="fpItemShadow" x="-25%" y="-20%" width="150%" height="155%">
+                  <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#070504" flood-opacity="0.58"/>
+                </filter>
+                <filter id="fpFlameGlow" x="-35%" y="-35%" width="170%" height="170%">
+                  <feGaussianBlur stdDeviation="4.5" result="blur"/>
+                  <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+                <filter id="fpWindowHalo" x="-60%" y="-60%" width="220%" height="220%">
+                  <feGaussianBlur stdDeviation="5" result="wblur"/>
+                  <feMerge>
+                    <feMergeNode in="wblur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+
+                <!-- Herringbone Firebrick Pattern -->
+                <pattern id="fpBrickPattern" width="24" height="14" patternUnits="userSpaceOnUse">
+                  <rect width="24" height="14" fill="#0B0807"/>
+                  <path d="M0,7 H24 M12,0 V7 M0,7 V14 M24,7 V14" stroke="#1D1410" stroke-width="1.1"/>
+                  <rect x="1" y="1" width="10" height="5" fill="#150E0B" opacity="0.55"/>
+                  <rect x="13" y="8" width="10" height="5" fill="#18100C" opacity="0.45"/>
+                </pattern>
+
+                <!-- Cookie Pore Speckle Pattern -->
+                <pattern id="fpCookieTex" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <circle cx="4" cy="5" r="0.7" fill="#5E2B0C" opacity="0.32"/>
+                  <circle cx="13" cy="3" r="0.55" fill="#FFF3E0" opacity="0.16"/>
+                  <circle cx="10" cy="12" r="0.8" fill="#5E2B0C" opacity="0.26"/>
+                  <circle cx="16" cy="15" r="0.5" fill="#5E2B0C" opacity="0.28"/>
+                  <circle cx="3" cy="14" r="0.6" fill="#FFF3E0" opacity="0.12"/>
+                </pattern>
+
+                <!-- Firebox Interior Clip -->
+                <clipPath id="fpFireboxClip">
+                  <path d="M162,414 L162,262 C162,222 214,212 290,212 C366,212 418,222 418,262 L418,414 Z"/>
+                </clipPath>
+              </defs>
+
+              <!-- 1. Ambient Wall & Floor Firelight -->
+              <ellipse id="fp-wall-glow" cx="290" cy="286" rx="275" ry="215" fill="url(#fpWallGlowGrad)"/>
+              <ellipse cx="290" cy="434" rx="252" ry="12" fill="rgba(0,0,0,0.68)"/>
+
+              <!-- 2. Architectural Stone Fireplace Surround -->
+              <g filter="url(#fpSoftShadow)">
+                <!-- Main Ashlar Stone Body -->
+                <rect x="78" y="172" width="424" height="244" rx="2" fill="url(#fpStoneBody)" stroke="rgba(243,239,231,0.10)" stroke-width="1"/>
+                <!-- Subtle Stone Masonry Courses & Mortar Highlights -->
+                <g stroke="#0D0B09" stroke-width="1.2" opacity="0.65">
+                  <line x1="78" y1="220" x2="502" y2="220"/>
+                  <line x1="78" y1="268" x2="162" y2="268"/><line x1="418" y1="268" x2="502" y2="268"/>
+                  <line x1="78" y1="316" x2="162" y2="316"/><line x1="418" y1="316" x2="502" y2="316"/>
+                  <line x1="78" y1="364" x2="162" y2="364"/><line x1="418" y1="364" x2="502" y2="364"/>
+                </g>
+                <g stroke="rgba(255,235,210,0.05)" stroke-width="1">
+                  <line x1="79" y1="221.2" x2="501" y2="221.2"/>
+                  <line x1="79" y1="269.2" x2="160" y2="269.2"/><line x1="420" y1="269.2" x2="501" y2="269.2"/>
+                  <line x1="79" y1="317.2" x2="160" y2="317.2"/><line x1="420" y1="317.2" x2="501" y2="317.2"/>
+                  <line x1="79" y1="365.2" x2="160" y2="365.2"/><line x1="420" y1="365.2" x2="501" y2="365.2"/>
+                </g>
+
+                <!-- Left & Right Sculpted Pilasters with Recessed Panels & Carved Corbels -->
+                <rect x="76" y="174" width="58" height="240" fill="url(#fpPilasterGrad)" stroke="rgba(243,239,231,0.08)" stroke-width="1"/>
+                <rect x="90" y="216" width="30" height="174" rx="1.5" fill="#171412" stroke="rgba(255,240,220,0.07)" stroke-width="1"/>
+                <rect x="72" y="398" width="66" height="16" rx="1.5" fill="#25201C" stroke="rgba(243,239,231,0.09)" stroke-width="1"/>
+                <!-- Left Corbel -->
+                <path d="M82,174 H128 V192 C128,202 118,206 118,212 H92 C92,206 82,202 82,192 Z" fill="#2A2420" stroke="rgba(243,239,231,0.11)" stroke-width="1"/>
+
+                <rect x="446" y="174" width="58" height="240" fill="url(#fpPilasterGrad)" stroke="rgba(243,239,231,0.08)" stroke-width="1"/>
+                <rect x="460" y="216" width="30" height="174" rx="1.5" fill="#171412" stroke="rgba(255,240,220,0.07)" stroke-width="1"/>
+                <rect x="442" y="398" width="66" height="16" rx="1.5" fill="#25201C" stroke="rgba(243,239,231,0.09)" stroke-width="1"/>
+                <!-- Right Corbel -->
+                <path d="M452,174 H498 V192 C498,202 488,206 488,212 H462 C462,206 452,202 452,192 Z" fill="#2A2420" stroke="rgba(243,239,231,0.11)" stroke-width="1"/>
+
+                <!-- Recessed Frieze Panel above Arch -->
+                <rect x="144" y="180" width="292" height="22" rx="1.5" fill="#181512" stroke="rgba(255,235,210,0.07)" stroke-width="1"/>
+
+                <!-- Beveled Stone Firebox Arch Frame & Keystone -->
+                <path d="M150,414 L150,258 C150,211 208,200 290,200 C372,200 430,211 430,258 L430,414 Z" fill="#14110F" stroke="rgba(243,239,231,0.12)" stroke-width="1.2"/>
+                <!-- Inner Arch Chamfer catching warm fire reflection -->
+                <path id="fp-arch-reflection" d="M153,414 L153,259 C153,214 209,203 290,203 C371,203 427,214 427,259 L427,414 Z" fill="none" stroke="url(#fpArchChamfer)" stroke-width="7" opacity="0.85"/>
+                <!-- Carved Center Keystone -->
+                <polygon points="274,195 306,195 301,218 279,218" fill="#2B2520" stroke="rgba(243,239,231,0.14)" stroke-width="1"/>
+              </g>
+
+              <!-- 3. Deep Firebox Interior (Brickwork, Coals, Logs, Dynamic Flames & Brass Grate) -->
+              <g clip-path="url(#fpFireboxClip)">
+                <rect x="158" y="208" width="264" height="210" fill="url(#fpBrickPattern)"/>
+                <!-- Back wall radial firelight -->
+                <rect id="fp-firebox-glow" x="158" y="208" width="264" height="210" fill="url(#fpFireboxBackGlow)"/>
+
+                <!-- Side brick depth shadow vignette -->
+                <path d="M162,212 H418 V414 H396 V258 C396,230 354,220 290,220 C226,220 184,230 184,258 V414 H162 Z" fill="rgba(5,3,2,0.58)"/>
+
+                <!-- Bed of incandescent coals & soft ash -->
+                <ellipse cx="290" cy="402" rx="108" ry="15" fill="#181210"/>
+                <ellipse id="fp-coal-bed" cx="290" cy="396" rx="94" ry="16" fill="url(#fpCoalsGrad)"/>
+
+                <!-- Back Seasoned Log -->
+                <g>
+                  <path d="M204,382 L374,380 C382,380 385,398 374,398 L204,400 Z" fill="#24130B"/>
+                  <!-- Crossed Oak Log 1 (Left-low to Right-high) -->
+                  <g transform="rotate(-8 286 382)">
+                    <rect x="192" y="370" width="182" height="24" rx="11" fill="url(#fpLogBark1)" stroke="#1A0D07" stroke-width="0.9"/>
+                    <path d="M210,377 Q248,374 286,378 M298,384 Q332,381 358,385 M226,387 Q260,389 292,386" stroke="#1C0E07" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+                    <!-- Glowing ember crack on underside -->
+                    <path class="fp-ember-crack" d="M236,392 Q264,389 294,392 Q318,390 342,392" stroke="#FF7B24" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.85"/>
+                    <!-- Cut wood grain end -->
+                    <ellipse cx="196" cy="382" rx="6.5" ry="11.5" fill="#8C5B38" stroke="#2B160C" stroke-width="1"/>
+                    <ellipse cx="196" cy="382" rx="3.5" ry="6.5" fill="none" stroke="#5E381E" stroke-width="0.9"/>
+                  </g>
+
+                  <!-- Crossed Birch/Oak Log 2 (Left-high to Right-low) -->
+                  <g transform="rotate(9 294 384)">
+                    <rect x="204" y="372" width="180" height="24" rx="11" fill="url(#fpLogBark2)" stroke="#170B05" stroke-width="0.9"/>
+                    <path d="M222,379 Q262,376 302,380 M244,388 Q288,385 344,388" stroke="#160B05" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <path class="fp-ember-crack" d="M242,394 Q285,390 334,394" stroke="#FF9234" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9"/>
+                    <ellipse cx="380" cy="384" rx="6.5" ry="11.5" fill="#9E6842" stroke="#2B160C" stroke-width="1"/>
+                    <ellipse cx="380" cy="384" rx="3.6" ry="6.4" fill="none" stroke="#663D21" stroke-width="0.9"/>
+                  </g>
+                </g>
+
+                <!-- Dynamic Fluid Multi-Layered Flames & Rising Embers (driven at 60fps by FireplaceEngine) -->
+                <g id="fp-flames-layer" filter="url(#fpFlameGlow)"></g>
+                <g id="fp-embers-layer"></g>
+
+                <!-- Foreground Wrought-Iron Grate & Antique Brass Andirons (catches firelight!) -->
+                <g>
+                  <!-- Iron basket horizontal bars -->
+                  <path d="M188,396 Q290,404 392,396" stroke="#181412" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+                  <path d="M188,395.2 Q290,403.2 392,395.2" stroke="rgba(255,166,76,0.38)" stroke-width="1" fill="none"/>
+                  <path d="M198,385 Q290,392 382,385" stroke="#1B1614" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                  <path d="M198,384.3 Q290,391.3 382,384.3" stroke="rgba(255,176,88,0.42)" stroke-width="0.9" fill="none"/>
+                  <!-- Vertical grate teeth -->
+                  <g stroke="#191513" stroke-width="3.5" stroke-linecap="round">
+                    <line x1="226" y1="378" x2="226" y2="404"/>
+                    <line x1="258" y1="380" x2="258" y2="406"/>
+                    <line x1="290" y1="381" x2="290" y2="407"/>
+                    <line x1="322" y1="380" x2="322" y2="406"/>
+                    <line x1="354" y1="378" x2="354" y2="404"/>
+                  </g>
+                  <!-- Left & Right Antique Brass Andirons -->
+                  <g>
+                    <path d="M180,414 L188,402 L196,414 M188,404 V366" stroke="#221C18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <circle cx="188" cy="362" r="6.5" fill="url(#fpBrassGrad)"/>
+                    <circle class="fp-brass-glint" cx="190" cy="360.5" r="2.2" fill="#FFF6D6" opacity="0.8"/>
+
+                    <path d="M384,414 L392,402 L400,414 M392,404 V366" stroke="#221C18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <circle cx="392" cy="362" r="6.5" fill="url(#fpBrassGrad)"/>
+                    <circle class="fp-brass-glint" cx="390" cy="360.5" r="2.2" fill="#FFF6D6" opacity="0.8"/>
+                  </g>
+                </g>
+              </g>
+
+              <!-- 4. Stepped Hearth Floor Plinth & Dancing Reflection -->
+              <g>
+                <rect x="48" y="414" width="484" height="18" rx="2" fill="url(#fpHearthSlab)" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+                <line x1="50" y1="415.2" x2="530" y2="415.2" stroke="rgba(255,220,180,0.16)" stroke-width="1"/>
+                <!-- Stone tile joints on hearth slab -->
+                <g stroke="#120F0D" stroke-width="1" opacity="0.7">
+                  <line x1="145" y1="414" x2="140" y2="432"/>
+                  <line x1="242" y1="414" x2="240" y2="432"/>
+                  <line x1="338" y1="414" x2="340" y2="432"/>
+                  <line x1="435" y1="414" x2="440" y2="432"/>
+                </g>
+                <!-- Shimmering warm fire reflection across the hearth stone & floor -->
+                <ellipse id="fp-floor-glow" cx="290" cy="424" rx="164" ry="16" fill="url(#fpFloorReflGrad)"/>
+              </g>
+
+              <!-- 5. Carved Walnut Mantelpiece, Pine Garland & Knitted Stockings -->
+              <!-- Cast shadow beneath mantelpiece -->
+              <rect x="74" y="172" width="432" height="14" fill="rgba(0,0,0,0.52)"/>
+              <!-- Under-shelf molding catching warm upward firelight -->
+              <rect x="64" y="165" width="452" height="9" rx="2" fill="#321C10" stroke="rgba(255,175,95,0.22)" stroke-width="0.9"/>
+              <!-- Main Walnut Mantel Shelf -->
+              <rect x="50" y="149" width="480" height="17" rx="2.5" fill="url(#fpMantelWood)" stroke="rgba(243,239,231,0.13)" stroke-width="1"/>
+              <!-- Top plane of shelf & wood grain -->
+              <line x1="52" y1="150.5" x2="528" y2="150.5" stroke="rgba(255,232,205,0.22)" stroke-width="1.2"/>
+              <path d="M88,157 Q154,154 220,158 M340,156 Q418,160 496,156" stroke="rgba(20,10,5,0.38)" stroke-width="1.1" fill="none"/>
+
+              <!-- Lush Evergreen Pine Garland Swags with Berries, Pinecones & Fairy Lights -->
+              <g filter="url(#fpItemShadow)">
+                <!-- Left Pine Swag -->
+                <path d="M98,167 Q158,194 218,167" stroke="#0E291E" stroke-width="10" fill="none" stroke-linecap="round"/>
+                <path d="M100,166 Q158,192 216,166" stroke="#184532" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-dasharray="5 4"/>
+                <path d="M108,170 L100,176 M124,177 L118,185 M142,182 L139,191 M158,183 L158,193 M175,182 L179,190 M193,177 L200,184 M208,170 L215,176" stroke="#256349" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Right Pine Swag -->
+                <path d="M362,167 Q422,194 482,167" stroke="#0E291E" stroke-width="10" fill="none" stroke-linecap="round"/>
+                <path d="M364,166 Q422,192 480,166" stroke="#184532" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-dasharray="5 4"/>
+                <path d="M372,170 L365,176 M388,177 L382,184 M405,182 L402,190 M422,183 L422,193 M439,182 L443,191 M457,177 L463,185 M472,170 L479,176" stroke="#256349" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Holly berries & warm fairy lights on garlands -->
+                <g fill="#D6242E">
+                  <circle cx="132" cy="179" r="2.3"/><circle cx="135" cy="181" r="2.1"/>
+                  <circle cx="186" cy="179" r="2.3"/><circle cx="183" cy="181" r="2.1"/>
+                  <circle cx="395" cy="179" r="2.3"/><circle cx="398" cy="181" r="2.1"/>
+                  <circle cx="448" cy="179" r="2.3"/><circle cx="445" cy="181" r="2.1"/>
+                </g>
+                <g fill="#FFE699" filter="url(#fpWindowHalo)">
+                  <circle class="fp-garland-bulb" cx="116" cy="173" r="2.2"/>
+                  <circle class="fp-garland-bulb" cx="158" cy="184" r="2.4"/>
+                  <circle class="fp-garland-bulb" cx="201" cy="173" r="2.2"/>
+                  <circle class="fp-garland-bulb" cx="379" cy="173" r="2.2"/>
+                  <circle class="fp-garland-bulb" cx="422" cy="184" r="2.4"/>
+                  <circle class="fp-garland-bulb" cx="465" cy="173" r="2.2"/>
+                </g>
+
+                <!-- Left Plush Knitted Stocking -->
+                <g transform="translate(154, 168)">
+                  <path d="M0,-3 V4" stroke="#D9A84E" stroke-width="2.2" stroke-linecap="round"/>
+                  <!-- Candy cane peeking out -->
+                  <path d="M4,4 V-4 C4,-8 10,-8 10,-4" fill="none" stroke="#FAF5EE" stroke-width="3.4" stroke-linecap="round"/>
+                  <path d="M4,4 V-4 C4,-8 10,-8 10,-4" fill="none" stroke="#C42027" stroke-width="3.4" stroke-dasharray="2.4 2.4" stroke-linecap="round"/>
+                  <!-- Wool body -->
+                  <path d="M-10,6 H10 V31 C10,33 12,34 18,36 C23,38 24,45 19,48 C14,51 2,50 -5,48 C-11,46 -12,41 -10,35 Z" fill="url(#fpStockingWool)" stroke="rgba(255,255,255,0.12)" stroke-width="0.7"/>
+                  <!-- Cream knitted heel & toe accents -->
+                  <path d="M-10,35 C-5,35 -3,40 -6,47.5 C-10,46 -12,41 -10,35 Z" fill="#EFE6D8" opacity="0.88"/>
+                  <path d="M15,35.2 C22,37 24,44.5 19,48 C16,49.5 13,49.8 11,49.5 C11,43 12,38 15,35.2 Z" fill="#EFE6D8" opacity="0.88"/>
+                  <!-- Cable-knit stitch lines -->
+                  <line x1="-2" y1="12" x2="-2" y2="36" stroke="rgba(60,5,10,0.35)" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+                  <line x1="3" y1="12" x2="3" y2="35" stroke="rgba(255,220,220,0.22)" stroke-width="1" stroke-dasharray="2.5 2"/>
+                  <!-- Fluffy shearling cuff -->
+                  <rect x="-12.5" y="2" width="25" height="9.5" rx="4.5" fill="url(#fpIcingSnow)" stroke="#D8CEC0" stroke-width="0.7"/>
+                </g>
+
+                <!-- Right Plush Knitted Stocking -->
+                <g transform="translate(426, 168)">
+                  <path d="M0,-3 V4" stroke="#D9A84E" stroke-width="2.2" stroke-linecap="round"/>
+                  <!-- Pine sprig peeking out -->
+                  <path d="M-4,3 L-8,-5 M-5,0 L-10,-2 M-5,-2 L-3,-6" stroke="#2A6E51" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M-10,6 H10 V31 C10,33 12,34 18,36 C23,38 24,45 19,48 C14,51 2,50 -5,48 C-11,46 -12,41 -10,35 Z" fill="url(#fpStockingWool)" stroke="rgba(255,255,255,0.12)" stroke-width="0.7"/>
+                  <path d="M-10,35 C-5,35 -3,40 -6,47.5 C-10,46 -12,41 -10,35 Z" fill="#EFE6D8" opacity="0.88"/>
+                  <path d="M15,35.2 C22,37 24,44.5 19,48 C16,49.5 13,49.8 11,49.5 C11,43 12,38 15,35.2 Z" fill="#EFE6D8" opacity="0.88"/>
+                  <line x1="-2" y1="12" x2="-2" y2="36" stroke="rgba(60,5,10,0.35)" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+                  <line x1="3" y1="12" x2="3" y2="35" stroke="rgba(255,220,220,0.22)" stroke-width="1" stroke-dasharray="2.5 2"/>
+                  <rect x="-12.5" y="2" width="25" height="9.5" rx="4.5" fill="url(#fpIcingSnow)" stroke="#D8CEC0" stroke-width="0.7"/>
+                </g>
+              </g>
+
+              <!-- 6. Cozy Beeswax Mantel Candles & Mini Frosted Trees -->
+              <g filter="url(#fpItemShadow)">
+                <!-- Left Beeswax Candles Pair -->
+                <ellipse cx="106" cy="149" rx="22" ry="2.5" fill="url(#fpBrassGrad)"/>
+                <rect x="92" y="117" width="12" height="31" rx="2" fill="#EFE5D4"/>
+                <path d="M92,121 Q97,126 99,120 Q101,124 104,119 V117 H92 Z" fill="#FFFDF8"/>
+                <rect x="108" y="127" width="11" height="21" rx="2" fill="#E5D9C5"/>
+                <!-- Candle Halos & Flames -->
+                <circle class="fp-candle-halo" cx="98" cy="110" r="11" fill="url(#fpWinSpill)"/>
+                <path class="fp-candle-flame" d="M98,116 C95.5,116 95.5,111 98,106 C100.5,111 100.5,116 98,116 Z" fill="#FFE694"/>
+                <circle class="fp-candle-halo" cx="113.5" cy="120" r="9" fill="url(#fpWinSpill)"/>
+                <path class="fp-candle-flame" d="M113.5,126 C111.5,126 111.5,122 113.5,117.5 C115.5,122 115.5,126 113.5,126 Z" fill="#FFE694"/>
+
+                <!-- Right Mini Sugar-Dusted Pine Tree & Candle -->
+                <g transform="translate(454, 149)">
+                  <!-- Mini Gingerbread/Pine Tree -->
+                  <rect x="-3" y="-7" width="6" height="7" fill="#4F2B17"/>
+                  <polygon points="0,-46 -16,-24 16,-24" fill="#184734"/>
+                  <polygon points="0,-34 -19,-11 19,-11" fill="#143B2B"/>
+                  <polygon points="0,-22 -21,-5 21,-5" fill="#103023"/>
+                  <path d="M-11,-25 Q0,-21 11,-25 M-15,-12 Q0,-8 15,-12 M-18,-5 Q0,-2 18,-5" stroke="#FAF5EE" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.85"/>
+                  <circle cx="0" cy="-47" r="2.4" fill="#F2D07D"/>
+                </g>
+                <ellipse cx="488" cy="149" rx="11" ry="2" fill="url(#fpBrassGrad)"/>
+                <rect x="482" y="123" width="12" height="25" rx="2" fill="#EFE5D4"/>
+                <circle class="fp-candle-halo" cx="488" cy="116" r="10" fill="url(#fpWinSpill)"/>
+                <path class="fp-candle-flame" d="M488,122 C485.8,122 485.8,117.5 488,113 C490.2,117.5 490.2,122 488,122 Z" fill="#FFE694"/>
+              </g>
+
+              <!-- 7. Volumetric 3D Gingerbread House Perched on Mantelpiece (cx = 290, base y = 149) -->
+              <g id="fp-gingerbread-house" filter="url(#fpItemShadow)">
+                <!-- Soft contact shadow on wooden shelf -->
+                <ellipse cx="295" cy="149.5" rx="84" ry="4.5" fill="rgba(0,0,0,0.58)"/>
+
+                <!-- Gentle rising chimney sugar-warm smoke wisps -->
+                <g id="fp-chimney-smoke" opacity="0.45">
+                  <circle class="fp-smoke-puff" cx="337" cy="22" r="4.5" fill="#F3EFE7" opacity="0.5"/>
+                  <circle class="fp-smoke-puff" cx="342" cy="12" r="6.5" fill="#F3EFE7" opacity="0.32"/>
+                  <circle class="fp-smoke-puff" cx="338" cy="2" r="8.5" fill="#F3EFE7" opacity="0.16"/>
+                </g>
+
+                <!-- 3D Side Perspective Return Wall (Right side depth) -->
+                <polygon points="348,84 369,76 369,144 348,149" fill="url(#fpCookieSide)" stroke="#4A220A" stroke-width="0.9"/>
+                <polygon points="348,84 369,76 369,144 348,149" fill="url(#fpCookieTex)"/>
+                <!-- Side glowing mini window -->
+                <polygon points="354,99 364,95.5 364,116.5 354,120" fill="url(#fpWinWarmLight)" stroke="#FAF5EE" stroke-width="1.4"/>
+
+                <!-- 3D Gingerbread Chimney with Snow Cap -->
+                <polygon points="325,31 341,31 341,66 325,66" fill="#8A471C" stroke="#54270B" stroke-width="0.8"/>
+                <polygon points="341,31 348,28 348,62 341,66" fill="#5E2D0F"/>
+                <path d="M322,31 C322,26 349,24 350,29 C350,33 345,35 342,33 C339,36 334,36 331,33 C328,36 322,35 322,31 Z" fill="url(#fpIcingSnow)"/>
+
+                <!-- Main Front Baked Gingerbread Facade -->
+                <path d="M226,149 V82 L287,28 L348,82 V149 Z" fill="url(#fpCookieWall)" stroke="#5C2B0E" stroke-width="1.1"/>
+                <path d="M226,149 V82 L287,28 L348,82 V149 Z" fill="url(#fpCookieTex)"/>
+
+                <!-- Deep under-eave shadow cast by snowy roof overhang -->
+                <path d="M226,89 L287,36 L348,89 V81 L287,28 L226,81 Z" fill="rgba(42,16,4,0.48)"/>
+
+                <!-- Delicate Piped White Royal-Icing Wall Seams & Gable Lace -->
+                <path d="M230,86 V146 M344,86 V146" stroke="#FAF5EE" stroke-width="1.8" stroke-dasharray="2.5 3.5" stroke-linecap="round" opacity="0.88"/>
+                <path d="M268,54 Q287,44 306,54" stroke="#FAF5EE" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.82"/>
+
+                <!-- Warm Window Light Spill Halos onto Cookie Wall -->
+                <g id="fp-window-halos">
+                  <circle cx="250" cy="111" r="24" fill="url(#fpWinSpill)"/>
+                  <circle cx="324" cy="111" r="24" fill="url(#fpWinSpill)"/>
+                  <circle cx="287" cy="65" r="18" fill="url(#fpWinSpill)"/>
+                </g>
+
+                <!-- Left Glowing Honey-Amber Window -->
+                <g filter="url(#fpWindowHalo)">
+                  <rect x="238" y="98" width="24" height="26" rx="2.5" fill="url(#fpWinWarmLight)"/>
+                  <rect x="312" y="98" width="24" height="26" rx="2.5" fill="url(#fpWinWarmLight)"/>
+                  <circle cx="287" cy="65" r="10.5" fill="url(#fpWinWarmLight)"/>
+                </g>
+                <!-- Crisp Icing Window Frames, Cross-Mullions, Shutters & Snowy Sills -->
+                <g>
+                  <!-- Left window details -->
+                  <rect x="238" y="98" width="24" height="26" rx="2.5" fill="none" stroke="#FFFDF9" stroke-width="2.2"/>
+                  <path d="M250,98 V124 M238,111 H262" stroke="#FFFDF9" stroke-width="1.6"/>
+                  <path d="M235,124.5 H265 C266,127.5 262,129 259,127.5 C255,130 248,129.5 244,127.5 C240,129.5 234,128 235,124.5 Z" fill="url(#fpIcingSnow)"/>
+                  <!-- Holly under left window -->
+                  <path d="M246,127 L242,130 M254,127 L258,130" stroke="#236E48" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="250" cy="127.5" r="1.8" fill="#C42027"/>
+
+                  <!-- Right window details -->
+                  <rect x="312" y="98" width="24" height="26" rx="2.5" fill="none" stroke="#FFFDF9" stroke-width="2.2"/>
+                  <path d="M324,98 V124 M312,111 H336" stroke="#FFFDF9" stroke-width="1.6"/>
+                  <path d="M309,124.5 H339 C340,127.5 336,129 333,127.5 C329,130 322,129.5 318,127.5 C314,129.5 308,128 309,124.5 Z" fill="url(#fpIcingSnow)"/>
+                  <path d="M320,127 L316,130 M328,127 L332,130" stroke="#236E48" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="324" cy="127.5" r="1.8" fill="#C42027"/>
+
+                  <!-- Attic Rose Window filigree -->
+                  <circle cx="287" cy="65" r="10.5" fill="none" stroke="#FFFDF9" stroke-width="2.2"/>
+                  <path d="M287,54.5 V75.5 M276.5,65 H297.5" stroke="#FFFDF9" stroke-width="1.4"/>
+                  <circle cx="287" cy="65" r="3.2" fill="none" stroke="#FFFDF9" stroke-width="1.3"/>
+                </g>
+
+                <!-- Arched Cookie Door with Plank Texture, Glowing Heart & Candy Canes -->
+                <g>
+                  <path d="M273,149 V114 C273,105 280,100 287,100 C294,100 301,105 301,114 V149 Z" fill="#632E0F" stroke="#FFFDF9" stroke-width="2.2"/>
+                  <line x1="282" y1="101" x2="282" y2="148" stroke="#471F08" stroke-width="1"/>
+                  <line x1="292" y1="101" x2="292" y2="148" stroke="#471F08" stroke-width="1"/>
+                  <!-- Tiny warm glowing heart window in door -->
+                  <path d="M287,118 C287,118 282,114.5 282,111.8 C282,110 284.2,109 287,111.5 C289.8,109 292,110 292,111.8 C292,114.5 287,118 287,118 Z" fill="#FFD978"/>
+                  <!-- Golden candy doorknob -->
+                  <circle cx="296.5" cy="129" r="2.1" fill="url(#fpBrassGrad)"/>
+
+                  <!-- Flanking Red-and-White Candy Cane Pillars -->
+                  <path d="M268,148 V116 C268,111 262,111 262,115" fill="none" stroke="#FFFDF9" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M268,148 V116 C268,111 262,111 262,115" fill="none" stroke="#C42027" stroke-width="3.2" stroke-dasharray="2.6 2.6" stroke-linecap="round"/>
+                  <path d="M306,148 V116 C306,111 312,111 312,115" fill="none" stroke="#FFFDF9" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M306,148 V116 C306,111 312,111 312,115" fill="none" stroke="#C42027" stroke-width="3.2" stroke-dasharray="2.6 2.6" stroke-linecap="round"/>
+                </g>
+
+                <!-- 3D Pitched Snow-Icing Roof & Sculpted Dripping Icicles -->
+                <g>
+                  <!-- 3D Right Roof Slope -->
+                  <polygon points="287,23 309,19 376,74 356,85" fill="#E6DDD0" stroke="#CFC3B4" stroke-width="0.8"/>
+                  <!-- Front Thick Sculpted Icing Eaves with Organic Icicle Drips -->
+                  <path d="M214,84 L287,21 L360,84 C362,87 358,92 354,88 C351,85 349,95 345,95 C342,95 341,85 337,81 C333,78 332,86 329,86 C326,86 325,74 321,70 C317,67 316,74 313,74 C310,74 309,60 304,56 C300,52 299,59 296,59 C293,59 291,43 287,40 C283,43 281,59 278,59 C275,59 274,52 270,56 C265,60 264,74 261,74 C258,74 257,67 253,70 C249,74 248,86 245,86 C242,86 241,78 237,81 C233,85 232,95 229,95 C225,95 223,85 220,88 C216,92 212,87 214,84 Z" fill="url(#fpIcingSnow)"/>
+                  <!-- Bright snowy top crest highlight -->
+                  <path d="M216,83 L287,23 L358,83" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                  <!-- Peppermint Candies along Roof Ridge & Base Snowdrift -->
+                  <circle cx="287" cy="44" r="4.2" fill="#FFFDF9" stroke="#C42027" stroke-width="1.4"/>
+                  <path d="M287,40 V48 M283,44 H291" stroke="#C42027" stroke-width="1.1"/>
+                </g>
+
+                <!-- Fluffy Base Snowdrift & Glossy Gumdrop Candies at House Foundation -->
+                <path d="M220,149 C220,144 231,143 239,145 C247,143 259,144 267,146 C276,144 298,144 307,146 C316,143 329,143 338,145 C348,143 372,143 373,149 Z" fill="url(#fpIcingSnow)"/>
+                <!-- Glossy Gumdrops with Sugar Specular Shine -->
+                <g>
+                  <path d="M232,148 C232,142 239,142 239,148 Z" fill="#C42027"/><circle cx="234.5" cy="144.8" r="0.9" fill="#FFF" opacity="0.8"/>
+                  <path d="M251,148 C251,142 258,142 258,148 Z" fill="#3B9E66"/><circle cx="253.5" cy="144.8" r="0.9" fill="#FFF" opacity="0.8"/>
+                  <path d="M316,148 C316,142 323,142 323,148 Z" fill="#E8B448"/><circle cx="318.5" cy="144.8" r="0.9" fill="#FFF" opacity="0.8"/>
+                  <path d="M336,148 C336,142 343,142 343,148 Z" fill="#C42027"/><circle cx="338.5" cy="144.8" r="0.9" fill="#FFF" opacity="0.8"/>
+                  <path d="M357,147.5 C357,142 363,142 363,147.5 Z" fill="#3B9E66"/><circle cx="359.2" cy="144.5" r="0.8" fill="#FFF" opacity="0.8"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="hearth-copy-col">
+            <span class="block-label" data-i18n="hearth_eyebrow">КАМИН И ПРЯНИЧНЫЙ ДОМИК</span>
+            <h2 class="band-title" data-i18n="hearth_title">Посидеть у живого огня</h2>
+            <p class="band-sub" data-i18n="hearth_sub">На каминной полке стоит пряничный домик в глазури, а внизу потрескивают дрова. Включи звук камина на фон, пока выбираешь фильм или пьёшь какао.</p>
+            <div class="hearth-actions">
+              <button type="button" class="btn-solid" id="btn-fireplace-audio" aria-pressed="false">
+                <span id="fireplace-audio-label" data-i18n="hearth_audio_on">Включить треск камина</span>
+              </button>
+              <button type="button" class="btn-text" id="btn-fireplace-stoke" data-i18n="hearth_stoke">Подбросить дров →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4B. SHAKEABLE GLASS SNOW GLOBE (WINTER ORACLE) ==================== -->
+    <section id="globe-section" class="section-band section-alt">
+      <div class="container">
+        <div class="globe-split">
+          <div class="globe-stage-col">
+            <div class="globe-canvas-wrap" id="snowglobe-wrap" title="Потяни или потряси шар мышкой">
+              <canvas id="snowglobe-canvas" width="440" height="480" aria-label="Интерактивный стеклянный снежный шар"></canvas>
+            </div>
+            <p class="globe-hint" data-i18n="globe_hint">Потряси шар мышкой, пальцем или нажми кнопку справа</p>
+          </div>
+
+          <div class="globe-info-col">
+            <span class="block-label" data-i18n="globe_eyebrow">СТЕКЛЯННЫЙ ШАР-ОРАКУЛ</span>
+            <h2 class="band-title" data-i18n="globe_title">Потряси — и получи совет на вечер</h2>
+            <p class="band-sub" data-i18n="globe_sub">Каждый герой отвечает за своё: Снеговик даёт предсказание на 2027, Пряник — вкусный челлендж, Олень — советует случайный фильм из коллекции, а Домик — идею для маленького чуда.</p>
+
+            <div class="globe-scenes" id="globe-scenes" role="tablist" aria-label="Сцена внутри шара">
+              <button type="button" class="gm-btn active" data-scene="snowman" data-i18n="scene_snowman">Снеговик</button>
+              <button type="button" class="gm-btn" data-scene="gingerbread" data-i18n="scene_gingerbread">Пряник</button>
+              <button type="button" class="gm-btn" data-scene="reindeer" data-i18n="scene_reindeer">Олень</button>
+              <button type="button" class="gm-btn" data-scene="cabin" data-i18n="scene_cabin">Зимний домик</button>
+            </div>
+
+            <div class="globe-oracle" id="globe-oracle">
+              <span class="block-label" id="globe-oracle-tag">ПОСЛАНИЕ ИЗ ШАРА</span>
+              <p class="globe-oracle-text" id="globe-oracle-text" data-i18n="globe_oracle_init">Потряси шар, чтобы поднять метель и получить подсказку на этот вечер.</p>
+              <div id="globe-oracle-action"></div>
+            </div>
+
+            <div class="globe-actions">
+              <button type="button" class="btn-solid" id="btn-shake-globe">
+                <span data-i18n="btn_shake_globe">Потрясти шар</span>
+              </button>
+              <span class="globe-shake-stat" id="globe-shake-stat">Встряхнули: 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4C. PAPER SNOWFLAKE STUDIO ==================== -->
+    <section id="snowflake-section" class="section-band section-flake-band">
+      <div class="container">
+        <div class="band-head">
+          <div class="band-head-left">
+            <span class="block-label" data-i18n="cut_eyebrow">МАСТЕРСКАЯ БУМАЖНОЙ СНЕЖИНКИ</span>
+            <h2 class="band-title" data-i18n="cut_title">Вырежи свою снежинку</h2>
+            <p class="band-sub" data-i18n="cut_sub">Веди мышкой или пальцем прямо по всему полю слева — вырезай края, узоры и отверстия как ножницами. Справа снежинка сразу раскроется, а кнопка «Мне повезёт» создаст готовый ажурный узор.</p>
+          </div>
+          <span class="flake-hung-count" id="flake-hung-count">На ёлке: 0</span>
+        </div>
+
+        <div class="flake-topbar">
+          <div class="flake-topbar-left">
+            <button type="button" class="btn-text flake-bar-btn" id="btn-flake-lucky" data-i18n="cut_lucky">Мне повезёт</button>
+            <button type="button" class="btn-text flake-bar-btn" id="btn-flake-undo" data-i18n="cut_undo">Отменить</button>
+            <button type="button" class="btn-text flake-bar-btn" id="btn-flake-clear" data-i18n="cut_clear">Очистить</button>
+            <button type="button" class="btn-text flake-bar-btn" id="btn-flake-print" data-i18n="cut_print">Скачать PNG</button>
+          </div>
+          <div class="flake-topbar-right">
+            <div class="inline-modes">
+              <button type="button" class="gm-btn active" id="btn-folds-6">6 лучей</button>
+              <button type="button" class="gm-btn" id="btn-folds-8">8 лучей</button>
+            </div>
+            <button type="button" class="btn-solid btn-sm" id="btn-flake-hang">
+              <span data-i18n="cut_hang">Повесить на ёлку</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flake-dual-stage">
+          <div class="flake-col">
+            <span class="block-label" data-i18n="cut_paper_label">ВЫРЕЗАНИЕ</span>
+            <div class="flake-cut-frame">
+              <canvas id="flake-cut-canvas" width="460" height="460" aria-label="Поле для вырезания снежинки"></canvas>
+            </div>
+          </div>
+
+          <div class="flake-col">
+            <span class="block-label" data-i18n="cut_preview_label">ЧТО ПОЛУЧИТСЯ</span>
+            <div class="flake-circle-frame">
+              <canvas id="flake-preview-canvas" width="460" height="460" aria-label="Предпросмотр развёрнутой снежинки"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SEAMLESS FILMSTRIP POSTER WALL & QUOTES ==================== -->
+    <section id="mosaic-section" class="section-band section-alt">
+      <div class="container">
+        <div class="band-head">
+          <div class="band-head-left">
+            <h2 class="band-title" data-i18n="mosaic_title">Что есть в коллекции</h2>
+            <p class="band-sub" data-i18n="mosaic_lead">Нажми на любой постер — сразу откроем подборку похожего настроения.</p>
+          </div>
+        </div>
+
+        <div class="poster-strip" id="poster-mosaic"></div>
+
+        <div class="quote-row" id="quote-slider">
+          <button type="button" class="qs-arrow" id="qs-prev" aria-label="Предыдущая цитата">←</button>
+          <div class="qs-body">
+            <blockquote class="qs-text" id="qs-text"></blockquote>
+            <cite class="qs-author" id="qs-author"></cite>
+          </div>
+          <button type="button" class="qs-arrow" id="qs-next" aria-label="Следующая цитата">→</button>
+        </div>
+        <div class="qs-dots" id="qs-dots" role="tablist"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. OPEN EDITORIAL INDEX (WRAPPED) ==================== -->
+    <section id="wrapped-section" class="section-band">
+      <div class="container">
+        <div class="band-head">
+          <div class="band-head-left">
+            <h2 class="band-title" data-i18n="wrap_title">Твой декабрь</h2>
+            <p class="band-sub" data-i18n="wrap_lead">Всё, что ты выбрал и сделал за месяц. В любой день можно сохранить открытку на память.</p>
+          </div>
+          <button type="button" class="btn-solid" id="btn-generate-postcard">
+            <span data-i18n="postcard_cta_btn">Скачать открытку (PNG)</span>
+          </button>
+        </div>
+
+        <div class="index-columns">
+          <div class="index-col">
+            <h3 class="index-title" data-i18n="wrap_movies_title">Выбранные фильмы</h3>
+            <ul class="wrap-list" id="wrap-movies-list"></ul>
+          </div>
+          <div class="index-col">
+            <h3 class="index-title" data-i18n="wrap_tasks_title">Выполненные дела</h3>
+            <ul class="wrap-list" id="wrap-tasks-list"></ul>
+          </div>
+          <div class="index-col">
+            <h3 class="index-title" data-i18n="wrap_prizes_title">Выпавшие бонусы</h3>
+            <ul class="wrap-list" id="wrap-prizes-list"></ul>
+          </div>
+        </div>
+
+        <div class="progress-utility-bar">
+          <span class="pu-note" data-i18n="footer_desc">Прогресс хранится локально в браузере, без регистрации.</span>
+          <div class="pu-actions">
+            <button type="button" class="btn-text" id="btn-export-progress" data-i18n="btn_export_progress">Скачать прогресс</button>
+            <label class="btn-text file-label"><span data-i18n="btn_import_progress">Вернуть прогресс</span><input type="file" id="input-import-progress" accept="application/json" hidden></label>
+            <button type="button" class="btn-hold-reset" id="btn-reset-progress" aria-label="Удерживайте для сброса прогресса">
+              <span class="hold-fill" aria-hidden="true"></span>
+              <span class="hold-label" data-i18n="btn_reset_hold">Удержи для сброса</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand-text" translate="no" data-i18n="brand">Кино-Адвент</span>
+      <div class="footer-links">
+        <a href="https://t.me/kinoadvent2027" target="_blank" rel="noopener noreferrer" class="btn-text" id="footer-tg-channel">Telegram-канал с фильмами</a>
+        <button type="button" class="btn-text" id="footer-share" data-i18n="footer_share">Поделиться ссылкой</button>
+      </div>
+    </div>
+    <div class="container footer-attrib">
+      <small>Постеры и данные фильмов: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</small>
+    </div>
+  </footer>
+
+  <!-- ==================== DAY ADVENT MODAL ==================== -->
+  <div class="modal-backdrop" id="day-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-day-title">
+    <div class="modal-dialog">
+      <div class="modal-unwrap-ribbon" id="modal-unwrap-ribbon" aria-hidden="true">
+        <div class="ribbon-h"></div>
+        <div class="ribbon-v"></div>
+        <div class="ribbon-seal">26</div>
+      </div>
+
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть">✕</button>
+
+      <div class="modal-header">
+        <span class="modal-date-pill" id="modal-date-pill">5 декабря</span>
+        <h2 class="modal-title" id="modal-day-title">Окошко дня</h2>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-tabs">
+          <button type="button" class="m-tab active" id="tab-daily" data-i18n="tab_daily">3 фильма дня</button>
+          <button type="button" class="m-tab" id="tab-matcher" data-i18n="tab_matcher">Подобрать другой</button>
+        </div>
+
+        <div class="matcher-controls hidden" id="matcher-controls">
+          <div class="matcher-moods" id="modal-mood-chips"></div>
+          <div class="matcher-row">
+            <select id="matcher-duration" class="matcher-select" aria-label="Длительность">
+              <option value="all" data-i18n="dur_all">Любая длительность</option>
+              <option value="short" data-i18n="dur_short">До 95 мин (короткий)</option>
+              <option value="medium" data-i18n="dur_med">95–125 мин (стандарт)</option>
+              <option value="long" data-i18n="dur_long">От 125 мин (долгий вечер)</option>
+            </select>
+            <button type="button" class="btn-solid btn-sm" id="btn-matcher-shuffle">
+              <span data-i18n="btn_shuffle">Другие 3 фильма</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-movies-grid" id="modal-movies-grid"></div>
+
+        <div class="modal-task-row" id="modal-task-card">
+          <div class="mt-text">
+            <span class="block-label" data-i18n="task_of_day">ДЕЛО НА ВЕЧЕР</span>
+            <span class="mt-meta" id="mt-meta">15 мин</span>
+            <h3 class="mt-title" id="mt-title"></h3>
+            <p class="mt-desc" id="mt-desc"></p>
+          </div>
+          <button type="button" class="btn-solid btn-sm" id="btn-complete-task">
+            <span id="btn-task-label" data-i18n="btn_done">Сделано</span>
+          </button>
+        </div>
+
+        <div class="modal-bonus-line">
+          <span data-i18n="modal_wheel_hint">После фильма можно покрутить колесо — там ещё один небольшой бонус на сегодня</span>
+          <button type="button" class="btn-text" id="btn-modal-to-wheel" data-i18n="btn_go_wheel">К колесу →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RECIPE MODAL ==================== -->
+  <div class="modal-backdrop" id="recipe-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="recipe-modal-title">
+    <div class="modal-dialog modal-dialog-recipe">
+      <button type="button" class="modal-close" id="recipe-close" aria-label="Закрыть">✕</button>
+      <div class="recipe-modal-hero">
+        <img id="recipe-modal-img" src="" alt="">
+        <div class="recipe-modal-hero-cap">
+          <span class="modal-date-pill" id="recipe-modal-time">45 МИН</span>
+          <h2 class="modal-title" id="recipe-modal-title">Имбирное печенье</h2>
+          <p class="recipe-modal-pairing" id="recipe-modal-pairing"></p>
+        </div>
+      </div>
+      <div class="recipe-modal-cols">
+        <div>
+          <span class="block-label" data-i18n="recipe_ingredients">ИНГРЕДИЕНТЫ</span>
+          <ul class="recipe-list" id="recipe-modal-ingredients"></ul>
+        </div>
+        <div>
+          <span class="block-label" data-i18n="recipe_steps">КАК ГОТОВИТЬ</span>
+          <ol class="recipe-steps" id="recipe-modal-steps"></ol>
+        </div>
+      </div>
+      <div class="recipe-modal-footer">
+        <button type="button" class="btn-solid" id="btn-recipe-cooked">
+          <span id="btn-recipe-cooked-label" data-i18n="recipe_mark_done">Приготовил!</span>
+        </button>
+        <button type="button" class="btn-text" id="btn-recipe-close-text" data-i18n="recipe_back">К рецептам</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WRAPPED POSTCARD MODAL ==================== -->
+  <div class="modal-backdrop" id="postcard-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="postcard-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <button type="button" class="modal-close" id="postcard-close" aria-label="Закрыть">✕</button>
+      <div class="modal-header">
+        <span class="modal-date-pill">ДЕКАБРЬ 2026</span>
+        <h2 class="modal-title" id="postcard-modal-title" data-i18n="postcard_ready">Открытка готова</h2>
+      </div>
+      <div class="postcard-preview-wrap">
+        <canvas id="postcard-canvas" width="900" height="1440" class="postcard-preview"></canvas>
+      </div>
+      <div class="postcard-actions">
+        <a id="btn-download-postcard" download="kino-advent-2026.png" class="btn-solid">
+          <span data-i18n="btn_download_png">Скачать PNG</span>
+        </a>
+        <button type="button" class="btn-text" id="btn-share-postcard-vk">VK</button>
+        <button type="button" class="btn-text" id="btn-share-postcard-tg">
+          <span data-i18n="btn_share_tg">В Telegram</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== COMMAND PALETTE (Ctrl+K) ==================== -->
+  <div class="cmd-backdrop" id="cmd-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cmd-dialog-title">
+    <div class="cmd-dialog">
+      <h2 id="cmd-dialog-title" class="sr-only">Быстрый поиск фильмов</h2>
+      <div class="cmd-input-row">
+        <svg class="ui-ico cmd-search-ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="cmd-input" class="cmd-input" autocomplete="off" spellcheck="false" placeholder="Найти фильм, год или настроение…" aria-label="Поиск фильмов">
+        <kbd class="kbd-hint" aria-hidden="true">ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-list" role="listbox"></div>
+      <div class="cmd-footer">
+        <span data-i18n="cmd_hint_nav">↑↓ навигация · Enter выбрать</span>
+        <span id="cmd-catalog-count">100 фильмов</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "aurora",
+    "short_ru": "Северное сияние",
+    "short_en": "Aurora Lights",
+    "title_ru": "Секретный режим: Северное сияние",
+    "title_en": "Secret Mode: Northern Lights",
+    "desc_ru": "Ты открыл редкий полярный режим огней на ёлке! Ветки уже переливаются бирюзой и сиянием — загляни к ёлке.",
+    "desc_en": "You unlocked the rare Aurora Borealis light palette on your Christmas tree — scroll up to see it shimmer!",
+    "effect": "surprise"
+  },
+  {
+    "id": "golden_ticket",
+    "short_ru": "Золотой билет",
+    "short_en": "Golden Ticket",
+    "title_ru": "Золотой билет киномана",
+    "title_en": "Cinema Golden Ticket",
+    "desc_ru": "Сегодня правила отменяются: открой поиск (Ctrl+K) или Подборщик и выбери любой из 100 фильмов коллекции на этот вечер.",
+    "desc_en": "Tonight anything goes: press Ctrl+K or open the Mood Matcher and pick any of the 100 holiday films for tonight.",
+    "effect": "swap_movie"
+  },
+  {
+    "id": "gift_box",
+    "short_ru": "Подарок под ёлку",
+    "short_en": "Gift Under Tree",
+    "title_ru": "Новый подарок появился под ёлкой",
+    "title_en": "A New Gift Appeared Under the Tree",
+    "desc_ru": "Под твоей ёлкой появилась перевязанная лентой коробка с пожеланием на 2027 год. Нажми на неё, чтобы развернуть!",
+    "desc_en": "A ribbon-wrapped gift box just appeared beneath your tree with a special 2027 wish inside. Click it to unwrap!",
+    "effect": "gift"
+  },
+  {
+    "id": "candle_cinema",
+    "short_ru": "Кино при свечах",
+    "short_en": "Candlelight Film",
+    "title_ru": "Ритуал: вечер без верхнего света",
+    "title_en": "Ritual: Candlelight Screening",
+    "desc_ru": "Выключи люстру, зажги свечу или камин на сайте, почисти два мандарина и посмотри сегодняшний фильм как в старом кинотеатре.",
+    "desc_en": "Turn off overhead lights, light a candle or our crackling fireplace, peel two tangerines, and enjoy tonight’s film.",
+    "effect": "none"
+  },
+  {
+    "id": "letter_2027",
+    "short_ru": "Письмо в 2027",
+    "short_en": "Letter to 2027",
+    "title_ru": "Капсула времени на год вперёд",
+    "title_en": "One-Year Time Capsule",
+    "desc_ru": "Напиши себе 5 коротких строк в заметках: за что благодарен этому году и что хочешь успеть к следующему декабрю. Поставь напоминание на 25.12.2027.",
+    "desc_en": "Write 5 short lines to your future self about what you’re grateful for and what you dream of next year. Set a reminder for Dec 25, 2027.",
+    "effect": "none"
+  },
+  {
+    "id": "gingerbread_night",
+    "short_ru": "Пряничный вечер",
+    "short_en": "Gingerbread Night",
+    "title_ru": "Челлендж: испечь пряничных человечков",
+    "title_en": "Challenge: Bake Gingerbread Men",
+    "desc_ru": "Открой «Кухню декабря» и приготовь имбирное печенье (или какао с маршмеллоу) под «Шрек Мороз» или «Один дома».",
+    "desc_en": "Open December Kitchen and make gingerbread cookies or marshmallow cocoa while watching Shrek the Halls or Home Alone.",
+    "effect": "none"
+  },
+  {
+    "id": "night_walk",
+    "short_ru": "Прогулка под снегом",
+    "short_en": "Snowy Walk",
+    "title_ru": "20 минут зимнего воздуха",
+    "title_en": "20-Minute Winter Walk",
+    "desc_ru": "Надень шарф, возьми термос или горячий чай и пройдись вечером по украшенным улицам — найди самую красивую витрину или ёлку района.",
+    "desc_en": "Put on a warm scarf, grab a hot drink, and walk 20 minutes under the holiday street lights to find the coziest window display.",
+    "effect": "none"
+  },
+  {
+    "id": "extra_spin",
+    "short_ru": "Ещё один луч",
+    "short_en": "Extra Spin",
+    "title_ru": "Снежинка дарит повторное вращение!",
+    "title_en": "The Snowflake Grants Another Spin!",
+    "desc_ru": "Ледяной ветер раскручивает снежинку ещё раз — жми «Крутить снежинку» прямо сейчас и забирай второй бонус.",
+    "desc_en": "A frosty gust grants you a bonus spin right now — click Spin again for a second holiday treat!",
+    "effect": "extra_spin"
+  },
+  {
+    "id": "warm_call",
+    "short_ru": "Тёплый звонок",
+    "short_en": "Warm Call",
+    "title_ru": "Позвони тому, по кому скучаешь",
+    "title_en": "Call Someone You Miss",
+    "desc_ru": "Без повода и не в переписке: просто набери близкого человека на 5 минут, спроси как проходит декабрь и пожелай хорошего вечера.",
+    "desc_en": "Skip the text — give someone you miss a 5-minute voice call tonight just to hear how their December is going.",
+    "effect": "none"
+  },
+  {
+    "id": "soviet_marathon",
+    "short_ru": "Ностальгия",
+    "short_en": "Nostalgia Night",
+    "title_ru": "Вечер старой сказки из детства",
+    "title_en": "Childhood Fairytale Night",
+    "desc_ru": "Включи сегодня то, что смотрел ещё ребёнком: «Морозко», «Двенадцать месяцев», «Зима в Простоквашино» или «Один дома».",
+    "desc_en": "Rewatch a film from childhood tonight: Morozko, Home Alone, Anastasia, or A Christmas Story.",
+    "effect": "none"
+  },
+  {
+    "id": "soundtrack",
+    "short_ru": "Зимний саундтрек",
+    "short_en": "Winter Playlist",
+    "title_ru": "Собери мини-плейлист на 3 трека",
+    "title_en": "Build a 3-Track Winter Playlist",
+    "desc_ru": "Добавь в отдельный плейлист 3 песни, от которых сразу пахнет мандаринами и снегом: Фрэнк Синатра, саундтрек «Один дома» или Щелкунчик Чайковского.",
+    "desc_en": "Queue 3 songs that instantly feel like December: Frank Sinatra, John Williams' Home Alone score, or Tchaikovsky's Nutcracker.",
+    "effect": "none"
+  },
+  {
+    "id": "secret_wish",
+    "short_ru": "Новогоднее чудо",
+    "short_en": "Holiday Miracle",
+    "title_ru": "Сделай маленькое чудо для другого",
+    "title_en": "Spark a Tiny Miracle",
+    "desc_ru": "Угости коллегу или друга мандарином, оставь тёплую записку в кармане куртки близкого или покорми птиц — «доброе дело всегда зажигает другое».",
+    "desc_en": "Surprise a friend with a hot drink, hide a kind note in a loved one's coat pocket, or feed winter birds — a selfless act always sparks another.",
+    "effect": "none"
+  }
+]
