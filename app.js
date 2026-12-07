@@ -1291,8 +1291,9 @@
       if (typeof parsed.globeShakes === 'number' && parsed.globeShakes >= 0 && parsed.globeShakes < 100000) clean.globeShakes = Math.floor(parsed.globeShakes);
       if (typeof parsed.globeScene === 'string' && /^(snowman|gingerbread|reindeer|cabin)$/.test(parsed.globeScene)) clean.globeScene = parsed.globeScene;
       if (Array.isArray(parsed.customFlakes)) {
+        // PNG-only: старые JPEG-флешки (чёрный квадрат вместо прозрачности) отбрасываем — надо перевесить
         clean.customFlakes = parsed.customFlakes
-          .filter(x => typeof x === 'string' && (x.startsWith('data:image/png;base64,') || x.startsWith('data:image/jpeg;base64,')) && x.length < 200000)
+          .filter(x => typeof x === 'string' && x.startsWith('data:image/png;base64,') && x.length < 200000)
           .slice(-4);
       }
       if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object' && !Array.isArray(parsed.unlockedAch) && capKeys(parsed.unlockedAch, 50)) {
@@ -4557,14 +4558,23 @@
     if (pickedMovies.length) {
       pickedMovies.forEach(({ d, m }, idx) => {
         const y = yStart + 66 + idx * 62;
-        ctx.textAlign = 'left';
-        ctx.fillStyle = '#F3EFE7';
-        ctx.font = '500 32px "Cormorant Garamond", Georgia, serif';
-        ctx.fillText(`${movieTitle(m)} (${m.year})`.slice(0, 38), 72, y);
+        const dateStr = `${dayNumFromDate(d)} ${t('month_dec')}`;
         ctx.textAlign = 'right';
         ctx.fillStyle = 'rgba(243, 239, 231, 0.45)';
         ctx.font = '500 20px Manrope, sans-serif';
-        ctx.fillText(`${dayNumFromDate(d)} ${t('month_dec')}`, W - 72, y);
+        ctx.fillText(dateStr, W - 72, y);
+        const dateW = ctx.measureText(dateStr).width;
+        // Название ужимаем по реальной ширине, а не слепым срезом — с многоточием
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#F3EFE7';
+        ctx.font = '500 32px "Cormorant Garamond", Georgia, serif';
+        let title = `${movieTitle(m)} (${m.year})`;
+        const maxTitleW = W - 144 - dateW - 24;
+        if (ctx.measureText(title).width > maxTitleW) {
+          while (title.length > 4 && ctx.measureText(title + '…').width > maxTitleW) title = title.slice(0, -1);
+          title += '…';
+        }
+        ctx.fillText(title, 72, y);
         ctx.strokeStyle = 'rgba(243, 239, 231, 0.1)';
         ctx.beginPath();
         ctx.moveTo(72, y + 18);
@@ -4676,54 +4686,125 @@
     ctx.fillStyle = glow;
     ctx.fillRect(0, 200, W, 560);
     drawPostcardHeader(ctx, W, state.lang === 'ru' ? 'Вечера у камина' : 'Nights by the Fire');
-    // Камин: портал + огонь + полено + свечи + пряничный домик
+    // Камин: полка + портал + топка с градиентом + layered flame tongues + поленья + свечи + пряничный домик
     const cx = W / 2, baseY = 560;
+    // полка
+    ctx.fillStyle = '#4A2E1B';
+    ctx.fillRect(cx - 210, baseY - 196, 420, 18);
+    ctx.fillStyle = 'rgba(255,220,180,0.18)';
+    ctx.fillRect(cx - 210, baseY - 196, 420, 2);
+    // портал
     ctx.fillStyle = '#241A14';
-    ctx.fillRect(cx - 190, baseY - 190, 380, 190);
-    ctx.fillStyle = '#0B0605';
-    ctx.fillRect(cx - 140, baseY - 150, 280, 150);
-    const flames = [['#9E1A08', 120, 130], ['#E36414', 88, 105], ['#FFD85E', 56, 80], ['#FFFDF2', 28, 55]];
-    flames.forEach(([c, w, h], i) => {
-      ctx.fillStyle = c;
-      ctx.globalAlpha = 0.92 - i * 0.08;
+    ctx.fillRect(cx - 190, baseY - 178, 380, 178);
+    // топка с градиентом
+    const fbGrad = ctx.createLinearGradient(0, baseY - 158, 0, baseY);
+    fbGrad.addColorStop(0, '#1A0D06');
+    fbGrad.addColorStop(1, '#0B0605');
+    ctx.fillStyle = fbGrad;
+    ctx.fillRect(cx - 140, baseY - 158, 280, 158);
+    // зарево огня
+    const fireGlow = ctx.createRadialGradient(cx, baseY - 60, 10, cx, baseY - 60, 170);
+    fireGlow.addColorStop(0, 'rgba(255,150,60,0.55)');
+    fireGlow.addColorStop(1, 'rgba(255,150,60,0)');
+    ctx.fillStyle = fireGlow;
+    ctx.fillRect(cx - 170, baseY - 200, 340, 200);
+    // поленья крест-накрест
+    ctx.save();
+    ctx.translate(cx, baseY - 26);
+    ctx.rotate(-0.09);
+    ctx.fillStyle = '#3A2312';
+    ctx.fillRect(-110, -11, 220, 22);
+    ctx.restore();
+    ctx.save();
+    ctx.translate(cx, baseY - 26);
+    ctx.rotate(0.1);
+    ctx.fillStyle = '#2E1B0E';
+    ctx.fillRect(-100, -10, 200, 20);
+    ctx.restore();
+    // языки пламени: капли Безье от внешнего к ядру
+    const tongue = (w, h, color, dx) => {
+      ctx.fillStyle = color;
       ctx.beginPath();
-      ctx.ellipse(cx + Math.sin(i * 2) * 6, baseY - h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
+      ctx.moveTo(cx + dx - w / 2, baseY - 24);
+      ctx.bezierCurveTo(cx + dx - w / 2, baseY - 70, cx + dx - w * 0.22, baseY - h * 0.55, cx + dx, baseY - h);
+      ctx.bezierCurveTo(cx + dx + w * 0.22, baseY - h * 0.55, cx + dx + w / 2, baseY - 70, cx + dx + w / 2, baseY - 24);
+      ctx.closePath();
       ctx.fill();
-    });
-    ctx.globalAlpha = 1;
-    ctx.fillStyle = '#3A2518';
-    ctx.fillRect(cx - 120, baseY - 28, 240, 20);
-    // Свечи слева/справа (яркость зависит от вечеров)
+    };
+    tongue(120, 132, '#9E1A08', 0);
+    tongue(88, 108, '#E36414', 4);
+    tongue(56, 82, '#FFB13D', -3);
+    tongue(28, 56, '#FFF6DA', 0);
+    // угли
+    ctx.fillStyle = '#FF7B24';
+    for (let i = 0; i < 7; i++) {
+      const ex = cx - 90 + i * 30 + ((i * 37) % 13);
+      ctx.beginPath();
+      ctx.arc(ex, baseY - 16, 3 + (i % 3), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    // свечи на полке (стоят на полке, огоньки выше)
     const candleLit = s.nights >= 1;
-    [[cx - 230, 0.9], [cx + 230, 1]].forEach(([x]) => {
+    [[cx - 245, 0.9], [cx + 245, 1]].forEach(([x]) => {
       ctx.fillStyle = '#EFE5D4';
-      ctx.fillRect(x - 8, baseY - 190, 16, 70);
+      ctx.fillRect(x - 8, baseY - 196 - 58, 16, 58);
+      ctx.fillStyle = '#D9C6A8';
+      ctx.fillRect(x - 8, baseY - 196 - 58, 5, 58);
       if (candleLit) {
+        const fl = ctx.createRadialGradient(x, baseY - 266, 1, x, baseY - 266, 16);
+        fl.addColorStop(0, 'rgba(255,230,148,0.9)');
+        fl.addColorStop(1, 'rgba(255,230,148,0)');
+        ctx.fillStyle = fl;
+        ctx.beginPath(); ctx.arc(x, baseY - 266, 16, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = '#FFE694';
         ctx.beginPath();
-        ctx.ellipse(x, baseY - 130, 7, 12, 0, 0, Math.PI * 2);
+        ctx.ellipse(x, baseY - 264, 6, 11, 0, 0, Math.PI * 2);
         ctx.fill();
       }
     });
-    // Пряничный домик на полке
+    // Пряничный домик на полке: корпус + симметричная крыша + дверь + тёплые окна
+    const hx = cx, hy = baseY - 196; // верх полки
+    ctx.fillStyle = 'rgba(0,0,0,0.4)';
+    ctx.beginPath(); ctx.ellipse(hx, hy + 2, 72, 7, 0, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#9E5625';
-    ctx.fillRect(cx - 60, baseY - 280, 120, 90);
-    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(hx - 55, hy - 78, 110, 78);
+    ctx.fillStyle = 'rgba(255,243,224,0.16)';
+    for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(hx - 38 + i * 19, hy - 60 + (i % 2) * 22, 1.6, 0, Math.PI * 2); ctx.fill(); }
+    // крыша — симметричный скат с коньком по центру
+    ctx.fillStyle = '#FBF6EC';
     ctx.beginPath();
-    ctx.moveTo(cx - 75, baseY - 190);
-    ctx.lineTo(cx, baseY - 250);
-    ctx.lineTo(cx + 75, baseY - 250);
+    ctx.moveTo(hx - 70, hy - 76);
+    ctx.lineTo(hx, hy - 128);
+    ctx.lineTo(hx + 70, hy - 76);
+    ctx.lineTo(hx + 58, hy - 76);
+    ctx.lineTo(hx, hy - 114);
+    ctx.lineTo(hx - 58, hy - 76);
     ctx.closePath();
     ctx.fill();
-    if (s.nights >= 5) {
-      ctx.fillStyle = '#FFD670';
-      ctx.fillRect(cx - 40, baseY - 260, 26, 30);
-      ctx.fillRect(cx + 14, baseY - 260, 26, 30);
-    } else {
-      ctx.fillStyle = 'rgba(255,214,112,0.35)';
-      ctx.fillRect(cx - 40, baseY - 260, 26, 30);
-      ctx.fillRect(cx + 14, baseY - 260, 26, 30);
-    }
+    // дверь-арочка
+    ctx.fillStyle = '#5E2B0E';
+    ctx.beginPath();
+    ctx.moveTo(hx - 14, hy);
+    ctx.lineTo(hx - 14, hy - 34);
+    ctx.arc(hx, hy - 34, 14, Math.PI, 0);
+    ctx.lineTo(hx + 14, hy);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = '#FFD978';
+    ctx.beginPath(); ctx.arc(hx, hy - 26, 3.4, 0, Math.PI * 2); ctx.fill();
+    // окна с тёплым светом
+    const winLit = s.nights >= 1;
+    [[hx - 36, hy - 58], [hx + 22, hy - 58]].forEach(([wx, wy]) => {
+      ctx.fillStyle = winLit ? '#FFD670' : 'rgba(255,214,112,0.35)';
+      ctx.fillRect(wx, wy, 22, 24);
+      ctx.strokeStyle = '#FFFDF9';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(wx, wy, 22, 24);
+      ctx.beginPath();
+      ctx.moveTo(wx + 11, wy); ctx.lineTo(wx + 11, wy + 24);
+      ctx.moveTo(wx, wy + 12); ctx.lineTo(wx + 22, wy + 12);
+      ctx.stroke();
+    });
     drawPostcardStatsRow(ctx, W, 700, [
       { num: s.nights, lbl: state.lang === 'ru' ? 'Вечеров у камина' : 'Hearth nights' },
       { num: `${s.cooked}/${s.totalRecipes}`, lbl: state.lang === 'ru' ? 'Кухня' : 'Kitchen' },
@@ -4764,16 +4845,62 @@
     ctx.beginPath();
     ctx.arc(cx, cy, R, 0, Math.PI * 2);
     ctx.fill();
-    // Мини-снеговик внутри
+    // Мини-снеговик внутри: сугроб + тело + руки-веточки + шарф + шапка Деда Мороза
+    ctx.fillStyle = 'rgba(240,246,252,0.92)';
+    ctx.beginPath(); ctx.ellipse(cx, cy + 118, 118, 30, 0, Math.PI, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#F7F9FB';
     ctx.beginPath(); ctx.arc(cx, cy + 60, 42, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); ctx.arc(cx, cy + 8, 30, 0, Math.PI * 2); ctx.fill();
     ctx.beginPath(); ctx.arc(cx, cy - 34, 22, 0, Math.PI * 2); ctx.fill();
+    // руки-веточки
+    ctx.strokeStyle = '#6B4A2E';
+    ctx.lineWidth = 4;
+    ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(cx - 28, cy + 6); ctx.lineTo(cx - 62, cy - 12); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx - 52, cy - 6); ctx.lineTo(cx - 58, cy - 20); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx + 28, cy + 6); ctx.lineTo(cx + 62, cy - 12); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx + 52, cy - 6); ctx.lineTo(cx + 58, cy - 20); ctx.stroke();
+    // пуговки-угольки
+    ctx.fillStyle = '#1B1918';
+    ctx.beginPath(); ctx.arc(cx, cy + 4, 3, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy + 18, 3, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy + 58, 3, 0, Math.PI * 2); ctx.fill();
+    // шарф с хвостиком
     ctx.fillStyle = '#C42027';
     ctx.fillRect(cx - 23, cy - 16, 46, 11);
+    ctx.save();
+    ctx.translate(cx + 18, cy - 5);
+    ctx.rotate(0.25);
+    ctx.fillRect(0, 0, 12, 30);
+    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+    ctx.fillRect(0, 24, 12, 3);
+    ctx.restore();
+    // морковка и глаза
+    ctx.fillStyle = '#E8722A';
+    ctx.beginPath();
+    ctx.moveTo(cx - 2, cy - 34); ctx.lineTo(cx + 18, cy - 30); ctx.lineTo(cx - 2, cy - 27);
+    ctx.closePath(); ctx.fill();
     ctx.fillStyle = '#1B1918';
-    ctx.beginPath(); ctx.arc(cx - 7, cy - 38, 2.7, 0, Math.PI * 2); ctx.fill();
-    ctx.beginPath(); ctx.arc(cx + 7, cy - 38, 2.7, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx - 7, cy - 40, 2.7, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx + 7, cy - 40, 2.7, 0, Math.PI * 2); ctx.fill();
+    // шапка Деда Мороза
+    ctx.fillStyle = '#C42027';
+    ctx.beginPath();
+    ctx.moveTo(cx - 21, cy - 48);
+    ctx.quadraticCurveTo(cx, cy - 76, cx + 21, cy - 48);
+    ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#F7F1E6';
+    ctx.fillRect(cx - 23, cy - 52, 46, 9);
+    ctx.beginPath(); ctx.arc(cx + 21, cy - 56, 7, 0, Math.PI * 2); ctx.fill();
+    // снежинки внутри шара
+    for (let i = 0; i < 26; i++) {
+      const sx = cx - R + 18 + ((i * 47.3) % (R * 2 - 36));
+      const sy = cy - R + 14 + ((i * 71.7) % (R * 2 - 20));
+      const dist = Math.hypot(sx - cx, sy - cy);
+      if (dist > R - 12) continue;
+      ctx.fillStyle = `rgba(255,255,255,${0.35 + (i % 4) * 0.15})`;
+      ctx.beginPath(); ctx.arc(sx, sy, 1 + (i % 3) * 0.7, 0, Math.PI * 2); ctx.fill();
+    }
     ctx.strokeStyle = 'rgba(255,255,255,0.5)';
     ctx.lineWidth = 3;
     ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
@@ -5555,8 +5682,9 @@
           if (typeof parsed.globeShakes === 'number' && parsed.globeShakes >= 0 && parsed.globeShakes < 100000) clean.globeShakes = Math.floor(parsed.globeShakes);
           if (typeof parsed.globeScene === 'string' && /^(snowman|gingerbread|reindeer|cabin)$/.test(parsed.globeScene)) clean.globeScene = parsed.globeScene;
           if (Array.isArray(parsed.customFlakes)) {
+            // PNG-only: старые JPEG-флешки (чёрный квадрат вместо прозрачности) отбрасываем — надо перевесить
             clean.customFlakes = parsed.customFlakes
-              .filter(x => typeof x === 'string' && (x.startsWith('data:image/png;base64,') || x.startsWith('data:image/jpeg;base64,')) && x.length < 200000)
+              .filter(x => typeof x === 'string' && x.startsWith('data:image/png;base64,') && x.length < 200000)
               .slice(-4);
           }
           if (parsed.unlockedAch && typeof parsed.unlockedAch === 'object') clean.unlockedAch = parsed.unlockedAch;
