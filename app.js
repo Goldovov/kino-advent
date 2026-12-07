@@ -745,12 +745,16 @@
     // Spawn a crackling Bengal sparkler emitter at (x, y) for duration ms
     ignite(x, y, durationMs = 2400, intensity = 1) {
       if (!this.enabled || !this.ctx) return;
-      this.emitters.push({ x, y, end: performance.now() + durationMs, intensity });
+      if (this.emitters.length > 12) this.emitters.shift(); // anti-spam cap: max 12 live emitters
+      if (this.sparks.length > 2500) this.sparks.splice(0, this.sparks.length - 2500);
+      this.emitters.push({ x, y, end: performance.now() + Math.min(durationMs, 3000), intensity: Math.min(intensity, 1.5) });
       audio.playSparklerCrackle(Math.min(1.8, durationMs / 1000));
     }
 
     burst(x, y, count = 48) {
       if (!this.enabled || !this.ctx) return;
+      if (this.sparks.length > 3000) return; // hard cap: tab never freezes
+      count = Math.min(count, 60);
       for (let i = 0; i < count; i++) {
         const angle = Math.random() * Math.PI * 2;
         const speed = 1.8 + Math.random() * 6.5;
@@ -1355,7 +1359,22 @@
   function saveProgress() {
     state.progress.lang = state.lang;
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+      // Global overflow guard: trim heavy fields before hitting 5MB quota
+      let json = JSON.stringify(state.progress);
+      if (json.length > 800000) {
+        if (Array.isArray(state.progress.customFlakes) && state.progress.customFlakes.length > 2) {
+          state.progress.customFlakes = state.progress.customFlakes.slice(-2);
+        }
+        if (Array.isArray(state.progress.oracleLog) && state.progress.oracleLog.length > 12) {
+          state.progress.oracleLog = state.progress.oracleLog.slice(-12);
+        }
+        json = JSON.stringify(state.progress);
+        if (json.length > 1500000) {
+          state.progress.customFlakes = [];
+          json = JSON.stringify(state.progress);
+        }
+      }
+      localStorage.setItem(STORAGE_KEY, json);
     } catch (err) {
       // localStorage quota (custom snowflake dataURLs are the usual culprit)
       const isQuota = err && (err.name === 'QuotaExceededError' || err.code === 22);
@@ -1422,7 +1441,9 @@
   }
 
   function dayNumFromDate(dateStr) {
-    return parseInt(dateStr.split('-')[2], 10);
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(dateStr || ''));
+    if (!m) return 0;
+    return parseInt(m[3], 10);
   }
 
   function formatDatePretty(dateStr) {
@@ -1439,9 +1460,9 @@
     toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
   }
 
-  function movieTitle(m) { return state.lang === 'ru' ? m.title_ru : m.title_en; }
-  function movieOverview(m) { return state.lang === 'ru' ? m.overview_ru : m.overview_en; }
-  function movieGenres(m) { return ((state.lang === 'ru' ? m.genres_ru : m.genres_en) || []).join(' · '); }
+  function movieTitle(m) { if (!m) return '—'; return state.lang === 'ru' ? (m.title_ru || m.title_en || '—') : (m.title_en || m.title_ru || '—'); }
+  function movieOverview(m) { if (!m) return ''; return state.lang === 'ru' ? (m.overview_ru || '') : (m.overview_en || ''); }
+  function movieGenres(m) { if (!m) return ''; return ((state.lang === 'ru' ? m.genres_ru : m.genres_en) || []).join(' · '); }
 
   function posterGradient(m) {
     const [c1, c2] = m.palette || ['#5A0B1B', '#102420'];
@@ -1778,12 +1799,20 @@
   }
 
   /* -------------------- ADVENT CALENDAR -------------------- */
-  function isDateUnlocked(dateStr) { return dateStr <= state.todayStr; }
+  function isDateUnlocked(dateStr) {
+    if (typeof dateStr !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return false;
+    if (typeof state.todayStr !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(state.todayStr)) return false;
+    return dateStr <= state.todayStr;
+  }
 
   function renderCalendar() {
     const grid = document.getElementById('advent-grid');
     const banner = document.getElementById('today-banner');
     if (!grid) return;
+    if (!state.movies.length || !state.days.length) {
+      grid.innerHTML = `<p class="wrap-empty">${escapeHTML(state.lang === 'ru' ? 'Каталог загружается… проверьте соединение и обновите страницу.' : 'Catalog is loading… check connection and reload.')}</p>`;
+      return;
+    }
 
     const unlockedCount = state.days.filter(d => isDateUnlocked(d.date)).length;
 
@@ -1816,7 +1845,7 @@
       const isToday = date === state.todayStr;
       const isOpened = Boolean(state.progress.opened[date]);
       const chosenId = state.progress.pickedMovie[date] || pick_ids[0];
-      const movie = state.moviesById.get(chosenId) || state.moviesById.get(pick_ids[0]) || state.movies[0];
+      const movie = state.moviesById.get(chosenId) || state.moviesById.get(pick_ids[0]) || state.movies[0] || { title_ru: '—', title_en: '—', year: '', runtime: 0, mood: [], poster: '', emoji: '✦' };
       const taskDone = Boolean(state.progress.doneTask[date]);
       // Mood filter: day matches when the chosen film or any of the 3 daily picks has this mood
       let matchesMood = true;
@@ -1836,7 +1865,7 @@
           btn.className = 'advent-door is-locked is-tomorrow' + (matchesMood ? '' : ' is-dimmed');
           btn.setAttribute('aria-label', `${formatDatePretty(date)} — ${t('tomorrow_badge')}`);
           btn.innerHTML = `
-            ${teaserMovie.poster ? `<img class="door-teaser-img" src="${escapeAttr(teaserMovie.poster)}?v=3" alt="" loading="lazy">` : ''}
+            ${teaserMovie.poster ? `<img class="door-teaser-img" src="${escapeAttr(safeHttpUrl(teaserMovie.poster))}?v=3" alt="" loading="lazy">` : ''}
             <span class="door-num">${num}</span>
             <span class="door-tomorrow-label">${escapeHTML(t('tomorrow_badge'))}</span>
           `;
@@ -1861,7 +1890,7 @@
         btn.style.background = posterGradient(movie);
         btn.setAttribute('aria-label', `${formatDatePretty(date)} — ${movieTitle(movie)}`);
         btn.innerHTML = `
-          ${movie.poster ? `<img class="door-poster-img" src="${escapeAttr(movie.poster)}?v=3" alt="${escapeAttr(movieTitle(movie))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(movie.emoji || '✦')}</div>`}
+          ${movie.poster ? `<img class="door-poster-img" src="${escapeAttr(safeHttpUrl(movie.poster))}?v=3" alt="${escapeAttr(movieTitle(movie))}" loading="lazy">` : `<div class="poster-fallback" aria-hidden="true">${escapeHTML(movie.emoji || '✦')}</div>`}
           <div class="door-opened-top">
             <span>${num} ${escapeHTML(t('month_dec'))}</span>
             <span>${taskDone ? '✦' : '·'}</span>
@@ -1879,6 +1908,9 @@
           <span class="door-lock-glyph">✦</span>
         `;
         btn.addEventListener('click', (e) => {
+          const now = performance.now();
+          if (btn._lastClick && now - btn._lastClick < 300) return; // debounce 300ms anti-spam
+          btn._lastClick = now;
           sparklers.burst(e.clientX, e.clientY, 34);
           openDayModal(date, 'daily', true);
         });
